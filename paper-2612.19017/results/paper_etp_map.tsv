@@ -1,0 +1,38 @@
+section	theory	A1	A2	E(A1)	E(A2)	A1=>A2	A2=>A1	A1=>assoc	A2=>assoc	census |S|	collapse	|Em|	strongest	strongest status	assoc(E4512) guessed
+Exam only	0038	(x * x) * y = (x * y) * x	(x * y) * z = x * (z * y)	4598	4515	False	False	False	False	31	0	6	4358,4512,4673	{"untried": 3}	True
+Exam only	0054	(x * x) * y = (x * y) * x	x * (y * x) = y * x	4598	333	False	False	False	False	15	0	5	359,3456,3862,4380	{"untried": 4}	False
+Exam only	0218	(x * x) * y = (y * x) * y	(x * y) * z = x * (z * y)	4606	4515	False	False	False	False	11	0	3	4291,4408,4443	{"untried": 3}	False
+Exam only	0600	(x * x) * y = y * (x * y)	(x * y) * z = (y * z) * x	4445	4679	False	False	False	False	17	0	15	4321,4433,4435,4436,4442,4443,4599,4606,4608,4629,4636,4658,4673,4677,4684	{"untried": 15}	False
+Exam only	0601	(x * x) * y = y * (x * y)	(x * y) * z = (z * y) * x	4445	4684	False	False	False	False	24	0	7	4321,4433,4436,4442,4599,4608,4658	{"untried": 7}	False
+Exam only	0610	(x * x) * y = y * (x * y)	x * (x * y) = x * y	4445	323	False	False	False	False	220	0	5	359,3456,3659,3862	{"untried": 4}	False
+Exam only	0649	(x * x) * y = y * (y * x)	(x * y) * z = (x * z) * y	4408	4673	False	False	False	False	46	0	7	4293,4396,4398,4406,4606,4608,4636	{"untried": 7}	False
+Exam only	0687	(x * x) * y = y * x	(x * y) * x = y * (x * y)	387	4443	False	False	False	False	7	0	9	4291,4293,4321,4399,4406,4436,4629,4636,4658	{"untried": 9}	False
+Exam only	0691	(x * x) * y = y * x	(x * y) * y = x * (x * y)	387	4399	False	False	False	False	7	0	9	4291,4293,4321,4406,4436,4443,4629,4636,4658	{"untried": 9}	False
+Exam only	0692	(x * x) * y = y * x	(x * y) * y = x * (y * x)	387	4436	False	False	False	False	7	0	9	4291,4293,4321,4399,4406,4443,4629,4636,4658	{"untried": 9}	False
+Exam only	0775	(x * y) * x = (x * y) * y	x * (y * z) = y * (z * x)	4629	4364	False	False	False	False	14	0	12	4284,4291,4293,4314,4321,4343,4358,4362,4369,4635,4636,4658	{"untried": 12}	False
+Exam only	1020	(x * y) * x = x * y	(x * y) * y = y * x	377	384	False	False	False	False	9	0	60	323,325,333,335,378,385,3308,3318,3345,3355,3511,3512,3519,3548,3549,3555,3556,3751,3917,3918,3924,3925,3954,3955,3961,4154,4155,4157,4158,4291,4293,4321,4399,4406,4436,4443,4629,4636,4658	{"proved": 39}	False
+Exam only	1109	(x * y) * x = y * (x * y)	(x * y) * z = x * (z * y)	4443	4515	False	False	False	False	11	0	3	4291,4408,4606	{"untried": 3}	False
+Exam only	1146	(x * y) * x = y * (y * x)	(x * y) * z = (y * z) * x	4406	4679	False	False	False	False	14	0	15	4293,4396,4398,4399,4405,4408,4599,4606,4608,4629,4636,4658,4673,4677,4684	{"untried": 15}	False
+Exam only	1147	(x * y) * x = y * (y * x)	(x * y) * z = (z * y) * x	4406	4684	False	False	False	False	-	-	-	-	{}	-
+Exam only	1199	(x * y) * x = y * x	x * (x * y) = y * x	385	335	False	False	False	False	9	0	60	323,325,333,377,378,384,3308,3318,3345,3355,3511,3512,3519,3548,3549,3555,3556,3751,3917,3918,3924,3925,3954,3955,3961,4154,4155,4157,4158,4291,4293,4321,4399,4406,4436,4443,4629,4636,4658	{"proved": 39}	False
+Exam only	1201	(x * y) * x = y * x	x * (y * x) = x * y	385	325	False	False	False	False	9	0	62	323,333,335,377,378,384,3308,3318,3345,3355,3511,3512,3519,3548,3549,3555,3556,3751,3917,3918,3924,3925,3954,3955,3961,4154,4155,4157,4158,4291,4293,4321,4399,4406,4436,4443,4629,4636,4658	{"proved": 39}	False
+Exam only	1227	(x * y) * y = (y * x) * x	(x * y) * z = y * (x * z)	4658	4525	False	False	False	False	11	0	2	4321,4436	{"untried": 2}	False
+Exam only	1248	(x * y) * y = (y * x) * x	x * (y * z) = y * (z * x)	4658	4364	False	False	False	False	18	0	9	4284,4291,4293,4314,4321,4343,4358,4362,4369	{"untried": 9}	False
+Exam only	1458	(x * y) * y = y * (y * x)	(x * y) * y = y * x	4405	384	False	False	False	False	9	0	62	323,325,333,335,377,378,385,3308,3318,3345,3355,3511,3512,3519,3548,3549,3555,3556,3751,3917,3918,3924,3925,3954,3955,3961,4154,4155,4157,4158,4291,4293,4321,4399,4406,4436,4443,4629,4636,4658	{"untried": 40}	False
+Exam and Checker	0584	(x * x) * y = y * (x * y)	(x * y) * x = x * y	4445	377	False	False	False	False	10	0	13	323,3511,3712,3721,3917,4398,4442,4599	{"untried": 8}	False
+Exam and Checker	0676	(x * x) * y = y * (y * x)	x * (y * z) = y * (z * x)	4408	4364	False	False	False	False	19	0	15	4284,4291,4293,4314,4321,4343,4358,4362,4369,4396,4433,4445,4470,4482,4608	{"untried": 14, "refuted": 1}	False
+Exam and Checker	0845	(x * y) * x = (y * x) * y	(x * y) * z = (y * z) * x	4636	4679	False	False	False	False	90	0	8	4599,4606,4608,4629,4658,4673,4677,4684	{"untried": 8}	False
+Exam and Checker	0848	(x * y) * x = (y * x) * y	(x * y) * z = x * (z * y)	4636	4515	False	False	False	False	10	0	2	4293,4406	{"untried": 2}	False
+Exam and Checker	0849	(x * y) * x = (y * x) * y	(x * y) * z = y * (x * z)	4636	4525	False	False	False	False	10	0	2	4343,4472	{"untried": 2}	False
+Exam and Checker	1030	(x * y) * x = x * y	(x * y) * z = z * (y * x)	377	4544	False	False	False	False	9	0	63	323,325,333,335,378,384,385,3308,3318,3345,3355,3511,3512,3519,3548,3549,3555,3556,3751,3917,3918,3924,3925,3954,3955,3961,4154,4155,4157,4158,4291,4293,4321,4399,4406,4436,4443,4629,4636,4658	{"untried": 40}	False
+Exam and Checker	1036	(x * y) * x = x * y	x * (x * y) = y * (y * x)	377	4293	False	False	False	False	24	0	3	3306,3318	{"untried": 2}	False
+Exam and Checker	1104	(x * y) * x = y * (x * y)	(x * y) * z = (x * z) * y	4443	4673	False	False	False	False	40	0	7	4321,4433,4435,4445,4606,4608,4636	{"untried": 7}	False
+Exam and Checker	1181	(x * y) * x = y * x	(x * y) * y = y * (y * x)	385	4405	False	False	False	False	9	0	66	323,325,333,335,377,378,384,3308,3318,3345,3355,3511,3512,3519,3548,3549,3555,3556,3751,3917,3918,3924,3925,3954,3955,3961,4154,4155,4157,4158,4291,4293,4321,4399,4406,4436,4443,4629,4636,4658	{"untried": 40}	False
+Exam and Checker	1461	(x * y) * y = y * (y * x)	(x * y) * z = (y * z) * x	4405	4679	False	False	False	False	26	0	5	4396,4398,4673,4677,4684	{"untried": 5}	False
+Checker only	0049	(x * x) * y = (x * y) * x	x * (x * y) = y * x	4598	335	False	False	False	False	5	0	117	323,325,332,333,377,378,384,385,3308,3309,3315,3318,3345,3346,3352,3355,3509,3511,3512,3519,3521,3546,3548,3549,3555,3556,3558,3712,3714,3721,3725,3748,3751,3752,3759,3761,3917,3918,3924,3925,3927,3928,3951,3952,3954,3955,3961,4120,4121,4154,4155,4157,4158,4164,4165,4284,4290,4291,4293,4314,4320,4321,4396,4399,4406,4408,4433,4436,4443,4445,4472,4473,4479,4480,4599,4605,4606,4629,4636,4658	{"untried": 80}	False
+Checker only	0915	(x * y) * x = x * (x * y)	x * (y * z) = y * (x * z)	4398	4362	False	False	False	False	-	-	-	-	{}	-
+Checker only	0924	(x * y) * x = x * (y * x)	(x * y) * x = y * x	4435	385	False	False	False	False	160	0	9	333,3556,3925	{"untried": 3}	False
+Checker only	1212	(x * y) * x = y * x	x * y = y * x	385	43	False	False	False	False	9	0	55	323,325,333,335,377,378,384,3308,3318,3345,3355,3511,3512,3519,3548,3549,3555,3556,3751,3917,3918,3924,3925,3954,3955,3961,4154,4155,4157,4158,4291,4293,4321,4399,4406,4436,4443,4629,4636,4658	{"proved": 40}	False
+Checker only	1220	(x * y) * y = (y * x) * x	(x * y) * y = y * x	4658	384	False	False	False	False	9	0	62	323,325,333,335,377,378,385,3308,3318,3345,3355,3511,3512,3519,3548,3549,3555,3556,3751,3917,3918,3924,3925,3954,3955,3961,4154,4155,4157,4158,4291,4293,4321,4399,4406,4436,4443,4629,4636	{"untried": 39}	False
+Exam Difficulty Threshold Check	0089	(x * x) * y = (x * y) * y	(x * y) * y = x * y	4599	378	False	False	False	False	1799	0	5	375,4121	{"untried": 2}	False
+Exam Difficulty Threshold Check	0412	(x * x) * y = x * (y * x)	x * (y * z) = z * (y * x)	4433	4369	False	False	False	False	-	-	-	-	{}	-

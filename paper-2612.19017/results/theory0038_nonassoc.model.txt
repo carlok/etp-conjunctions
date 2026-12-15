@@ -1,0 +1,38 @@
+interpretation( 5, [number=1, seconds=0], [
+
+        function(c1, [ 0 ]),
+
+        function(c2, [ 1 ]),
+
+        function(c3, [ 2 ]),
+
+        function(*(_,_), [
+			   3, 0, 4, 3, 3,
+			   3, 1, 1, 3, 3,
+			   3, 2, 2, 3, 3,
+			   3, 3, 3, 3, 3,
+			   3, 0, 4, 3, 3 ])
+]).
+
+============================== end of model ==========================
+
+============================== STATISTICS ============================
+
+For domain size 5.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.01 seconds).
+Ground clauses: seen=151, kept=151.
+Selections=557, assignments=2667, propagations=10663, current_models=1.
+Rewrite_terms=151724, rewrite_bools=25540, indexes=33700.
+Rules_from_neg_clauses=390, cross_offs=5958.
+
+============================== end of statistics =====================
+
+------ process 73299 exit (max_models) ------
+
+User_CPU=0.01, System_CPU=0.00, Wall_clock=0.
+
+Exiting with 1 model.
+
+Process 73299 exit (max_models) Tue Dec 15 21:46:08 2026
+The process finished Tue Dec 15 21:46:08 2026

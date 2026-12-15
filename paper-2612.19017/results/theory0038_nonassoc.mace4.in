@@ -1,0 +1,9 @@
+assign(max_seconds, 60).
+assign(end_size, 12).
+formulas(assumptions).
+(x*x)*y = (x*y)*x.
+(x*y)*z = x*(z*y).
+end_of_list.
+formulas(goals).
+(x*y)*z = x*(y*z).
+end_of_list.

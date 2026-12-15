@@ -1,0 +1,561 @@
+{"theory": "0038", "A": 4598, "B": 4515, "C": 4358, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [3, 0, 4, 3, 3, 3, 1, 1, 3, 3, 3, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 0, 4, 3, 3]}
+{"theory": "0038", "A": 4598, "B": 4515, "C": 4512, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [3, 0, 4, 3, 3, 3, 1, 1, 3, 3, 3, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 0, 4, 3, 3]}
+{"theory": "0038", "A": 4598, "B": 4515, "C": 4673, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [3, 0, 4, 3, 3, 3, 1, 1, 3, 3, 3, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 0, 4, 3, 3]}
+{"theory": "0049", "A": 4598, "B": 335, "C": 323, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 325, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 332, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 333, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 377, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 378, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 384, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 385, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3308, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3309, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3315, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3318, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3345, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3346, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3352, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3355, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3509, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3511, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3512, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3519, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3521, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3546, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3548, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3549, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3555, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3556, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3558, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3712, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3714, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3721, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3725, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3748, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3751, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3752, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3759, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3761, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3917, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3918, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3924, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3925, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3927, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3928, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3951, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3952, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3954, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3955, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 3961, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4120, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4121, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4154, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4155, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4157, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4158, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4164, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4165, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4284, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4290, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4314, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4320, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4396, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4399, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4408, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4433, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4445, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4472, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4473, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4479, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4480, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4599, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4605, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4606, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4636, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0049", "A": 4598, "B": 335, "C": 4658, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0054", "A": 4598, "B": 333, "C": 359, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0054", "A": 4598, "B": 333, "C": 3456, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0054", "A": 4598, "B": 333, "C": 3862, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0054", "A": 4598, "B": 333, "C": 4380, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0089", "A": 4599, "B": 378, "C": 375, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0089", "A": 4599, "B": 378, "C": 4121, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0218", "A": 4606, "B": 4515, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0218", "A": 4606, "B": 4515, "C": 4408, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0218", "A": 4606, "B": 4515, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0584", "A": 4445, "B": 377, "C": 323, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0584", "A": 4445, "B": 377, "C": 3511, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0584", "A": 4445, "B": 377, "C": 3712, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0584", "A": 4445, "B": 377, "C": 3721, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0584", "A": 4445, "B": 377, "C": 3917, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0584", "A": 4445, "B": 377, "C": 4398, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0584", "A": 4445, "B": 377, "C": 4442, "census": "untried", "E": "CounterSatisfiable", "status": "refuted", "n": 5, "table": [2, 2, 2, 2, 4, 3, 2, 2, 3, 4, 2, 2, 2, 3, 4, 4, 3, 3, 3, 4, 4, 4, 4, 4, 4]}
+{"theory": "0584", "A": 4445, "B": 377, "C": 4599, "census": "untried", "E": "CounterSatisfiable", "status": "refuted", "n": 5, "table": [2, 3, 2, 3, 4, 2, 2, 2, 2, 4, 2, 2, 2, 3, 4, 3, 4, 3, 3, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4321, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4433, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4435, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4442, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4599, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4606, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4608, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4629, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4636, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4658, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4673, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4677, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "0600", "A": 4445, "B": 4679, "C": 4684, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "0601", "A": 4445, "B": 4684, "C": 4321, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 2, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0601", "A": 4445, "B": 4684, "C": 4433, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 2, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0601", "A": 4445, "B": 4684, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0601", "A": 4445, "B": 4684, "C": 4442, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 2, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0601", "A": 4445, "B": 4684, "C": 4599, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 2, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0601", "A": 4445, "B": 4684, "C": 4608, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 2, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0601", "A": 4445, "B": 4684, "C": 4658, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 2, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0610", "A": 4445, "B": 323, "C": 359, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0610", "A": 4445, "B": 323, "C": 3456, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0610", "A": 4445, "B": 323, "C": 3659, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0610", "A": 4445, "B": 323, "C": 3862, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0649", "A": 4408, "B": 4673, "C": 4293, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0649", "A": 4408, "B": 4673, "C": 4396, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0649", "A": 4408, "B": 4673, "C": 4398, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0649", "A": 4408, "B": 4673, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0649", "A": 4408, "B": 4673, "C": 4606, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0649", "A": 4408, "B": 4673, "C": 4608, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0649", "A": 4408, "B": 4673, "C": 4636, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4284, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4291, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4293, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4314, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4321, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4343, "census": "refuted", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4358, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 7, 3, 4, 3, 3, 3, 3, 7, 3, 3, 3, 6, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4362, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 7, 3, 4, 3, 3, 3, 3, 7, 3, 3, 3, 6, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4369, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 7, 3, 4, 3, 3, 3, 3, 7, 3, 3, 3, 6, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4396, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4433, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4445, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4470, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4482, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0676", "A": 4408, "B": 4364, "C": 4608, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 5, 5, 3, 4, 4, 5, 5, 5, 4, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4399, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4636, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0687", "A": 387, "B": 4443, "C": 4658, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4636, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0691", "A": 387, "B": 4399, "C": 4658, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4399, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4636, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0692", "A": 387, "B": 4436, "C": 4658, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4284, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4291, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4293, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4314, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4321, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4343, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4358, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [1, 3, 3, 4, 4, 4, 7, 4, 4, 4, 6, 4, 4, 7, 4, 4, 5, 4, 6, 7, 4, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4362, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [1, 3, 3, 4, 4, 4, 7, 4, 4, 4, 6, 4, 4, 7, 4, 4, 5, 4, 6, 7, 4, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4369, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [1, 3, 3, 4, 4, 4, 7, 4, 4, 4, 6, 4, 4, 7, 4, 4, 5, 4, 6, 7, 4, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4635, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 2, 2, 2, 2, 2, 2, 2, 2]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4636, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 2, 2, 2, 2, 2, 2, 2, 2]}
+{"theory": "0775", "A": 4629, "B": 4364, "C": 4658, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 2, 2, 2, 2, 2, 2, 2, 2]}
+{"theory": "0845", "A": 4636, "B": 4679, "C": 4599, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0845", "A": 4636, "B": 4679, "C": 4606, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0845", "A": 4636, "B": 4679, "C": 4608, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0845", "A": 4636, "B": 4679, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0845", "A": 4636, "B": 4679, "C": 4658, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0845", "A": 4636, "B": 4679, "C": 4673, "census": "untried", "E": "ResourceOut", "status": "refuted", "mace4": "timeout_or_other", "n": 8, "table": [1, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3], "note": "Mace4 sizes 2-12, 150 s; Vampire 120 s no proof"}
+{"theory": "0845", "A": 4636, "B": 4679, "C": 4677, "census": "untried", "E": "ResourceOut", "status": "refuted", "mace4": "timeout_or_other", "n": 8, "table": [1, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3], "note": "Mace4 sizes 2-12, 150 s; Vampire 120 s no proof"}
+{"theory": "0845", "A": 4636, "B": 4679, "C": 4684, "census": "untried", "E": "ResourceOut", "status": "refuted", "mace4": "timeout_or_other", "n": 8, "table": [1, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "note": "Mace4 sizes 2-12, 150 s; Vampire 120 s no proof"}
+{"theory": "0848", "A": 4636, "B": 4515, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0848", "A": 4636, "B": 4515, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0849", "A": 4636, "B": 4525, "C": 4343, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0849", "A": 4636, "B": 4525, "C": 4472, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0924", "A": 4435, "B": 385, "C": 333, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0924", "A": 4435, "B": 385, "C": 3556, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "0924", "A": 4435, "B": 385, "C": 3925, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 323, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 325, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 333, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 335, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 378, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 385, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3308, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3318, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3345, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3355, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3511, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3512, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3519, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3548, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3549, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3555, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3556, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3751, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3917, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3918, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3924, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3925, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3954, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3955, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 3961, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4154, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4155, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4157, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4158, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4291, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4293, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4321, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4399, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4406, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4436, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4443, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4629, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4636, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1020", "A": 377, "B": 384, "C": 4658, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 323, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 325, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 333, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 335, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 378, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 384, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 385, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3308, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3318, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3345, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3355, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3511, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3512, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3519, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3548, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3549, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3555, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3556, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3751, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3917, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3918, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3924, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3925, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3954, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3955, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 3961, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4154, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4155, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4157, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4158, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4399, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4636, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1030", "A": 377, "B": 4544, "C": 4658, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1036", "A": 377, "B": 4293, "C": 3306, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1036", "A": 377, "B": 4293, "C": 3318, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1104", "A": 4443, "B": 4673, "C": 4321, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 4, 4, 2, 4, 4, 4, 4, 3, 4, 2, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1104", "A": 4443, "B": 4673, "C": 4433, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 4, 4, 2, 4, 4, 4, 4, 3, 4, 2, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1104", "A": 4443, "B": 4673, "C": 4435, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 4, 4, 2, 4, 4, 4, 4, 3, 4, 2, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1104", "A": 4443, "B": 4673, "C": 4445, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1104", "A": 4443, "B": 4673, "C": 4606, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 4, 4, 2, 4, 4, 4, 4, 3, 4, 2, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1104", "A": 4443, "B": 4673, "C": 4608, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 3, 3, 3, 4, 3, 2, 3, 3, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 2, 3, 3]}
+{"theory": "1104", "A": 4443, "B": 4673, "C": 4636, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [0, 2, 4, 4, 4, 3, 4, 2, 4, 4, 2, 4, 4, 4, 4, 3, 4, 2, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1109", "A": 4443, "B": 4515, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1109", "A": 4443, "B": 4515, "C": 4408, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1109", "A": 4443, "B": 4515, "C": 4606, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4293, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4396, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4398, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4399, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4405, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4408, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4599, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4606, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4608, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4629, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4636, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4658, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 6, "table": [2, 3, 4, 4, 4, 4, 3, 2, 5, 5, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4673, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4677, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "1146", "A": 4406, "B": 4679, "C": 4684, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "1181", "A": 385, "B": 4405, "C": 323, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 325, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 333, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 335, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 377, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 378, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 384, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3308, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3318, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3345, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3355, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3511, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3512, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3519, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3548, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3549, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3555, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3556, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3751, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3917, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3918, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3924, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3925, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3954, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3955, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 3961, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4154, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4155, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4157, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4158, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4399, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4636, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1181", "A": 385, "B": 4405, "C": 4658, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 323, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 325, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 333, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 377, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 378, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 384, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3308, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3318, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3345, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3355, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3511, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3512, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3519, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3548, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3549, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3555, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3556, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3751, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3917, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3918, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3924, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3925, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3954, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3955, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 3961, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4154, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4155, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4157, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4158, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4291, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4293, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4321, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4399, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4406, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4436, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4443, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4629, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4636, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1199", "A": 385, "B": 335, "C": 4658, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 323, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 333, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 335, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 377, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 378, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 384, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3308, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3318, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3345, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3355, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3511, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3512, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3519, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3548, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3549, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3555, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3556, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3751, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3917, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3918, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3924, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3925, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3954, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3955, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 3961, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4154, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4155, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4157, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4158, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4291, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4293, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4321, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4399, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4406, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4436, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4443, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4629, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4636, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1201", "A": 385, "B": 325, "C": 4658, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 323, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 325, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 333, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 335, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 377, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 378, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 384, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3308, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3318, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3345, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3355, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3511, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3512, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3519, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3548, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3549, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3555, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3556, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3751, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3917, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3918, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3924, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3925, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3954, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3955, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 3961, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4154, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4155, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4157, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4158, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4291, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4293, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4321, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4399, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4406, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4436, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4443, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4629, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4636, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1212", "A": 385, "B": 43, "C": 4658, "census": "proved", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 323, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 325, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 333, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 335, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 377, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 378, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 385, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3308, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3318, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3345, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3355, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3511, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3512, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3519, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3548, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3549, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3555, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3556, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3751, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3917, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3918, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3924, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3925, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3954, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3955, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 3961, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4154, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4155, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4157, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4158, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4399, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1220", "A": 4658, "B": 384, "C": 4636, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1227", "A": 4658, "B": 4525, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1227", "A": 4658, "B": 4525, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4284, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4291, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4293, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4314, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4321, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4343, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 5, "table": [1, 2, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4358, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [1, 3, 3, 4, 4, 7, 4, 4, 4, 4, 5, 4, 4, 4, 7, 4, 6, 4, 5, 7, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4362, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [1, 3, 3, 4, 4, 7, 4, 4, 4, 4, 5, 4, 4, 4, 7, 4, 6, 4, 5, 7, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1248", "A": 4658, "B": 4364, "C": 4369, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [1, 3, 3, 4, 4, 7, 4, 4, 4, 4, 5, 4, 4, 4, 7, 4, 6, 4, 5, 7, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"theory": "1458", "A": 4405, "B": 384, "C": 323, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 325, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 333, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 335, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 377, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 378, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 385, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3308, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3318, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3345, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3355, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3511, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3512, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3519, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3548, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3549, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3555, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3556, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3751, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3917, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3918, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3924, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3925, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3954, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3955, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 3961, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4154, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4155, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4157, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4158, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4291, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4293, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4321, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4399, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4406, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4436, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4443, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4629, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4636, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1458", "A": 4405, "B": 384, "C": 4658, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1461", "A": 4405, "B": 4679, "C": 4396, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1461", "A": 4405, "B": 4679, "C": 4398, "census": "untried", "E": "Theorem", "status": "proved"}
+{"theory": "1461", "A": 4405, "B": 4679, "C": 4673, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "1461", "A": 4405, "B": 4679, "C": 4677, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+{"theory": "1461", "A": 4405, "B": 4679, "C": 4684, "census": "untried", "E": "ResourceOut", "status": "refuted", "n": 8, "table": [3, 3, 5, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}

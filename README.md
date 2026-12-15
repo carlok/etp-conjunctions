@@ -25,6 +25,7 @@ nontrivial model up to size 16, and E and Vampire find no proof in 60 s.
 | `src/` | GPU sweep (`sweep_gpu.cu`), CPU reference evaluator, census, prover driver, checks |
 | `pod/` | scripts used on rented Runpod machines (the API key is read from `RUNPOD_API_KEY` and never stored) |
 | `tests/` | unit tests of the evaluator and of the status logic |
+| `paper-2612.19017/` | the 37 two-axiom theories of arXiv:2612.19017 in the census: 561 guesses, 472 proved, 89 refuted, 0 open |
 
 ## Reproducing
 
