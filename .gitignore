@@ -1,0 +1,7 @@
+.venv/
+vendor/
+build/
+work/
+data/
+logs/
+.DS_Store

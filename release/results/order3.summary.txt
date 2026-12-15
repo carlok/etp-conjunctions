@@ -1,0 +1,8 @@
+facts 51468
+('open', 'open') 2430
+('proved', 'e') 43883
+('refuted', 'e') 1360
+('refuted', 'model') 3795
+open 2430
+proved 43883
+refuted 5155

@@ -1,0 +1,32 @@
+collapse base-open 13262
+collapse base-refuted 15406
+collapse maxorder=1 proved 1
+collapse maxorder=2 proved 71
+collapse maxorder=3 open 4
+collapse maxorder=3 proved 3415
+collapse maxorder=3 refuted 20
+collapse maxorder=4 base-open 13262
+collapse maxorder=4 base-refuted 15406
+collapse maxorder=4 open 4668
+collapse maxorder=4 proved 282965
+collapse maxorder=4 refuted 5270
+collapse open 4672
+collapse proved 286452
+collapse refuted 5290
+noncollapse base-open 253
+noncollapse base-refuted 1370
+noncollapse maxorder=2 proved 424
+noncollapse maxorder=2 refuted 12
+noncollapse maxorder=3 open 2426
+noncollapse maxorder=3 proved 43300
+noncollapse maxorder=3 refuted 5123
+noncollapse maxorder=4 base-open 253
+noncollapse maxorder=4 base-refuted 1370
+noncollapse maxorder=4 open 130
+noncollapse maxorder=4 proved 12811
+noncollapse maxorder=4 refuted 322
+noncollapse maxorder=4 untried 4016458
+noncollapse open 2556
+noncollapse proved 56535
+noncollapse refuted 5457
+noncollapse untried 4016458

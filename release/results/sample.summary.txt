@@ -1,0 +1,22 @@
+facts 1000
+('open', 'open') 130
+('proved', 'e') 543
+('proved', 'esched') 2
+('proved', 'vampire') 1
+('refuted', 'e') 87
+('refuted', 'model') 237
+open 130
+proved 546
+refuted 324
+bucket ('1', 'open') 58
+bucket ('1', 'proved') 159
+bucket ('1', 'refuted') 33
+bucket ('10-99', 'open') 25
+bucket ('10-99', 'proved') 120
+bucket ('10-99', 'refuted') 105
+bucket ('2-9', 'open') 38
+bucket ('2-9', 'proved') 98
+bucket ('2-9', 'refuted') 114
+bucket ('>=100', 'open') 9
+bucket ('>=100', 'proved') 169
+bucket ('>=100', 'refuted') 72

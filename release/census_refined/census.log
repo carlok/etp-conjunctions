@@ -1,0 +1,3 @@
+rows=649253 incomparable_pairs=971963 pairs_with_emergent=943834 collapse_pairs=319140
+descent: weakening_steps=4709922 strongest_facts=4393958 base_facts=1830613
+base_facts 1830613 collapse 41641 noncollapse 1788972

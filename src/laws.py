@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+"""Law compiler for the ETP laws of order <= 4.
+
+Parses equational_theories/Generated/All4x4Tables/src/equations.txt
+(lines `def EquationN (G: Type*) [Magma G] := ∀ x y : G, lhs = rhs`),
+numbers variables by first occurrence (lhs, then rhs), and compiles each law to a
+"form" (pair of binary-tree shapes) plus the variable index of every leaf.
+
+The generated C header `lawprog.h` holds:
+  - LAW_FORM[i], LAW_NVARS[i], LAW_LEAVES[i] (six leaf slots, packed 4 bits each)
+  - one evaluation routine per form, used by the CPU reference and the CUDA kernel.
+
+Usage:
+  python3 -I src/laws.py <equations.txt> <out_dir>
+writes <out_dir>/lawprog.h and <out_dir>/laws.json.
+"""
+import json
+import re
+import sys
+
+NLAWS = 4694
+MAXV = 6
+
+# ---------------------------------------------------------------- parsing
+
+TOK = re.compile(r"\s*(◇|\(|\)|[a-z]\w*)")
+
+
+def tokenize(s):
+    pos, out = 0, []
+    s = s.strip()
+    while pos < len(s):
+        m = TOK.match(s, pos)
+        if not m:
+            raise ValueError(f"bad token at {pos} in {s!r}")
+        out.append(m.group(1))
+        pos = m.end()
+    return out
+
+
+def parse_term(tokens):
+    """Fully parenthesised binary terms. A bare chain a ◇ b ◇ c is rejected."""
+    pos = 0
+
+    def atom():
+        nonlocal pos
+        t = tokens[pos]
+        if t == "(":
+            pos += 1
+            e = expr()
+            assert tokens[pos] == ")", tokens
+            pos += 1
+            return e
+        assert re.fullmatch(r"[a-z]\w*", t), t
+        pos += 1
+        return t
+
+    def expr():
+        nonlocal pos
+        a = atom()
+        if pos < len(tokens) and tokens[pos] == "◇":
+            pos += 1
+            b = atom()
+            if pos < len(tokens) and tokens[pos] == "◇":
+                raise ValueError(f"ambiguous chain in {tokens}")
+            return (a, b)
+        return a
+
+    e = expr()
+    assert pos == len(tokens), tokens
+    return e
+
+
+LINE = re.compile(r"def Equation(\d+) \(G: Type\*\) \[Magma G\] := ∀ ([a-z ]+) : G, (.*)$")
+
+
+def parse_file(path):
+    laws = []
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if not line:
+            continue
+        m = LINE.match(line)
+        if not m:
+            raise ValueError(f"cannot parse {line!r}")
+        num, binders, body = int(m.group(1)), m.group(2).split(), m.group(3)
+        lhs_s, rhs_s = body.split(" = ")
+        lhs, rhs = parse_term(tokenize(lhs_s)), parse_term(tokenize(rhs_s))
+        laws.append(dict(id=num, binders=binders, lhs=lhs, rhs=rhs, text=body))
+    laws.sort(key=lambda d: d["id"])
+    assert [d["id"] for d in laws] == list(range(1, len(laws) + 1)), "ids not contiguous"
+    return laws
+
+
+# ---------------------------------------------------------------- terms
+
+
+def leaves(t):
+    return [t] if isinstance(t, str) else leaves(t[0]) + leaves(t[1])
+
+
+def nops(t):
+    return 0 if isinstance(t, str) else 1 + nops(t[0]) + nops(t[1])
+
+
+def shape(t):
+    return "L" if isinstance(t, str) else "(" + shape(t[0]) + shape(t[1]) + ")"
+
+
+def show(t):
+    if isinstance(t, str):
+        return t
+    a = show(t[0]) if isinstance(t[0], str) else "(" + show(t[0]) + ")"
+    b = show(t[1]) if isinstance(t[1], str) else "(" + show(t[1]) + ")"
+    return f"{a} ◇ {b}"
+
+
+def mirror(t):
+    return t if isinstance(t, str) else (mirror(t[1]), mirror(t[0]))
+
+
+def normal_key(lhs, rhs):
+    """Rename variables by first occurrence; returns a hashable key."""
+    names = {}
+    for v in leaves(lhs) + leaves(rhs):
+        names.setdefault(v, len(names))
+
+    def ren(t):
+        return names[t] if isinstance(t, str) else (ren(t[0]), ren(t[1]))
+
+    return (ren(lhs), ren(rhs))
+
+
+def compile_law(d):
+    lv = leaves(d["lhs"]) + leaves(d["rhs"])
+    var_ix = {}
+    for v in lv:
+        var_ix.setdefault(v, len(var_ix))
+    assert set(var_ix) == set(d["binders"]), (d["id"], var_ix, d["binders"])
+    form = (shape(d["lhs"]), shape(d["rhs"]))
+    return dict(
+        id=d["id"],
+        text=d["text"],
+        nvars=len(var_ix),
+        order=nops(d["lhs"]) + nops(d["rhs"]),
+        form=form,
+        leaves=[var_ix[v] for v in lv],
+    )
+
+
+# ---------------------------------------------------------------- code generation
+
+
+def shape_expr(sh, leaf_names, op):
+    """C expression for a tree shape string, consuming leaf_names in order."""
+    it = iter(leaf_names)
+    pos = 0
+
+    def go():
+        nonlocal pos
+        c = sh[pos]
+        if c == "L":
+            pos += 1
+            return next(it)
+        assert c == "("
+        pos += 1
+        a = go()
+        b = go()
+        assert sh[pos] == ")"
+        pos += 1
+        return f"{op}({a},{b})"
+
+    e = go()
+    assert pos == len(sh)
+    return e
+
+
+def gen_header(compiled, forms):
+    out = []
+    w = out.append
+    w("/* Generated by src/laws.py from ETP equations.txt. Do not edit. */")
+    w("#ifndef LAWPROG_H\n#define LAWPROG_H")
+    w(f"#define NLAWS {len(compiled)}")
+    w(f"#define NWORDS {(len(compiled) + 31) // 32}")
+    w(f"#define NFORMS {len(forms)}")
+    w("#ifndef LAW_CONST\n#define LAW_CONST static const\n#endif")
+    # per law: form (8 bits) | nvars (4 bits) <<8 | leaves 6 x 4 bits <<12 ... needs 36 bits -> two words
+    w("/* LAW_A[i] = form | nvars<<8 | nleaves<<12 ; LAW_B[i] = leaf j var index in bits 4j..4j+3 */")
+    a_vals, b_vals = [], []
+    for c in compiled:
+        a_vals.append(c["form_id"] | (c["nvars"] << 8) | (len(c["leaves"]) << 12))
+        b = 0
+        for j, v in enumerate(c["leaves"]):
+            b |= v << (4 * j)
+        b_vals.append(b)
+    w("LAW_CONST unsigned int LAW_A_INIT[NLAWS] = {" + ",".join(map(str, a_vals)) + "};")
+    w("LAW_CONST unsigned int LAW_B_INIT[NLAWS] = {" + ",".join(map(str, b_vals)) + "};")
+    # form evaluators: macro FORM_CASES(OP, LEAF, BODY_FAIL) expanded by the includer.
+    # The includer defines:
+    #   OP(a,b)    table lookup
+    #   LEAF(j)    value of leaf j for the current assignment
+    w("/* shapes of each form, for the generic (any n) evaluator */")
+    w("LAW_CONST char *const FORM_LHS[NFORMS] = {" + ",".join('"%s"' % f[0] for f in forms) + "};")
+    w("LAW_CONST char *const FORM_RHS[NFORMS] = {" + ",".join('"%s"' % f[1] for f in forms) + "};")
+    w("/* FORM_DISPATCH(f, LOOP): the includer defines OP(a,b), LEAF(j) and LOOP(lhs_expr, rhs_expr). */")
+    w("#define FORM_DISPATCH(f, LOOP) switch (f) { \\")
+    for fid, (ls, rs) in enumerate(forms):
+        nl = ls.count("L")
+        lnames = [f"LEAF({j})" for j in range(nl)]
+        rnames = [f"LEAF({j})" for j in range(nl, nl + rs.count("L"))]
+        le = shape_expr(ls, lnames, "OP")
+        re_ = shape_expr(rs, rnames, "OP")
+        w(f"  case {fid}: LOOP({le}, {re_}) /* {ls} = {rs} */ \\")
+    w("  default: break; }")
+    w("#endif")
+    return "\n".join(out) + "\n"
+
+
+def main():
+    src, out_dir = sys.argv[1], sys.argv[2]
+    laws = parse_file(src)
+    assert len(laws) == NLAWS, len(laws)
+    compiled = [compile_law(d) for d in laws]
+    forms = sorted({c["form"] for c in compiled}, key=lambda f: (len(f[0]) + len(f[1]), f))
+    fidx = {f: i for i, f in enumerate(forms)}
+    for c in compiled:
+        c["form_id"] = fidx[c["form"]]
+    assert max(c["nvars"] for c in compiled) <= MAXV
+    assert max(c["order"] for c in compiled) <= 4
+    # duals: mirror both sides, find the ETP id of the result (up to renaming and side swap)
+    key2id = {}
+    for d in laws:
+        for k in (normal_key(d["lhs"], d["rhs"]), normal_key(d["rhs"], d["lhs"])):
+            key2id.setdefault(k, d["id"])
+    duals = []
+    for d in laws:
+        ml, mr = mirror(d["lhs"]), mirror(d["rhs"])
+        k = normal_key(ml, mr)
+        duals.append(key2id[k])
+    with open(f"{out_dir}/lawprog.h", "w") as f:
+        f.write(gen_header(compiled, forms))
+    with open(f"{out_dir}/laws.json", "w") as f:
+        json.dump(
+            dict(
+                forms=forms,
+                laws=[
+                    dict(id=c["id"], text=c["text"], nvars=c["nvars"], order=c["order"],
+                         form=c["form_id"], leaves=c["leaves"], dual=duals[i])
+                    for i, c in enumerate(compiled)
+                ],
+            ),
+            f,
+        )
+    from collections import Counter
+    print("laws", len(compiled), "forms", len(forms))
+    print("nvars histogram", sorted(Counter(c["nvars"] for c in compiled).items()))
+    print("order histogram", sorted(Counter(c["order"] for c in compiled).items()))
+
+
+if __name__ == "__main__":
+    main()

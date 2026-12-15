@@ -1,0 +1,7 @@
+formulas(assumptions).
+x = y * (y * (x * y)).
+x = y * ((y * x) * x).
+end_of_list.
+formulas(goals).
+x = y.
+end_of_list.

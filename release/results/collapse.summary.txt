@@ -1,0 +1,15 @@
+facts 45219
+('open', 'open') 4670
+('proved', 'e') 35214
+('proved', 'esched') 51
+('proved', 'vampire') 7
+('refuted', 'e') 1042
+('refuted', 'esched') 47
+('refuted', 'model') 4065
+('refuted', 'vampire') 123
+open 4670
+proved 35272
+refuted 5277
+bucket ('collapse', 'open') 4670
+bucket ('collapse', 'proved') 35272
+bucket ('collapse', 'refuted') 5277

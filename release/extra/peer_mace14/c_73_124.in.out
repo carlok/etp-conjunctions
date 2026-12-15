@@ -1,0 +1,266 @@
+============================== Mace4 =================================
+Mace4 (64) version 2009-11A, November 2009.
+Process 90511 was started by USER on HOST,
+Mon Dec 14 08:58:14 2026
+The command was "mace4 -n 2 -N 14 -t 90 -f c_73_124.in".
+============================== end of head ===========================
+
+============================== INPUT =================================
+
+% Reading from file c_73_124.in
+
+
+formulas(assumptions).
+x = y * (y * (x * y)).
+x = y * ((y * x) * x).
+end_of_list.
+
+formulas(goals).
+x = y.
+end_of_list.
+    % assign(domain_size, 2) -> assign(start_size, 2).
+    % assign(domain_size, 2) -> assign(end_size, 2).
+
+% From the command line: assign(domain_size, 2).
+
+% From the command line: assign(end_size, 14).
+
+% From the command line: assign(max_seconds, 90).
+
+============================== end of input ==========================
+
+============================== PROCESS NON-CLAUSAL FORMULAS ==========
+
+% Formulas that are not ordinary clauses:
+1 x = y # label(non_clause) # label(goal).  [goal].
+
+============================== end of process non-clausal formulas ===
+
+============================== CLAUSES FOR SEARCH ====================
+
+formulas(mace4_clauses).
+x = y * (y * (x * y)).
+x = y * ((y * x) * x).
+c2 != c1.
+end_of_list.
+
+============================== end of clauses for search =============
+
+% There are no natural numbers in the input.
+
+============================== DOMAIN SIZE 2 =========================
+
+=== Mace4 starting on domain size 2. ===
+
+============================== STATISTICS ============================
+
+For domain size 2.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=9, kept=9.
+Selections=3, assignments=5, propagations=4, current_models=0.
+Rewrite_terms=19, rewrite_bools=6, indexes=4.
+Rules_from_neg_clauses=4, cross_offs=4.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 3 =========================
+
+=== Mace4 starting on domain size 3. ===
+
+============================== STATISTICS ============================
+
+For domain size 3.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=19, kept=19.
+Selections=4, assignments=9, propagations=13, current_models=0.
+Rewrite_terms=56, rewrite_bools=15, indexes=20.
+Rules_from_neg_clauses=6, cross_offs=16.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 4 =========================
+
+=== Mace4 starting on domain size 4. ===
+
+============================== STATISTICS ============================
+
+For domain size 4.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=33, kept=33.
+Selections=8, assignments=23, propagations=13, current_models=0.
+Rewrite_terms=89, rewrite_bools=26, indexes=35.
+Rules_from_neg_clauses=1, cross_offs=34.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 5 =========================
+
+=== Mace4 starting on domain size 5. ===
+
+============================== STATISTICS ============================
+
+For domain size 5.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=51, kept=51.
+Selections=9, assignments=28, propagations=24, current_models=0.
+Rewrite_terms=122, rewrite_bools=34, indexes=53.
+Rules_from_neg_clauses=4, cross_offs=57.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 6 =========================
+
+=== Mace4 starting on domain size 6. ===
+
+============================== STATISTICS ============================
+
+For domain size 6.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=73, kept=73.
+Selections=11, assignments=40, propagations=40, current_models=0.
+Rewrite_terms=192, rewrite_bools=52, indexes=88.
+Rules_from_neg_clauses=3, cross_offs=93.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 7 =========================
+
+=== Mace4 starting on domain size 7. ===
+
+============================== STATISTICS ============================
+
+For domain size 7.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=99, kept=99.
+Selections=14, assignments=61, propagations=71, current_models=0.
+Rewrite_terms=315, rewrite_bools=86, indexes=145.
+Rules_from_neg_clauses=7, cross_offs=190.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 8 =========================
+
+=== Mace4 starting on domain size 8. ===
+
+============================== STATISTICS ============================
+
+For domain size 8.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=129, kept=129.
+Selections=18, assignments=94, propagations=92, current_models=0.
+Rewrite_terms=465, rewrite_bools=132, indexes=209.
+Rules_from_neg_clauses=4, cross_offs=334.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 9 =========================
+
+=== Mace4 starting on domain size 9. ===
+
+============================== STATISTICS ============================
+
+For domain size 9.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=163, kept=163.
+Selections=22, assignments=131, propagations=135, current_models=0.
+Rewrite_terms=667, rewrite_bools=187, indexes=311.
+Rules_from_neg_clauses=7, cross_offs=565.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 10 ========================
+
+=== Mace4 starting on domain size 10. ===
+
+============================== STATISTICS ============================
+
+For domain size 10.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=201, kept=201.
+Selections=31, assignments=221, propagations=248, current_models=0.
+Rewrite_terms=1145, rewrite_bools=318, indexes=547.
+Rules_from_neg_clauses=11, cross_offs=1092.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 11 ========================
+
+=== Mace4 starting on domain size 11. ===
+
+============================== STATISTICS ============================
+
+For domain size 11.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=243, kept=243.
+Selections=42, assignments=344, propagations=384, current_models=0.
+Rewrite_terms=1770, rewrite_bools=498, indexes=842.
+Rules_from_neg_clauses=11, cross_offs=1803.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 12 ========================
+
+=== Mace4 starting on domain size 12. ===
+
+============================== STATISTICS ============================
+
+For domain size 12.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=289, kept=289.
+Selections=61, assignments=576, propagations=677, current_models=0.
+Rewrite_terms=3041, rewrite_bools=849, indexes=1459.
+Rules_from_neg_clauses=19, cross_offs=3406.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 13 ========================
+
+=== Mace4 starting on domain size 13. ===
+
+============================== STATISTICS ============================
+
+For domain size 13.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.01 seconds).
+Ground clauses: seen=339, kept=339.
+Selections=98, assignments=1067, propagations=1324, current_models=0.
+Rewrite_terms=5804, rewrite_bools=1611, indexes=2827.
+Rules_from_neg_clauses=37, cross_offs=7310.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 14 ========================
+
+=== Mace4 starting on domain size 14. ===
+
+============================== STATISTICS ============================
+
+For domain size 14.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.01 seconds).
+Ground clauses: seen=393, kept=393.
+Selections=191, assignments=2395, propagations=3160, current_models=0.
+Rewrite_terms=13327, rewrite_bools=3663, indexes=6540.
+Rules_from_neg_clauses=84, cross_offs=17955.
+
+============================== end of statistics =====================
+
+------ process 90511 exit (exhausted) ------
+
+User_CPU=0.01, System_CPU=0.00, Wall_clock=0.
+
+Exiting with failure.
+
+Process 90511 exit (exhausted) Mon Dec 14 08:58:14 2026
+The process finished Mon Dec 14 08:58:14 2026

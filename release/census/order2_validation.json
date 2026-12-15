@@ -1,0 +1,12 @@
+{
+ "rows_projected": 58,
+ "closed_sets": 59,
+ "lefloch_reps": 59,
+ "lefloch_reps_distinct_closures": 59,
+ "lefloch_closures_all_closed": true,
+ "closed_sets_not_in_lefloch": [],
+ "lefloch_generating_implications": 129,
+ "implications_failing_in_our_data": [],
+ "graph_disagreements": [],
+ "graph_edges_ours": 453
+}
