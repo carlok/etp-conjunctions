@@ -1,0 +1,134 @@
+============================== Mace4 =================================
+Mace4 (64) version 2009-11A, November 2009.
+Process 99380 was started by USER on HOST,
+Tue Dec 15 22:15:05 2026
+The command was "mace4 -f q01.in".
+============================== end of head ===========================
+
+============================== INPUT =================================
+
+% Reading from file q01.in
+
+assign(max_seconds,120).
+assign(start_size,2).
+assign(end_size,8).
+
+formulas(assumptions).
+m(m(x,x),y) = n(y,m(x,y)).
+n(m(x,y),x) = m(x,y).
+m(n(x,y),y) = n(x,m(y,y)).
+end_of_list.
+
+formulas(goals).
+n(n(y,m(z,y)),n(y,m(z,y))) = n(m(n(n(n(y,m(z,y)),m(z,y)),z),z),m(m(z,z),y)).
+end_of_list.
+
+============================== end of input ==========================
+
+============================== PROCESS NON-CLAUSAL FORMULAS ==========
+
+% Formulas that are not ordinary clauses:
+1 n(n(y,m(z,y)),n(y,m(z,y))) = n(m(n(n(n(y,m(z,y)),m(z,y)),z),z),m(m(z,z),y)) # label(non_clause) # label(goal).  [goal].
+
+============================== end of process non-clausal formulas ===
+
+============================== CLAUSES FOR SEARCH ====================
+
+formulas(mace4_clauses).
+m(m(x,x),y) = n(y,m(x,y)).
+n(m(x,y),x) = m(x,y).
+m(n(x,y),y) = n(x,m(y,y)).
+n(n(c1,m(c2,c1)),n(c1,m(c2,c1))) != n(m(n(n(n(c1,m(c2,c1)),m(c2,c1)),c2),c2),m(m(c2,c2),c1)).
+end_of_list.
+
+============================== end of clauses for search =============
+
+% There are no natural numbers in the input.
+
+============================== DOMAIN SIZE 2 =========================
+
+============================== STATISTICS ============================
+
+For domain size 2.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=13, kept=13.
+Selections=16, assignments=31, propagations=33, current_models=0.
+Rewrite_terms=434, rewrite_bools=79, indexes=70.
+Rules_from_neg_clauses=2, cross_offs=2.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 3 =========================
+
+============================== STATISTICS ============================
+
+For domain size 3.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=28, kept=28.
+Selections=91, assignments=269, propagations=566, current_models=0.
+Rewrite_terms=4615, rewrite_bools=871, indexes=806.
+Rules_from_neg_clauses=30, cross_offs=115.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 4 =========================
+
+============================== STATISTICS ============================
+
+For domain size 4.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.02 seconds).
+Ground clauses: seen=49, kept=49.
+Selections=4492, assignments=17948, propagations=44205, current_models=0.
+Rewrite_terms=295541, rewrite_bools=68036, indexes=36535.
+Rules_from_neg_clauses=2187, cross_offs=17419.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 5 =========================
+
+============================== MODEL =================================
+
+interpretation( 5, [number=1, seconds=0], [
+
+        function(c1, [ 0 ]),
+
+        function(c2, [ 1 ]),
+
+        function(m(_,_), [
+			   0, 0, 0, 0, 0,
+			   2, 3, 2, 1, 2,
+			   4, 4, 4, 4, 4,
+			   3, 3, 4, 3, 4,
+			   4, 4, 4, 4, 4 ]),
+
+        function(n(_,_), [
+			   0, 1, 3, 3, 4,
+			   0, 1, 2, 3, 4,
+			   0, 2, 4, 4, 4,
+			   0, 3, 2, 3, 4,
+			   0, 2, 4, 4, 4 ])
+]).
+
+============================== end of model ==========================
+
+============================== STATISTICS ============================
+
+For domain size 5.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.70 seconds).
+Ground clauses: seen=76, kept=76.
+Selections=631209, assignments=3155966, propagations=699185, current_models=1.
+Rewrite_terms=9065533, rewrite_bools=1931758, indexes=481660.
+Rules_from_neg_clauses=37137, cross_offs=428983.
+
+============================== end of statistics =====================
+
+User_CPU=0.70, System_CPU=0.17, Wall_clock=1.
+
+Exiting with 1 model.
+
+Process 99380 exit (max_models) Tue Dec 15 22:15:06 2026
+The process finished Tue Dec 15 22:15:06 2026

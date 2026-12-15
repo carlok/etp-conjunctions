@@ -1,0 +1,126 @@
+============================== Mace4 =================================
+Mace4 (64) version 2009-11A, November 2009.
+Process 99397 was started by USER on HOST,
+Tue Dec 15 22:15:05 2026
+The command was "mace4 -f q11.in".
+============================== end of head ===========================
+
+============================== INPUT =================================
+
+% Reading from file q11.in
+
+assign(max_seconds,120).
+assign(start_size,2).
+assign(end_size,8).
+
+formulas(assumptions).
+m(m(x,x),y) = n(y,m(x,y)).
+n(m(x,y),x) = m(x,y).
+m(n(x,y),y) = n(x,m(y,y)).
+fp(x,y) = n(m(x,x),m(y,y)).
+end_of_list.
+
+formulas(goals).
+fp(fp(x,y),y) = fp(x,y).
+end_of_list.
+
+============================== end of input ==========================
+
+============================== PROCESS NON-CLAUSAL FORMULAS ==========
+
+% Formulas that are not ordinary clauses:
+1 fp(fp(x,y),y) = fp(x,y) # label(non_clause) # label(goal).  [goal].
+
+============================== end of process non-clausal formulas ===
+
+============================== CLAUSES FOR SEARCH ====================
+
+formulas(mace4_clauses).
+m(m(x,x),y) = n(y,m(x,y)).
+n(m(x,y),x) = m(x,y).
+m(n(x,y),y) = n(x,m(y,y)).
+fp(x,y) = n(m(x,x),m(y,y)).
+fp(fp(c1,c2),c2) != fp(c1,c2).
+end_of_list.
+
+============================== end of clauses for search =============
+
+% There are no natural numbers in the input.
+
+============================== DOMAIN SIZE 2 =========================
+
+============================== STATISTICS ============================
+
+For domain size 2.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=17, kept=17.
+Selections=15, assignments=29, propagations=35, current_models=0.
+Rewrite_terms=247, rewrite_bools=44, indexes=47.
+Rules_from_neg_clauses=10, cross_offs=10.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 3 =========================
+
+============================== STATISTICS ============================
+
+For domain size 3.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=37, kept=37.
+Selections=260, assignments=776, propagations=1350, current_models=0.
+Rewrite_terms=9065, rewrite_bools=1738, indexes=1459.
+Rules_from_neg_clauses=151, cross_offs=485.
+
+============================== end of statistics =====================
+
+============================== DOMAIN SIZE 4 =========================
+
+============================== MODEL =================================
+
+interpretation( 4, [number=1, seconds=0], [
+
+        function(c1, [ 0 ]),
+
+        function(c2, [ 0 ]),
+
+        function(fp(_,_), [
+			   1, 2, 2, 2,
+			   2, 2, 2, 2,
+			   2, 2, 2, 2,
+			   1, 2, 2, 2 ]),
+
+        function(m(_,_), [
+			   3, 3, 3, 3,
+			   2, 2, 2, 2,
+			   2, 2, 2, 2,
+			   1, 1, 2, 1 ]),
+
+        function(n(_,_), [
+			   3, 2, 2, 1,
+			   3, 2, 2, 1,
+			   1, 2, 2, 2,
+			   3, 2, 2, 1 ])
+]).
+
+============================== end of model ==========================
+
+============================== STATISTICS ============================
+
+For domain size 4.
+
+Current CPU time: 0.00 seconds (total CPU time: 0.00 seconds).
+Ground clauses: seen=65, kept=65.
+Selections=141, assignments=543, propagations=1685, current_models=1.
+Rewrite_terms=7618, rewrite_bools=1190, indexes=746.
+Rules_from_neg_clauses=84, cross_offs=586.
+
+============================== end of statistics =====================
+
+User_CPU=0.00, System_CPU=0.00, Wall_clock=0.
+
+Exiting with 1 model.
+
+Process 99397 exit (max_models) Tue Dec 15 22:15:05 2026
+The process finished Tue Dec 15 22:15:05 2026

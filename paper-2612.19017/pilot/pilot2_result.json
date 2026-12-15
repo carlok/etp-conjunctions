@@ -1,0 +1,34 @@
+{
+ "axioms": {
+  "A1": "(x\u00b7x)\u00b7y = y\u2218(x\u00b7y)",
+  "A2": "(x\u00b7y)\u2218x = x\u00b7y",
+  "A3": "(x\u2218y)\u00b7y = x\u2218(y\u00b7y)"
+ },
+ "summary": {
+  "models": 66,
+  "implied": 10,
+  "candidates": 1,
+  "status": {
+   "proved": 1
+  },
+  "proved_two_variable": 0,
+  "cores": {
+   "(('A1', 'A3'),)": 1
+  }
+ },
+ "laws": [
+  {
+   "law": "(x \u00b7 x) \u00b7 x = (x \u2218 x) \u00b7 x",
+   "idx": 8103,
+   "one_variable": true,
+   "status": "proved",
+   "e_steps": 9,
+   "cores": [
+    [
+     "A1",
+     "A3"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+[
+ {
+  "q": 1,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 5
+ },
+ {
+  "q": 2,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 3,
+  "drop": null,
+  "n_defs": 1,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 4,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 1,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 5,
+  "drop": 3,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 6,
+  "drop": 1,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 7,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 3
+ },
+ {
+  "q": 8,
+  "drop": null,
+  "n_defs": 1,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 9,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 10,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 1,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 11,
+  "drop": null,
+  "n_defs": 1,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 4
+ },
+ {
+  "q": 12,
+  "drop": null,
+  "n_defs": 1,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 4
+ },
+ {
+  "q": 13,
+  "drop": null,
+  "n_defs": 1,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 4
+ },
+ {
+  "q": 14,
+  "drop": null,
+  "n_defs": 1,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 3
+ },
+ {
+  "q": 15,
+  "drop": 2,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 3
+ },
+ {
+  "q": 16,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 17,
+  "drop": 1,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "GaveUp",
+  "answer": "does_not_follow",
+  "min_size": 3
+ },
+ {
+  "q": 18,
+  "drop": 3,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 3
+ },
+ {
+  "q": 19,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 1,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 20,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 5
+ },
+ {
+  "q": 21,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 1,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 22,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 3
+ },
+ {
+  "q": 23,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 24,
+  "drop": null,
+  "n_defs": 1,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 25,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 1,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 4
+ },
+ {
+  "q": 26,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 1,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 27,
+  "drop": 1,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "Theorem",
+  "answer": "follows"
+ },
+ {
+  "q": 28,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 1,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 4
+ },
+ {
+  "q": 29,
+  "drop": null,
+  "n_defs": 1,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 4
+ },
+ {
+  "q": 30,
+  "drop": null,
+  "n_defs": 0,
+  "n_extra": 0,
+  "E": "ResourceOut",
+  "answer": "does_not_follow",
+  "min_size": 3
+ }
+]
