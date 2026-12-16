@@ -25,6 +25,7 @@ as is ETP itself (see `LICENSE`).
 | `extra/etp_extra_magmas.tsv` | 564 distinct finite magmas of order 5–197 collected from the ETP repository, with law vectors |
 | `extra/families/*.tsv.zst` | distinct law vectors of structured families of order 5–8 (translation-invariant, affine, f(x)+g(y) mod n) |
 | `extra/peer_mace14/` | Mace4 inputs and outputs (sizes 2–14) for 8 open collapse facts of order ≤ 3; two of them contain the size-13 countermodels |
+| `extra/finite_probe/` | the 53 Mace4-exhausted collapses run with finiteness axioms (injective ⇔ surjective) and without: `summary.tsv` (one line per pair), `m53.jsonl` (every run, proofs included; temporary paths replaced by `TMPDIR/`), controls `austin40.tsv`, `neg40.tsv`, `controls.jsonl`, run scripts. 49 collapses are proved for all finite magmas; for infinite magmas all 53 are still open (WRITEUP.md) |
 | `census/census_meta.txt` | the 1,415 ETP equivalence classes (representatives, class of every law, implied classes) |
 | `census/rows_summary.txt` | per-source row counts and consistency checks of the census run |
 | `census/pairs_emergent.tsv.zst` | the census table: one line per incomparable class pair with a guessed emergent law |

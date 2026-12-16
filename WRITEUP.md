@@ -117,7 +117,29 @@ both, once on the Mac and again in stage 4).
   fact is flagged).
 
 The open lists (`results/*.open.tsv`) are candidates for implications that might hold for finite magmas
-only, or that are simply hard. Nothing here distinguishes the two.
+only, or that are simply hard. The census alone cannot tell them apart. The next section tests 53 of them.
+
+### Finite or infinite: the 53 Mace4-exhausted collapses (added 2026-12-16)
+
+The 53 open collapse facts for which Mace4 finds no nontrivial model at sizes 9–16 were given to the provers again.
+This time the problem included axioms that hold in every finite magma: a map from a finite set to itself is
+injective if and only if it is surjective. The axioms cover the left and right translations y ↦ a◇y and y ↦ y◇a and
+the squaring map x ↦ x◇x (set LRS). A second set adds x ↦ x◇(x◇x) and x ↦ (x◇x)◇x (set full). A proof with these
+axioms proves the implication for every finite magma, but not for infinite ones (`src/finite_probe.py`).
+
+- Controls (Vampire, 60 s). Positive: 40 implications that ETP lists as holding only for finite magmas
+  (`Austin_implications.txt`). With LRS, 38 of 40 are proved. Without it, 0 are proved and 10 are shown to have a
+  model. Negative: 40 collapses with a known finite countermodel. With LRS or full, 0 are proved.
+- **49 of the 53 collapses are proved for all finite magmas.** Vampire with LRS, Vampire with full, and E with LRS
+  each give a proof at 300 s, for the same 49. These include E73 ∧ E124 and E206 ∧ E274.
+- Without the finiteness axioms, Vampire (1,800 s) proves none of the 53. Its satisfiability schedule (600 s)
+  finds no model for any of them. So whether these 49 also collapse in infinite magmas is still open. Several of
+  the laws involved (65, 73, 124, 206, 476, 1518) are of Austin type: ETP gives nontrivial infinite models for
+  them, while their finite models are left quasigroups. That fits finite-only collapses, but none was shown here.
+- Four pairs remain open with no result of any kind: (1486, 3549), (1519, 3918), (2126, 3917), (2128, 3512).
+
+Data: `release/extra/finite_probe/` (`summary.tsv` has one line per pair; `m53.jsonl` holds every run, with the
+proofs).
 
 ## What did not work, and the GPU question
 

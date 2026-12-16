@@ -410,3 +410,19 @@ Times are UTC. Machine: Apple M3 Pro (11 cores, 36 GB) unless stated.
 - Countermodel vectors unchanged (saturations carry no models), so the refined census was not rerun.
   `bash src/make_release.sh`: 66 files, 62 MB. README edited, its SHA256SUMS line refreshed, `shasum -c` 66 OK.
   WRITEUP.md, release/README.md, drafts/zulip.md updated (backups `work/*.prev4.md`).
+
+## 2026-12-16 — finite vs infinite on the 53 Mace4-exhausted collapses (laptop, no pod)
+
+- `m53.tsv`: the 53 open collapse facts that Mace4 exhausted at sizes 9–16 (`release/extra/finite_probe/`).
+- `src/finite_probe.py` adds finiteness as FOL axioms: inj ⇔ surj for L_a, R_a, S(x)=x◇x (set LRS), plus
+  x↦x◇(x◇x) and x↦(x◇x)◇x (set full). A proof under these axioms holds for every finite magma.
+- Controls, Vampire 60 s (`scripts/run_controls.sh` → `controls.jsonl`): 40 Austin implications (seed 20261216):
+  LRS 38 Theorem; none 0 Theorem, 10 CounterSatisfiable. 40 refuted collapses with finite countermodels:
+  0 proofs under LRS or full.
+- Finite phase, 300 s (`scripts/run_main.sh`): vampire-fin-LRS, vampire-fin-full, esched-fin-LRS each 49 Theorem,
+  4 Unknown; the same 49. Not proved: (1486,3549), (1519,3918), (2126,3917), (2128,3512).
+- Plain Vampire casc 1800 s, no finiteness axioms, 10 jobs: 53/53 Unknown (10,804 s).
+- Vampire portfolio casc_sat 600 s, 4 jobs (`scripts/run_sat.sh`): 53/53 Unknown/Timeout (8,399 s).
+  A first start with 10 jobs was stopped after a desktop crash, before any record was written.
+- Reading: 49 collapses proved for all finite magmas; the infinite case stays open (no proof, no saturation).
+- Published copies of `m53.jsonl` and `controls.jsonl` have temporary paths replaced by `TMPDIR/`.

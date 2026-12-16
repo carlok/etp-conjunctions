@@ -15,6 +15,10 @@ prover results for parts of it.
 Two collapse guesses with both laws of order 3 are still open: E73 ∧ E124 and E206 ∧ E274. Mace4 finds no
 nontrivial model up to size 16, and E and Vampire find no proof in 60 s.
 
+Update 2026-12-16: both of them, and 47 more of the 53 collapses that Mace4 left open at sizes 9–16, are proved for
+all **finite** magmas by adding injective ⇔ surjective axioms. Whether they also hold for infinite magmas is still
+open (WRITEUP.md, `release/extra/finite_probe/`).
+
 ## Contents
 
 | path | what |
