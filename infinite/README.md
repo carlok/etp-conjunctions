@@ -49,6 +49,34 @@ parities of x and y and the order of x and y (`src/piecewise_integers.cpp` and `
 6,349,920 candidates, tested on a box of integers): for none of the 4,044 facts open at the time does a candidate
 satisfy A and B and violate C.
 
+**Third pass, same day (40 minutes): a simulation, not a proof.** `src/ti_greedy_sim.cpp` simulates the greedy
+construction of a translation-invariant magma x ◇ y = x·f(x⁻¹y) on a free group, the infinite version of the second
+pass. Here f is a finite partial map on reduced words. A run first fixes f at the identity, either to a fresh
+generator or to the identity itself, which makes x ◇ x = x. Then each step gives f one more value, a fresh generator,
+at a blocked argument or at an arbitrary word already in play, and adds the values the two laws force until nothing
+changes. A contradiction rules out that order of choices only, and a run without one proves nothing.
+
+On the 19 classes of the 36 pairs, over 10 random orders of 100 steps: with x ◇ x = x, 14 classes survive every order,
+(1728, 4436) survives 7 and (124, 4436) survives 6, while (476, 2041), (477, 4314) and (1519, 3318) never survive.
+With a fresh value at the identity, only (476, 2041) survives, in every order. E agrees on the idempotent side: in 12
+s it proves that exactly those three classes collapse once x ◇ x = x is added, and it proves nothing for the other 16.
+So the simulation points to idempotent translation-invariant models for 16 classes, to a non-idempotent one for E476 ∧
+E2041, and to nothing for (477, 4314) and (1519, 3318).
+
+How much a surviving run means was measured on 1,000 collapses that the census already proves, where no model exists
+(5 random orders of 40 steps, both starts): 966 never survive and 11 survive all 5 orders of one start. Of the 1,812
+pairs A, B behind the open facts that are proved for finite magmas, 893 survive all 5 orders of one start (49%,
+against 1.1%) and 810 never survive; `results/ti_greedy_sim.tsv` has the counts. That gap suggests that much of the
+open list has translation-invariant infinite models. But the control collapses are ones a prover finds easily, so the
+comparison may flatter the simulation, and for a single pair a surviving run is weak evidence. A first version of the
+program, which never fixed f at the identity, let five proved collapses survive 400 steps.
+
+No survivor was certified. With x ◇ x = x as a third law, `greedy_complete` runs out of time (4 s) on all 16 classes.
+The laws that surviving runs of the first version seemed to satisfy were also given to it with A and B: 143
+combinations at 3 s gave no model and 130 proofs of collapse, so most of those laws were artefacts of a partial f, and
+the 13 left, at 45 s, gave 12 timeouts and one more collapse. A proof needs the engine that this pass did not build: a
+symbolic extension lemma for f, with its own checker.
+
 **How many of these hold for finite magmas?** With the finiteness axioms of `src/finite_probe.py` (set LRS), Vampire
 proves 1,883 of the 3,096 facts with a greedy model for every finite magma, within 3 s each. For collapses it is
 982 of 1,273. So most of these facts are true for finite magmas and false in general. The same holds for what
@@ -169,6 +197,7 @@ lake build Certs                 # every bulk certificate (hours)
 |---|---|
 | `results/refuted.tsv` | the 3,201 refuted facts: method, finite status, Lean module |
 | `results/still_open.tsv` | the 4,027 facts still open, with finite status where tested |
+| `results/ti_greedy_sim.tsv` | third pass: for each open pair, how many of 5 simulated orders survive, per start (evidence only) |
 | `results/greedy_certificates.jsonl.zst` | rules and forced entries for every greedy model |
 | `results/linear_models.jsonl`, `strongest_linear_models.jsonl.zst`, `cyclotomic_models.jsonl`, `translation_invariant_models.jsonl` | explicit finite models |
 | `results/strongest_collapse.tsv.zst` | a verdict for each of the 33,340 strongest collapses |

@@ -481,3 +481,33 @@ Times are UTC. Machine: Apple M3 Pro (11 cores, 36 GB) unless stated.
   of x and y (160,000), on the sign of y − x (8,000), on sign and one parity, 12 maps (5,971,968), `piecewise_integers.cpp`.
   0 hits on all 4,044 open facts. Both programs find the planted facts of a two-fact test file.
 - Fixed in `infinite/README.md`: the command block under "Reproducing" had been re-wrapped into running text.
+
+## 2026-12-26, night — third pass: greedy f on a free group, simulated (same workspace, 40 minutes, Claude Fable 5.2)
+
+- `infinite/src/ti_greedy_sim.cpp`: partial f on reduced words of a free group (`AB=1`: free abelian). Law instances are
+  matched against the graph of f with the first variable at the identity; an instance whose only undefined product is
+  the top one forces a value; a universally forced value is reported as `RIGID`; more than `MAXD` values as `CASCADE`.
+  Arguments: `file steps MAXD work AB vec seed`. With seed 0, each step defines f at the oldest blocked argument. With a
+  seed, step 0 defines f at the identity (fresh generator, or the identity with `IDEM=1` in the environment) and every
+  second step takes a random word in play or a product of two or three. New values are fresh generators.
+  It is a simulation. `SURVIVES` means no contradiction in that run, nothing more.
+- Test laws: E4 ∧ E5 `RIGID`; E43, E3, E4512 alone survive with the expected forced values (f(h⁻¹) = h⁻¹f(h) for E43).
+- First version (no step at the identity, random products only). The 19 classes: 7 survived (65∧3548, 65∧4629,
+  73∧4436, 118∧3318, 124∧4436, 476∧2041, 476∧4629), 12 never. Control on 1,000 proved collapses, 5 orders of 40
+  steps: 59 survived at least once, 19 all five; five of those (706∧1023, 1315∧2660, 2240∧2900, 2909∧3345,
+  2909∧4157) survived 160 steps in 6 orders and four survived 400 steps, although E proves 706∧1023 and 2909∧4157
+  in about 30 lines. Cause: f was never defined at the identity, so instances with equal variables were never tested.
+- Second version (the one in the repo). The 19 classes, `100 800 4000000 0 0 seed`, seeds 1 to 10. `IDEM=0`: only
+  476∧2041 survives (10 of 10). `IDEM=1`: 14 classes 10 of 10, 1728∧4436 7, 124∧4436 6; never: 476∧2041, 477∧4314,
+  1519∧3318. E (`--auto`, 12 s) on A ∧ B ∧ E3 ⊢ x = y: Theorem for exactly these three, no proof for the other 16;
+  `greedy_complete` on A, B, E3 (`200 8 200 4000`): PROVED for the same three, LIM:time for the 16.
+- Control, second version, 1,000 proved collapses (`40 150 300000`, seeds 1 to 5). Survive k of 5 with `IDEM=0`:
+  0: 985, 1: 3, 2: 3, 3: 4, 4: 3, 5: 2. With `IDEM=1`: 0: 979, 1: 2, 2: 2, 3: 4, 4: 4, 5: 9. Better of the two:
+  0: 966, 5: 11. Of the five stubborn false survivors of the first version, 2240∧2900 still survives 160
+  steps in 3 of 3 orders and 2909∧3345 in 2 of 3.
+- The 1,812 pairs A, B of open facts proved for finite magmas, same settings. All 5 orders: 302 with `IDEM=0`, 656
+  with `IDEM=1`, 893 with one of the two; 810 never. Of the 36 pairs, 32 survive at least once.
+  Table: `infinite/results/ti_greedy_sim.tsv`.
+- Certification through `greedy_complete` of the laws that first-version survivors seemed to satisfy (4 classes): 143
+  combinations at 3 s, 0 models, 130 PROVED; the 13 left at 45 s: 12 LIM:time, 1 PROVED.
+- Not done: the symbolic engine and its checker. Nothing in the result tables changed.
