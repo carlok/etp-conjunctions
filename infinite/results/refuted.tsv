@@ -3183,3 +3183,20 @@ A	B	C	sets	method	extra	holds_in_finite	lean
 2669	2743	228	sample	greedy	-	not shown	B0143
 630	2466	23	sample	greedy	-	not shown	B0363
 1045	2038	2872	sample	greedy	-	yes	B0515
+616	4293	2	collapse	translation-invariant	Z7	no	-
+818	4658	2	collapse	translation-invariant	Z9	no	-
+826	2530	2	collapse	translation-invariant	Z14	no	-
+1023	2743	2	collapse	translation-invariant	Z14	no	-
+1478	1632	2	collapse	translation-invariant	Z9:Z2,k=8	no	-
+1478	4293	2	collapse	translation-invariant	Z9	no	-
+1482	1488	2	collapse	translation-invariant	Z17	no	-
+1482	4343	2	collapse	translation-invariant	Z17	no	-
+1488	4343	2	collapse	translation-invariant	Z17	no	-
+1921	2036	2	collapse	translation-invariant	Z9:Z2,k=8	no	-
+2036	4658	2	collapse	translation-invariant	Z9	no	-
+2041	2125	2	collapse	translation-invariant	Z17	no	-
+2041	4608	2	collapse	translation-invariant	Z17	no	-
+2125	4608	2	collapse	translation-invariant	Z17	no	-
+2696	4293	2	collapse	translation-invariant	Z9	no	-
+2862	4658	2	collapse	translation-invariant	Z7	no	-
+3115	4343	2644	sample	translation-invariant	Z9	no	-

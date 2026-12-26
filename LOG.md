@@ -456,3 +456,28 @@ Times are UTC. Machine: Apple M3 Pro (11 cores, 36 GB) unless stated.
 - Cyclotomic scan (e = 2 to q = 700, e = 3 to q = 110, e = 4 to 41, e = 5 at 11, e = 6 to 13): 8 facts, all
   re-checked on full tables.
 - Not done: the 36 remaining pairs, a human review, Lean proofs for the finite halves other than E73 ∧ E124.
+
+## 2026-12-26, evening — second pass on the open facts (same workspace, 30 minutes, Claude Fable 5.2)
+
+- New model class: translation-invariant magmas x ◇ y = x·f(x⁻¹y) on the groups Z_m ⋊ Z_r, with a depth-first search
+  over f that only fixes the values the laws ask for (`infinite/src/translation_invariant.cpp`). Run on the 1,956 open
+  facts not proved for finite magmas: Z5, Z6, Z7, S3 with a budget of 3·10⁵ law instances per fact and group; Z8 to
+  Z14, D4, D5, D6, Z2×Z4, Z3×Z3, Z2×Z6 with 4·10⁶; then with 10⁶: Z7⋊Z2, Z15, Z16, Z17, Z19, Z4×Z4, Z8×Z2, Z7⋊Z3, Z23, Z5×Z5, Z25,
+  Z5⋊Z4, Z21, Z9×Z3; with 2·10⁶: Z29, Z31, Z27, Z9⋊Z3, Z18, Z20, Z22, Z37, Z9⋊Z2, Z8⋊Z2 (k = 7 and k = 3), Z6×Z3,
+  Z10×Z2, Z41, Z13⋊Z3; Z17 again with 8·10⁶.
+  **17 facts refuted**: E616 ∧ E4293 ⊭ x = y (Z7), E818 ∧ E4658 ⊭ x = y (Z9), E826 ∧ E2530 ⊭ x = y (Z14), E1023 ∧
+  E2743 ⊭ x = y (Z14), E1478 ∧ E1632 ⊭ x = y (dihedral group of order 18), E1478 ∧ E4293 ⊭ x = y (Z9), E1482 ∧ E1488
+  ⊭ x = y (Z17), E1482 ∧ E4343 ⊭ x = y (Z17), E1488 ∧ E4343 ⊭ x = y (Z17), E1921 ∧ E2036 ⊭ x = y (dihedral group of
+  order 18), E2036 ∧ E4658 ⊭ x = y (Z9), E2041 ∧ E2125 ⊭ x = y (Z17), E2041 ∧ E4608 ⊭ x = y (Z17), E2125 ∧ E4608 ⊭ x
+  = y (Z17), E2696 ∧ E4293 ⊭ x = y (Z9), E2862 ∧ E4658 ⊭ x = y (Z7), E3115 ∧ E4343 ⊭ E2644 (Z9).
+  Each model was applied to every open fact (1 extra fact, from a mirrored model) and re-checked on its full table by
+  `translation_invariant_check.py`: 17 verified, 0 bad. Many searches stopped at the budget, so this is not exhaustive.
+- `results/refuted.tsv` (+17 rows, method `translation-invariant`, `holds_in_finite` = `no`), `results/still_open.tsv`
+  (−17), `results/translation_invariant_models.jsonl`. Now 3,201 refuted, 4,027 open. `strongest_collapse.tsv.zst` and the
+  325,082-guess totals were not recomputed.
+- The 36 pairs: Vampire `--mode casc -t 36s` on one pair per class, plain problem (no finiteness axioms): no proof for any of the 19.
+- Explicit operations on ℤ, box test only: ax + by + c with (a, b, c) depending on the sign of y − x (209,952
+  candidates, `piecewise_linear_integers.cpp`); one of 20 fixed maps (x, 2y + 1, ⌊x/2⌋, …) depending on the parities
+  of x and y (160,000), on the sign of y − x (8,000), on sign and one parity, 12 maps (5,971,968), `piecewise_integers.cpp`.
+  0 hits on all 4,044 open facts. Both programs find the planted facts of a two-fact test file.
+- Fixed in `infinite/README.md`: the command block under "Reproducing" had been re-wrapped into running text.

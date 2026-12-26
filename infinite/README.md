@@ -22,19 +22,37 @@ true for finite magmas and false in general. Both halves are proved in Lean (`le
 
 | set | open before | refuted here | still open |
 |---|---|---|---|
-| minimal collapse guesses | 4,670 | 1,348 | 3,322 |
+| minimal collapse guesses | 4,670 | 1,364 | 3,306 |
 | order ≤ 3 strongest guesses | 2,430 | 1,788 | 642 |
-| sample of non-collapse guesses | 130 | 50 | 80 |
-| distinct facts | 7,228 | **3,184** | 4,044 |
+| sample of non-collapse guesses | 130 | 51 | 79 |
+| distinct facts | 7,228 | **3,201** | 4,027 |
 
 By method: 2,435 greedy models from A and B alone, 453 found by adding a third law to the search, 215 found
-by adding a short rule or widening a family of forced entries, 73 linear models, 8 cyclotomic models. None of
+by adding a short rule or widening a family of forced entries, 73 linear models, 8 cyclotomic models,
+17 translation-invariant models (second pass, below). None of
 the 7,228 facts was proved true.
+
+**Second pass, same day (30 minutes).** Translation-invariant magmas x ◇ y = x·f(x⁻¹y) on small groups
+(`src/translation_invariant.cpp`, a depth-first search over f) refute 17 more facts, all with finite models: E616 ∧
+E4293 ⊭ x = y (Z7), E818 ∧ E4658 ⊭ x = y (Z9), E826 ∧ E2530 ⊭ x = y (Z14), E1023 ∧ E2743 ⊭ x = y (Z14), E1478 ∧ E1632
+⊭ x = y (dihedral group of order 18), E1478 ∧ E4293 ⊭ x = y (Z9), E1482 ∧ E1488 ⊭ x = y (Z17), E1482 ∧ E4343 ⊭ x = y
+(Z17), E1488 ∧ E4343 ⊭ x = y (Z17), E1921 ∧ E2036 ⊭ x = y (dihedral group of order 18), E2036 ∧ E4658 ⊭ x = y (Z9),
+E2041 ∧ E2125 ⊭ x = y (Z17), E2041 ∧ E4608 ⊭ x = y (Z17), E2125 ∧ E4608 ⊭ x = y (Z17), E2696 ∧ E4293 ⊭ x = y (Z9),
+E2862 ∧ E4658 ⊭ x = y (Z7), E3115 ∧ E4343 ⊭ E2644 (Z9). The models are in
+`results/translation_invariant_models.jsonl`, and `src/translation_invariant_check.py` re-checks them on full tables
+with every variable free. These rows have `holds_in_finite` = `no` in `results/refuted.tsv`. The table above includes
+them; the numbers under "All collapse guesses" below were not recomputed.
+
+The same pass found nothing for the 36 pairs: Vampire in CASC mode, 36 s on one pair of each of the 19 classes,
+without the finiteness axioms: no proof for any of the 19. Explicit operations on ℤ, chosen piece by piece by the
+parities of x and y and the order of x and y (`src/piecewise_integers.cpp` and `src/piecewise_linear_integers.cpp`,
+6,349,920 candidates, tested on a box of integers): for none of the 4,044 facts open at the time does a candidate
+satisfy A and B and violate C.
 
 **How many of these hold for finite magmas?** With the finiteness axioms of `src/finite_probe.py` (set LRS), Vampire
 proves 1,883 of the 3,096 facts with a greedy model for every finite magma, within 3 s each. For collapses it is
 982 of 1,273. So most of these facts are true for finite magmas and false in general. The same holds for what
-is left: 2,088 of the 4,044 facts still open are proved for all finite magmas, so no finite model search can refute
+is left: 2,088 of the 4,027 facts still open are proved for all finite magmas, so no finite model search can refute
 them.
 
 **All collapse guesses.** The census has 325,082. Most of those without a verdict had never been given to a prover
@@ -131,14 +149,17 @@ g++ -O2 -std=c++17 -o build/greedy_complete src/greedy_complete.cpp      # after
 g++ -O3 -std=c++17 -o build/nc_groebner src/nc_groebner.cpp
 export ETP_EQUATIONS=/path/to/equational_theories/data/equations.txt     # default: ../vendor/equational_theories/...
 
-python3 src/solve.py ../release/results/order3.open.tsv out.jsonl # greedy search (GNU xargs) python3 src/solve.py
-facts.tsv out.jsonl --extra 40 # with a third law python3 src/solve.py facts.tsv out.jsonl --extra '!abb>a=b' # with
-a rule: x ◇ y = y only if x = y python3 src/solve.py facts.tsv out.jsonl --wid 2 --img 2 # widen growing families
-python3 src/verify_ext.py out.jsonl ext.jsonl && python3 src/verify_sim.py out.jsonl python3 src/make_cert.py 73 124
-2 > lean/Demo.lean # one Lean certificate python3 src/certify.py out.jsonl status.jsonl 3600                       # many of them (after lake build)
+python3 src/solve.py ../release/results/order3.open.tsv out.jsonl       # greedy search (GNU xargs)
+python3 src/solve.py facts.tsv out.jsonl --extra 40                     # with a third law
+python3 src/solve.py facts.tsv out.jsonl --extra '!abb>a=b'             # with a rule: x ◇ y = y only if x = y
+python3 src/solve.py facts.tsv out.jsonl --wid 2 --img 2                # widen growing families
+python3 src/verify_ext.py out.jsonl ext.jsonl && python3 src/verify_sim.py out.jsonl
+python3 src/make_cert.py 73 124 2 > lean/Demo.lean                      # one Lean certificate
+python3 src/certify.py out.jsonl status.jsonl 3600                      # many of them (after lake build)
 python3 src/finite_class.py 3 fin.jsonl 3600 out.jsonl                  # which ones hold in every finite magma (Vampire)
-python3 src/linear_primes.py facts.tsv primes.jsonl && python3
-src/linear_candidates.py lin.jsonl primes.jsonl python3 src/linear_models.py lin.jsonl models.jsonl
+python3 src/linear_primes.py facts.tsv primes.jsonl && python3 src/linear_candidates.py lin.jsonl primes.jsonl
+python3 src/linear_models.py lin.jsonl models.jsonl
+python3 src/translation_invariant_check.py                              # re-check the translation-invariant models (numpy)
 
 cd lean && lake build            # framework, checker, headline theorems (about 2 minutes)
 lake build Certs                 # every bulk certificate (hours)
@@ -146,10 +167,10 @@ lake build Certs                 # every bulk certificate (hours)
 
 | path | what |
 |---|---|
-| `results/refuted.tsv` | the 3,184 refuted facts: method, finite status, Lean module |
-| `results/still_open.tsv` | the 4,044 facts still open, with finite status where tested |
+| `results/refuted.tsv` | the 3,201 refuted facts: method, finite status, Lean module |
+| `results/still_open.tsv` | the 4,027 facts still open, with finite status where tested |
 | `results/greedy_certificates.jsonl.zst` | rules and forced entries for every greedy model |
-| `results/linear_models.jsonl`, `strongest_linear_models.jsonl.zst`, `cyclotomic_models.jsonl` | explicit finite models |
+| `results/linear_models.jsonl`, `strongest_linear_models.jsonl.zst`, `cyclotomic_models.jsonl`, `translation_invariant_models.jsonl` | explicit finite models |
 | `results/strongest_collapse.tsv.zst` | a verdict for each of the 33,340 strongest collapses |
 | `results/population_sample.tsv.zst` | the random sample of 6,000 guesses |
 | `results/finite_proofs.jsonl.zst` | Vampire proofs of the finite collapses and implications |

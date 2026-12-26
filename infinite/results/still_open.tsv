@@ -451,7 +451,6 @@ A	B	C	sets	holds_in_finite
 616	3951	2	collapse	not shown
 616	4157	2	collapse	not shown
 616	4164	2	collapse	yes
-616	4293	2	collapse	not shown
 616	4605	2	collapse	not shown
 616	4658	2	collapse	not shown
 617	3881	2	collapse	not shown
@@ -878,7 +877,6 @@ A	B	C	sets	holds_in_finite
 818	3961	2	collapse	not shown
 818	3962	2	collapse	not shown
 818	4165	2	collapse	not shown
-818	4658	2	collapse	not shown
 819	1076	2	collapse	yes
 819	1286	2	collapse	yes
 819	3352	2	collapse	not shown
@@ -894,7 +892,6 @@ A	B	C	sets	holds_in_finite
 826	1478	2	collapse	not shown
 826	2493	2	collapse	not shown
 826	2497	2	collapse	yes
-826	2530	2	collapse	not shown
 826	2543	2	collapse	not shown
 826	2912	2	collapse	not shown
 826	2937	2	collapse	not shown
@@ -1095,7 +1092,6 @@ A	B	C	sets	holds_in_finite
 1023	1279	2	collapse	yes
 1023	2531	2	collapse	yes
 1023	2700	2	collapse	yes
-1023	2743	2	collapse	not shown
 1023	3546	2	collapse	yes
 1023	3555	2	collapse	not shown
 1023	4080	2	collapse	yes
@@ -1747,12 +1743,10 @@ A	B	C	sets	holds_in_finite
 1451	2700	2	collapse	yes
 1451	4443	2	collapse	not shown
 1454	3558	2	collapse	not shown
-1478	1632	2	collapse	not shown
 1478	1682	2	collapse	not shown
 1478	1685	2	collapse	not shown
 1478	3558	2	collapse	not shown
 1478	4290	2	collapse	not shown
-1478	4293	2	collapse	not shown
 1478	4658	2	collapse	not shown
 1479	1489	2	collapse	not shown
 1479	1516	2	collapse	yes
@@ -1773,7 +1767,6 @@ A	B	C	sets	holds_in_finite
 1479	4629	2	collapse	not shown
 1479	4636	2	collapse	not shown
 1480	3870	2	collapse	not shown
-1482	1488	2	collapse	not shown
 1482	1685	2	collapse	not shown
 1482	1922	2	collapse	not shown
 1482	2041	2	collapse	not shown
@@ -1806,7 +1799,6 @@ A	B	C	sets	holds_in_finite
 1482	4155	2	collapse	not shown
 1482	4165	2	collapse	not shown
 1482	4291	2	collapse	not shown
-1482	4343	2	collapse	not shown
 1482	4436	2	collapse	not shown
 1482	4588	2	collapse	not shown
 1482	4629	2	collapse	not shown
@@ -1822,7 +1814,6 @@ A	B	C	sets	holds_in_finite
 1488	3140	2	collapse	yes
 1488	3555	2	collapse	not shown
 1488	3961	2	collapse	not shown
-1488	4343	2	collapse	not shown
 1489	1647	2	collapse	not shown
 1489	1682	2	collapse	not shown
 1489	1840	2	collapse	not shown
@@ -2216,7 +2207,6 @@ A	B	C	sets	holds_in_finite
 1897	3462	2	collapse	not shown
 1897	4629	2	collapse	not shown
 1921	1922	2	collapse	not shown
-1921	2036	2	collapse	not shown
 1921	3457	2	collapse	not shown
 1921	3521	2	collapse	not shown
 1921	4293	2	collapse	not shown
@@ -2286,12 +2276,10 @@ A	B	C	sets	holds_in_finite
 2036	3951	2	collapse	not shown
 2036	4293	2	collapse	not shown
 2036	4605	2	collapse	not shown
-2036	4658	2	collapse	not shown
 2037	4658	2	collapse	not shown
 2038	2910	2	collapse	yes
 2040	4293	2	collapse	not shown
 2041	2087	2	collapse	not shown
-2041	2125	2	collapse	not shown
 2041	2303	2	collapse	not shown
 2041	2506	2	collapse	not shown
 2041	2540	2	collapse	not shown
@@ -2300,7 +2288,6 @@ A	B	C	sets	holds_in_finite
 2041	2912	2	collapse	not shown
 2041	3555	2	collapse	not shown
 2041	3961	2	collapse	not shown
-2041	4608	2	collapse	not shown
 2043	2700	2	collapse	yes
 2043	4443	2	collapse	not shown
 2050	2700	2	collapse	yes
@@ -2434,7 +2421,6 @@ A	B	C	sets	holds_in_finite
 2125	4273	2	collapse	not shown
 2125	4291	2	collapse	not shown
 2125	4406	2	collapse	not shown
-2125	4608	2	collapse	not shown
 2125	4629	2	collapse	not shown
 2127	2254	2	collapse	yes
 2127	2257	2	collapse	yes
@@ -2908,7 +2894,6 @@ A	B	C	sets	holds_in_finite
 2696	3315	2	collapse	not shown
 2696	3518	2	collapse	not shown
 2696	3555	2	collapse	not shown
-2696	4293	2	collapse	not shown
 2697	2937	2	collapse	yes
 2697	2946	2	collapse	not shown
 2697	3318	2	collapse	yes
@@ -2982,7 +2967,6 @@ A	B	C	sets	holds_in_finite
 2862	3558	2	collapse	not shown
 2862	4290	2	collapse	not shown
 2862	4293	2	collapse	not shown
-2862	4658	2	collapse	not shown
 2863	2937	2	collapse	yes
 2863	3140	2	collapse	yes
 2863	4155	2	collapse	yes
@@ -4026,7 +4010,6 @@ A	B	C	sets	holds_in_finite
 1894	2043	3862	sample	not shown
 2496	3309	2293	sample	yes
 3868	4293	3659	sample	not shown
-3115	4343	2644	sample	not shown
 3546	4158	4442	sample	not shown
 1838	2043	2238	sample	not shown
 466	1028	436	sample	not shown

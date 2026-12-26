@@ -20,7 +20,7 @@ all **finite** magmas by adding injective ⇔ surjective axioms. Whether they al
 open (WRITEUP.md, `release/extra/finite_probe/`).
 
 Update 2026-12-26 (`infinite/`): E73 ∧ E124 and E206 ∧ E274 do **not** collapse in general. They have a model on ℕ, checked in
-Lean. So do 17 of the 53 pairs. Of the 7,228 open facts, 3,184 are refuted, most by infinite models.
+Lean. So do 17 of the 53 pairs. Of the 7,228 open facts, 3,201 are refuted, most by infinite models.
 
 ## Contents
 
