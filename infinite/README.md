@@ -106,7 +106,8 @@ certifies 189 further strongest collapses.
 ## Limits
 
 - A fact without a model here is still open. The engine gives up on size and time limits.
-- "Not shown" in the finite column means that Vampire did not find a proof in 3 s, not that a finite model exists.
+- "Not shown" in the finite column means that Vampire did not find a proof in its time limit (3 s, or 2 s for the facts
+  still open), not that a finite model exists.
 - The engine's own PROVED verdicts carry no proof object. Every such verdict counted above was confirmed by E or
   Vampire.
 - One bug was found and fixed on the way: with inductive families on, an expansion could drop hypotheses and report
