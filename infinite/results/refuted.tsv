@@ -1,0 +1,3185 @@
+A	B	C	sets	method	extra	holds_in_finite	lean
+50	676	2	collapse	greedy	-	yes	B0117
+50	677	2	collapse	greedy	-	yes	B0343
+50	707	2	collapse	greedy	-	yes	B0417
+50	713	2	collapse	greedy	-	yes	B0294
+50	2503	2	collapse	greedy	-	not shown	B0426
+50	2912	2	collapse	greedy	E40	not shown	B0563
+50	3115	2	collapse	greedy	-	not shown	B0427
+56	707	2	collapse	greedy	-	yes	B0362
+56	882	2	collapse	greedy	abb>a=b	yes	B0255
+56	907	2	collapse	greedy	abb>a=b	yes	B0029
+56	1278	2	collapse	greedy	abc,adc>b=d	not shown	B0258
+56	2503	2	collapse	greedy	-	not shown	B0507
+65	677	2	collapse	greedy	-	yes	B0093
+73	124	2	collapse,order3	greedy	-	yes	B0084
+73	474	2	collapse	greedy	-	yes	B0117
+73	503	2	collapse	greedy	-	yes	B0116
+73	639	2	collapse	greedy	-	yes	B0084
+73	677	2	collapse	greedy	-	yes	B0347
+73	706	2	collapse	greedy	-	yes	B0345
+73	819	2	collapse	greedy	-	yes	B0095
+73	832	2	collapse	greedy	-	yes	B0095
+73	906	2	collapse	greedy	-	yes	B0148
+73	907	2	collapse	greedy	-	yes	B0093
+73	1109	2	collapse	greedy	-	yes	B0093
+73	1112	2	collapse	greedy	-	yes	B0093
+73	1312	2	collapse	greedy	-	yes	B0093
+73	1315	2	collapse	greedy	-	yes	B0342
+73	1322	2	collapse	greedy	-	yes	B0093
+73	1648	2	collapse	greedy	-	yes	B0089
+73	1728	2	collapse	greedy	-	yes	B0094
+73	2530	2	collapse	greedy	-	yes	B0093
+73	3316	2	collapse	greedy	-	yes	B0084
+73	3481	2	collapse	greedy	-	yes	B0094
+73	3512	2	collapse	greedy	-	yes	B0089
+75	3076	2	collapse	linear	F_67^1	untested	B0206
+75	3103	2	collapse	linear	F_73^1	untested	-
+107	2940	2	collapse	greedy	-	yes	B0418
+108	882	2	collapse	greedy	abb>a=b	yes	B0029
+108	907	2	collapse	greedy	abb>a=b	yes	B0255
+108	1112	2	collapse	greedy	abc,bca>b=c	yes	B0022
+108	2700	2	collapse	greedy	-	yes	B0520
+108	2709	2	collapse	greedy	aab,cba>b=c	not shown	B0037
+117	2257	2	collapse	greedy	-	not shown	B0437
+118	476	2	collapse	greedy	-	not shown	B0049
+118	1076	2	collapse	greedy	-	yes	B0345
+118	1286	2	collapse	greedy	-	yes	B0345
+124	437	2	collapse	greedy	-	yes	B0093
+124	504	2	collapse	greedy	-	yes	B0115
+124	704	2	collapse	greedy	-	yes	B0093
+124	907	2	collapse	greedy	abb>a=b E1691	yes	B0031
+124	917	2	collapse	greedy	-	yes	B0115
+124	1526	2	collapse	greedy	-	yes	B0094
+124	3279	2	collapse	greedy	-	yes	B0094
+167	620	2	collapse	greedy	-	not shown	B0144
+167	670	2	collapse	greedy	E3	yes	B0192
+167	1451	2	collapse	greedy	-	not shown	B0425
+167	1634	2	collapse	greedy	E1691	not shown	B0221
+167	1657	2	collapse	greedy	-	not shown	B0424
+167	1837	2	collapse	greedy	E4131	not shown	B0222
+167	1860	2	collapse	greedy	-	not shown	B0424
+167	2043	2	collapse	greedy	-	not shown	B0425
+167	2909	2	collapse	greedy	-	not shown	B0144
+167	2937	2	collapse	greedy	E3	yes	B0192
+206	274	2	collapse,order3	greedy	-	yes	B0084
+206	2101	2	collapse	greedy	-	yes	B0094
+206	2710	2	collapse	greedy	-	yes	B0115
+206	2903	2	collapse	greedy	-	yes	B0094
+206	3115	2	collapse	greedy	-	yes	B0094
+206	3143	2	collapse	greedy	-	yes	B0115
+206	4084	2	collapse	greedy	-	yes	B0094
+209	1315	2	collapse	greedy	-	not shown	B0437
+211	707	2	collapse	greedy	-	yes	B0418
+229	2301	2	collapse	greedy	-	yes	B0345
+229	2531	2	collapse	greedy	-	yes	B0345
+229	3076	2	collapse	greedy	-	not shown	B0040
+231	907	2	collapse	greedy	-	yes	B0520
+231	2460	2	collapse	greedy	abc,bca>b=c	yes	B0023
+231	2670	2	collapse	greedy	aba>a=b	yes	B0252
+231	2700	2	collapse	greedy	aba>a=b	yes	B0255
+261	2910	2	collapse	greedy	-	yes	B0093
+264	464	2	collapse	linear	F_73^1	untested	-
+264	476	2	collapse	linear	F_67^1	untested	B0206
+274	1023	2	collapse	greedy	-	yes	B0094
+274	1841	2	collapse	greedy	-	yes	B0094
+274	1924	2	collapse	greedy	-	yes	B0089
+274	2241	2	collapse	greedy	-	yes	B0094
+274	2247	2	collapse	greedy	-	yes	B0094
+274	2257	2	collapse	greedy	-	yes	B0342
+274	2444	2	collapse	greedy	-	yes	B0094
+274	2460	2	collapse	greedy	-	yes	B0094
+274	2646	2	collapse	greedy	-	yes	B0095
+274	2647	2	collapse	greedy	-	yes	B0148
+274	2659	2	collapse	greedy	-	yes	B0095
+274	2700	2	collapse	greedy	-	yes	B0093
+274	2855	2	collapse	greedy	-	yes	B0084
+274	2866	2	collapse	greedy	-	yes	B0345
+274	2910	2	collapse	greedy	-	yes	B0347
+274	3069	2	collapse	greedy	-	yes	B0116
+274	3113	2	collapse	greedy	-	yes	B0117
+274	3865	2	collapse	greedy	-	yes	B0094
+274	3918	2	collapse	greedy	-	yes	B0089
+274	4128	2	collapse	greedy	-	yes	B0084
+280	437	2	collapse	greedy	-	not shown	B0427
+280	640	2	collapse	greedy	E40	not shown	B0563
+280	1026	2	collapse	greedy	-	not shown	B0426
+280	2853	2	collapse	greedy	-	yes	B0117
+280	2856	2	collapse	greedy	-	yes	B0295
+280	2910	2	collapse	greedy	-	yes	B0343
+280	2940	2	collapse	greedy	-	yes	B0417
+283	1026	2	collapse	greedy	-	not shown	B0507
+283	2254	2	collapse	greedy	abc,dbc>a=d	not shown	B0257
+283	2670	2	collapse	greedy	aba>a=b	yes	B0256
+283	2700	2	collapse	greedy	aba>a=b	yes	B0252
+283	2940	2	collapse	greedy	-	yes	B0362
+412	2294	2	collapse	greedy	-	yes	B0442
+412	2700	2	collapse	greedy	-	yes	B0305
+413	467	2	collapse	greedy	-	yes	B0414
+413	474	2	collapse	greedy	-	yes	B0425
+413	477	2	collapse	greedy	-	yes	B0142
+413	504	2	collapse	greedy	-	yes	B0159
+413	883	2	collapse	greedy	-	yes	B0341
+413	907	2	collapse	greedy	-	yes	B0374
+413	917	2	collapse	greedy	-	yes	B0342
+413	2700	2	collapse	greedy	-	yes	B0455
+414	476	2	collapse	greedy	-	yes	B0361
+414	503	2	collapse	greedy	-	yes	B0376
+414	677	2	collapse	greedy	-	yes	B0340
+414	1076	2	collapse	greedy	E40	yes	B0316
+414	1112	2	collapse	greedy	-	yes	B0415
+414	1286	2	collapse	greedy	abc,bca>a=b	not shown	B0036
+414	2533	2	collapse	greedy	-	not shown	B0066
+414	2700	2	collapse	greedy	E3	yes	B0544
+414	2912	2	collapse	greedy	E40	not shown	B0569
+414	3113	2	collapse	greedy	-	not shown	B0410
+416	511	2	collapse	greedy	-	yes	B0408
+416	677	2	collapse	greedy	-	yes	B0144
+416	1113	2	collapse	greedy	-	yes	B0350
+416	1286	2	collapse	greedy	abc,bca>b=c	yes	B0020
+417	476	2	collapse	greedy	-	yes	B0407
+417	679	2	collapse	greedy	-	yes	B0445
+417	706	2	collapse	greedy	-	yes	B0409
+417	1085	2	collapse	greedy	-	yes	B0416
+417	1112	2	collapse	greedy	-	yes	B0348
+417	1315	2	collapse	greedy	abc,bca>b=c	yes	B0262
+417	2493	2	collapse	greedy	-	not shown	B0375
+417	2696	2	collapse	greedy	-	not shown	B0159
+417	2899	2	collapse	greedy	-	not shown	B0349
+417	2946	2	collapse	greedy	abb,acb>b=c	not shown	B0252
+417	3877	2	collapse	greedy	-	not shown	B0411
+420	476	2	collapse	greedy	abb>a=b	yes	B0271
+420	503	2	collapse	greedy	-	yes	B0408
+420	676	2	collapse	greedy	-	yes	B0117
+420	677	2	collapse	greedy	-	yes	B0117
+420	883	2	collapse	greedy	abb>a=b	yes	B0020
+420	906	2	collapse	greedy	-	yes	B0339
+420	1286	2	collapse	greedy	-	yes	B0269
+420	1315	2	collapse	greedy	abc,dbc>a=d	not shown	B0253
+420	2294	2	collapse	greedy	-	yes	B0059
+420	2902	2	collapse	greedy	-	not shown	B0276
+420	2912	2	collapse	greedy	abb,acb>b=c	not shown	B0269
+420	4321	2	collapse	greedy	abc,dbc>a=d	not shown	B0286
+426	511	2	collapse	greedy	-	yes	B0411
+426	883	2	collapse	greedy	-	yes	B0159
+426	907	2	collapse	greedy	-	yes	B0439
+426	1286	2	collapse	greedy	-	yes	B0359
+427	907	2	collapse	greedy	E3	yes	B0241
+427	1110	2	collapse	greedy	-	yes	B0416
+427	1478	2	collapse	greedy	-	not shown	B0451
+427	2087	2	collapse	greedy	-	not shown	B0270
+427	2134	2	collapse	greedy	-	not shown	B0510
+427	2294	2	collapse	greedy	-	yes	B0347
+429	677	2	collapse	greedy	-	yes	B0284
+430	503	2	collapse	greedy	-	yes	B0413
+430	1112	2	collapse	greedy	abc,dbc>a=d	yes	B0256
+437	474	2	collapse	greedy	E3	yes	B0015
+437	503	2	collapse	greedy	-	yes	B0437
+437	677	2	collapse	greedy	-	yes	B0361
+437	706	2	collapse	greedy	-	yes	B0376
+437	906	2	collapse	greedy	E3	yes	B0012
+437	907	2	collapse	greedy	-	yes	B0501
+437	1109	2	collapse	greedy	E3	yes	B0012
+437	1112	2	collapse	greedy	-	yes	B0349
+437	1113	2	collapse	greedy	-	yes	B0450
+437	1312	2	collapse	greedy	-	yes	B0139
+437	1315	2	collapse	greedy	-	yes	B0344
+437	1322	2	collapse	greedy	E3	yes	B0012
+437	1728	2	collapse	greedy	-	yes	B0094
+437	1884	2	collapse	greedy	-	yes	B0427
+437	1931	2	collapse	greedy	-	yes	B0515
+437	2134	2	collapse	greedy	-	yes	B0515
+437	2496	2	collapse	greedy	abc,dcb>b=c	not shown	B0028
+437	2530	2	collapse	greedy	E3	not shown	B0010
+437	2899	2	collapse	greedy	-	not shown	B0450
+437	2909	2	collapse	greedy	-	not shown	B0453
+437	3112	2	collapse	greedy	abc,dcb>b=c	not shown	B0259
+437	3149	2	collapse	greedy	aba,cab>a=b	not shown	B0039
+437	3481	2	collapse	greedy	-	yes	B0094
+437	3955	2	collapse	greedy	-	not shown	B0409
+439	3103	2	collapse	linear	F_73^1	untested	-
+440	907	2	collapse	greedy	abb>a=b	yes	B0267
+440	1112	2	collapse	greedy	-	yes	B0364
+464	1232	2	collapse	linear	F_73^1	untested	-
+464	2063	2	collapse	linear	F_79^1	untested	-
+464	2450	2	collapse	linear	F_103^1	untested	-
+464	2866	2	collapse	linear	F_5^3	untested	-
+464	3069	2	collapse	linear	F_5^3	untested	-
+464	3076	2	collapse	linear	F_83^1	untested	-
+464	3078	2	collapse	linear	F_73^1	untested	-
+464	3106	2	collapse	linear	F_193^1	untested	-
+464	4074	2	collapse	linear	F_73^1	untested	-
+464	4658	2	collapse	linear	F_89^1	untested	-
+466	467	2	collapse	greedy	-	yes	B0407
+466	670	2	collapse	greedy	abc,dbc>a=d	not shown	B0022
+466	3465	2	collapse	greedy	-	yes	B0504
+467	476	2	collapse	greedy	-	yes	B0365
+467	677	2	collapse	greedy	abb>a=b abc,dbc>a=d	yes	B0264
+467	907	2	collapse	greedy	-	yes	B0421
+467	1038	2	collapse	greedy	-	yes	B0507
+467	1228	2	collapse	greedy	-	yes	B0518
+467	1241	2	collapse	greedy	abc,bca>a=b	not shown	B0039
+467	1482	2	collapse	greedy	-	yes	B0424
+467	1847	2	collapse	greedy	-	yes	B0501
+467	3461	2	collapse	greedy	abc,dcb>b=c	yes	B0023
+467	4269	2	collapse	greedy	-	yes	B0500
+473	474	2	collapse	greedy	-	yes	B0342
+473	677	2	collapse	greedy	-	yes	B0139
+474	511	2	collapse	greedy	-	yes	B0376
+474	676	2	collapse	greedy	-	not shown	B0348
+474	704	2	collapse	greedy	-	yes	B0143
+474	907	2	collapse	greedy	-	not shown	B0422
+474	1082	2	collapse	greedy	-	not shown	B0348
+474	1526	2	collapse	greedy	-	yes	B0143
+474	1684	2	collapse	greedy	E1691	not shown	B0523
+474	1847	2	collapse	greedy	-	yes	B0341
+474	1884	2	collapse	greedy	abc,bca>a=b	yes	B0030
+474	2087	2	collapse	greedy	E3353	yes	B0223
+474	2330	2	collapse	greedy	-	yes	B0143
+474	3139	2	collapse	greedy	-	not shown	B0410
+474	3255	2	collapse	greedy	-	yes	B0436
+474	3279	2	collapse	greedy	E3	yes	B0015
+474	3512	2	collapse	greedy	-	yes	B0117
+474	3918	2	collapse	greedy	E4131	yes	B0239
+474	4591	2	collapse	greedy	abb>a=b abc,dbc>a=d	not shown	B0064
+476	477	2	collapse	greedy	-	yes	B0343
+476	623	2	collapse	greedy	-	yes	B0050
+476	633	2	collapse	greedy	abc,bca>b=c	not shown	B0021
+476	883	2	collapse	greedy	-	not shown	B0049
+476	1076	2	collapse	greedy	-	not shown	B0444
+476	1086	2	collapse	greedy	-	not shown	B0049
+476	1232	2	collapse	linear	F_67^1	untested	B0208
+476	1279	2	collapse	greedy	abc,bca>b=c	not shown	B0021
+476	1429	2	collapse	greedy	E40	yes	B0215
+476	1435	2	collapse	greedy	-	yes	B0456
+476	1519	2	collapse	greedy	-	yes	B0415
+476	1722	2	collapse	greedy	-	not shown	B0040
+476	1848	2	collapse	greedy	abc,bac>a=b	not shown	B0028
+476	2038	2	collapse	greedy	E40	yes	B0326
+476	2064	2	collapse	linear	F_67^1	untested	-
+476	2128	2	collapse	greedy	-	yes	B0323
+476	2294	2	collapse	greedy	-	yes	B0348
+476	2670	2	collapse	linear	F_89^1	untested	-
+476	3059	2	collapse	linear	F_67^1	untested	B0207
+476	3103	2	collapse	linear	F_83^1	untested	-
+476	3465	2	collapse	greedy	-	yes	B0303
+476	3472	2	collapse	greedy	E40	yes	B0216
+476	3475	2	collapse	greedy	-	not shown	B0040
+476	3662	2	collapse	greedy	-	yes	B0363
+476	3665	2	collapse	greedy	-	yes	B0362
+476	3878	2	collapse	greedy	E40	yes	B0205
+476	4074	2	collapse	linear	F_67^1	untested	-
+476	4270	2	collapse	greedy	-	yes	B0363
+476	4276	2	collapse	greedy	abb>a=b	yes	B0270
+476	4591	2	collapse	greedy	abb>a=b	not shown	B0283
+476	4658	2	collapse	linear	F_79^1	untested	-
+477	677	2	collapse	greedy	-	yes	B0362
+477	819	2	collapse	greedy	-	yes	B0362
+477	1039	2	collapse	greedy	-	yes	B0389
+501	1289	2	collapse	linear	F_73^1	untested	-
+501	2088	2	collapse	linear	F_73^1	untested	-
+501	3103	2	collapse	linear	F_193^1	untested	-
+501	3116	2	collapse	linear	F_73^1	untested	-
+501	4154	2	collapse	linear	F_73^1	untested	-
+503	504	2	collapse	greedy	-	yes	B0342
+503	620	2	collapse	greedy	-	yes	B0345
+503	623	2	collapse	greedy	-	yes	B0408
+503	630	2	collapse	greedy	-	yes	B0420
+503	704	2	collapse	greedy	-	yes	B0143
+503	707	2	collapse	greedy	-	not shown	B0341
+503	820	2	collapse	greedy	-	yes	B0417
+503	843	2	collapse	greedy	aab,ccb>a=c	yes	B0265
+503	917	2	collapse	greedy	-	yes	B0344
+503	1023	2	collapse	greedy	-	yes	B0508
+503	1036	2	collapse	greedy	-	yes	B0444
+503	1110	2	collapse	greedy	aab,cbc>a=b	yes	B0039
+503	1113	2	collapse	greedy	-	not shown	B0454
+503	1526	2	collapse	greedy	-	yes	B0143
+503	1638	2	collapse	greedy	-	yes	B0505
+503	1648	2	collapse	greedy	-	yes	B0346
+503	2670	2	collapse	linear	F_67^1	untested	-
+503	2700	2	collapse	linear	F_67^1	untested	-
+503	3103	2	collapse	linear	F_5^3	untested	-
+503	3256	2	collapse	greedy	E8	yes	B0538
+503	3279	2	collapse	greedy	E3	yes	B0015
+503	3662	2	collapse	greedy	-	yes	B0412
+503	3665	2	collapse	greedy	-	yes	B0410
+503	4270	2	collapse	greedy	-	yes	B0409
+503	4276	2	collapse	greedy	-	yes	B0445
+504	677	2	collapse	greedy	-	yes	B0361
+504	706	2	collapse	greedy	-	yes	B0374
+504	1025	2	collapse	greedy	-	yes	B0143
+504	1112	2	collapse	greedy	-	yes	B0391
+504	1315	2	collapse	greedy	E3	yes	B0206
+504	1322	2	collapse	greedy	-	yes	B0139
+504	1648	2	collapse	greedy	-	yes	B0116
+504	1728	2	collapse	greedy	-	yes	B0139
+504	3255	2	collapse	greedy	-	yes	B0499
+504	3316	2	collapse	greedy	-	yes	B0344
+504	3461	2	collapse	greedy	abc,dcb>b=c	yes	B0021
+504	3512	2	collapse	greedy	-	yes	B0144
+510	3076	2	collapse	linear	F_67^1	untested	B0208
+511	677	2	collapse	greedy	-	yes	B0424
+511	713	2	collapse	greedy	-	yes	B0392
+511	819	2	collapse	greedy	-	yes	B0409
+511	832	2	collapse	greedy	-	yes	B0408
+511	1119	2	collapse	greedy	-	yes	B0440
+511	3106	2	collapse	linear	F_73^1	untested	-
+511	3316	2	collapse	greedy	-	yes	B0347
+511	3512	2	collapse	greedy	-	yes	B0359
+511	4658	2	collapse	linear	F_71^1	untested	-
+615	1887	2	collapse	greedy	-	not shown	B0506
+615	1894	2	collapse	greedy	aab,ccb>a=c	not shown	B0286
+615	2125	2	collapse	greedy	-	not shown	B0411
+615	2700	2	collapse	greedy	-	yes	B0455
+615	2743	2	collapse	greedy	-	not shown	B0412
+615	2902	2	collapse	greedy	-	not shown	B0391
+615	3112	2	collapse	greedy	-	not shown	B0349
+615	3115	2	collapse	greedy	-	not shown	B0450
+616	677	2	collapse	greedy	-	yes	B0093
+616	883	2	collapse	greedy	-	yes	B0144
+616	917	2	collapse	greedy	-	yes	B0144
+616	2700	2	collapse	greedy	-	yes	B0346
+619	677	2	collapse	greedy	-	yes	B0117
+619	907	2	collapse	greedy	-	yes	B0341
+619	917	2	collapse	greedy	-	yes	B0040
+619	1086	2	collapse	greedy	-	yes	B0117
+619	1113	2	collapse	greedy	-	yes	B0144
+620	677	2	collapse	greedy	-	yes	B0110
+620	1085	2	collapse	greedy	-	yes	B0377
+620	1112	2	collapse	greedy	-	yes	B0377
+620	1286	2	collapse	greedy	abc,dbc>a=d	yes	B0023
+620	1315	2	collapse	greedy	E8	yes	B0243
+620	2125	2	collapse	greedy	E3	not shown	B0201
+620	2946	2	collapse	greedy	abb,acb>b=c	not shown	B0022
+620	3115	2	collapse	greedy	-	not shown	B0453
+623	676	2	collapse	greedy	-	yes	B0443
+623	713	2	collapse	greedy	-	yes	B0044
+623	883	2	collapse	greedy	E47	yes	B0216
+623	906	2	collapse	greedy	-	yes	B0361
+623	1082	2	collapse	greedy	E8	yes	B0214
+623	1112	2	collapse	greedy	-	yes	B0416
+623	2700	2	collapse	greedy	abb,acb>b=c	not shown	B0281
+623	2902	2	collapse	greedy	-	not shown	B0449
+623	2909	2	collapse	greedy	aab,cba>b=c	not shown	B0031
+623	3112	2	collapse	greedy	aab,cba>b=c	not shown	B0031
+630	1085	2	collapse	greedy	-	yes	B0342
+630	1112	2	collapse	greedy	-	yes	B0424
+630	2087	2	collapse	greedy	-	not shown	B0513
+630	2328	2	collapse	greedy	-	yes	B0445
+630	2899	2	collapse	greedy	-	not shown	B0391
+630	2903	2	collapse	greedy	-	yes	B0416
+630	2946	2	collapse	greedy	-	not shown	B0449
+630	3149	2	collapse	greedy	-	not shown	B0276
+630	4321	2	collapse	greedy	abc,dbc>a=d	not shown	B0307
+632	2734	2	collapse	greedy	-	yes	B0055
+632	2903	2	collapse	greedy	-	yes	B0050
+633	1076	2	collapse	greedy	-	yes	B0346
+633	1085	2	collapse	greedy	-	yes	B0041
+633	1286	2	collapse	greedy	-	yes	B0346
+633	2124	2	collapse	greedy	abb>a=b	not shown	B0276
+639	704	2	collapse	greedy	E3	yes	B0012
+639	907	2	collapse	greedy	abb>a=b E1691	yes	B0031
+639	3279	2	collapse	greedy	E3	yes	B0012
+640	1731	2	collapse	greedy	E40	not shown	B0566
+640	2899	2	collapse	greedy	aab,cbc>a=b	not shown	B0038
+640	2946	2	collapse	greedy	abb,acb>b=c	not shown	B0046
+640	3139	2	collapse	greedy	E40	not shown	B0569
+640	3149	2	collapse	greedy	abb,acb>b=c	not shown	B0310
+640	4090	2	collapse	greedy	E40	not shown	B0564
+642	704	2	collapse	greedy	aba,cab>a=b	yes	B0315
+643	882	2	collapse	greedy	abb>a=b	yes	B0290
+643	907	2	collapse	greedy	abb>a=b	yes	B0266
+643	1112	2	collapse	greedy	-	yes	B0053
+667	704	2	collapse	greedy	-	yes	B0336
+667	907	2	collapse	greedy	-	yes	B0421
+670	1444	2	collapse	greedy	-	not shown	B0414
+670	1482	2	collapse	greedy	-	yes	B0339
+670	1654	2	collapse	greedy	abb>a=b aba>a=b abc,bac>a=b	not shown	B0037
+670	1682	2	collapse	greedy	-	yes	B0339
+670	1684	2	collapse	greedy	abb>a=b aba>a=b abc,bac>a=b	not shown	B0035
+670	1885	2	collapse	greedy	-	yes	B0339
+670	2125	2	collapse	greedy	E3	yes	B0201
+670	2294	2	collapse	greedy	-	yes	B0444
+670	2531	2	collapse	greedy	-	yes	B0360
+670	2699	2	collapse	greedy	E3	not shown	B0212
+670	3316	2	collapse	greedy	-	yes	B0144
+670	3549	2	collapse	greedy	-	yes	B0093
+670	3675	2	collapse	greedy	-	yes	B0339
+670	3955	2	collapse	greedy	E3	yes	B0192
+676	677	2	collapse	greedy	-	yes	B0344
+676	1648	2	collapse	greedy	-	yes	B0117
+676	3262	2	collapse	greedy	E40	yes	B0211
+676	3672	2	collapse	greedy	-	yes	B0389
+676	4276	2	collapse	greedy	-	not shown	B0049
+677	680	2	collapse	greedy	-	yes	B0408
+677	704	2	collapse	greedy	-	yes	B0501
+677	872	2	collapse	greedy	E3	yes	B0015
+677	917	2	collapse	greedy	-	yes	B0361
+677	1025	2	collapse	greedy	-	yes	B0159
+677	1028	2	collapse	greedy	-	yes	B0392
+677	1035	2	collapse	greedy	-	not shown	B0374
+677	1036	2	collapse	greedy	-	yes	B0377
+677	1038	2	collapse	greedy	abb>a=b abc,dbc>a=d	yes	B0265
+677	1082	2	collapse	greedy	-	not shown	B0349
+677	1083	2	collapse	greedy	abc,dcb>b=c	not shown	B0265
+677	1085	2	collapse	greedy	-	yes	B0414
+677	1241	2	collapse	greedy	abc,dbc>a=d	not shown	B0027
+677	1248	2	collapse	greedy	abc,bca>a=b	yes	B0030
+677	1286	2	collapse	greedy	E264	untested	B0525
+677	1518	2	collapse	greedy	-	yes	B0116
+677	1526	2	collapse	greedy	E3	yes	B0207
+677	1637	2	collapse	greedy	aab,cba>b=c	yes	B0038
+677	1857	2	collapse	greedy	abb>a=b abc,dbc>a=d	yes	B0259
+677	2300	2	collapse	greedy	E1691	yes	B0015
+677	2330	2	collapse	greedy	-	yes	B0350
+677	3256	2	collapse	greedy	-	yes	B0375
+677	3271	2	collapse	greedy	-	yes	B0139
+677	3279	2	collapse	greedy	E3	yes	B0207
+677	3316	2	collapse	greedy	-	yes	B0095
+677	3512	2	collapse	greedy	-	yes	B0110
+677	4090	2	collapse	greedy	abb>a=b E40	yes	B0035
+677	4658	2	collapse	linear	F_71^1	untested	-
+679	883	2	collapse	greedy	-	yes	B0280
+679	1039	2	collapse	greedy	-	yes	B0455
+679	1049	2	collapse	greedy	-	yes	B0301
+679	1252	2	collapse	greedy	-	not shown	B0444
+679	2903	2	collapse	greedy	aab,cbc>a=b	yes	B0037
+679	3256	2	collapse	greedy	aab>bbb	yes	B0259
+679	4276	2	collapse	greedy	-	yes	B0438
+680	706	2	collapse	greedy	-	yes	B0440
+680	1112	2	collapse	greedy	-	yes	B0445
+704	819	2	collapse	greedy	-	yes	B0341
+704	832	2	collapse	greedy	-	yes	B0377
+704	906	2	collapse	greedy	-	yes	B0376
+704	907	2	collapse	greedy	-	yes	B0348
+704	1112	2	collapse	greedy	-	yes	B0040
+704	1113	2	collapse	greedy	-	yes	B0410
+704	1229	2	collapse	greedy	aab,cba>b=c	yes	B0035
+704	1312	2	collapse	greedy	-	yes	B0343
+704	1315	2	collapse	greedy	E3	yes	B0206
+704	1322	2	collapse	greedy	-	yes	B0343
+704	1648	2	collapse	greedy	-	yes	B0105
+704	1728	2	collapse	greedy	-	yes	B0139
+704	1887	2	collapse	greedy	-	yes	B0291
+704	2530	2	collapse	greedy	-	yes	B0341
+704	2865	2	collapse	greedy	-	yes	B0041
+704	2873	2	collapse	greedy	abb,acb>b=c	yes	B0253
+704	2902	2	collapse	greedy	-	yes	B0416
+704	3316	2	collapse	greedy	-	yes	B0095
+704	3481	2	collapse	greedy	-	yes	B0115
+704	3512	2	collapse	greedy	-	yes	B0117
+706	707	2	collapse	greedy	-	yes	B0345
+706	917	2	collapse	greedy	-	yes	B0348
+706	1036	2	collapse	greedy	-	yes	B0350
+706	1113	2	collapse	greedy	-	not shown	B0347
+706	1526	2	collapse	greedy	-	yes	B0349
+706	1648	2	collapse	greedy	-	yes	B0347
+706	2670	2	collapse	linear	F_67^1	untested	-
+706	2700	2	collapse	linear	F_67^1	untested	-
+706	3103	2	collapse	linear	F_5^3	untested	-
+706	3279	2	collapse	greedy	E3	yes	B0206
+706	4276	2	collapse	greedy	-	yes	B0514
+707	819	2	collapse	greedy	-	yes	B0144
+707	1025	2	collapse	greedy	-	yes	B0349
+707	1035	2	collapse	greedy	-	yes	B0159
+707	1039	2	collapse	greedy	-	yes	B0345
+707	1112	2	collapse	greedy	-	not shown	B0040
+707	1315	2	collapse	greedy	-	yes	B0375
+707	1931	2	collapse	greedy	abb>a=b	yes	B0021
+707	2253	2	collapse	greedy	-	yes	B0327
+707	3316	2	collapse	greedy	-	yes	B0105
+707	3512	2	collapse	greedy	-	yes	B0117
+713	2670	2	collapse	linear	F_73^1	untested	-
+713	3662	2	collapse	greedy	-	yes	B0296
+713	3665	2	collapse	greedy	-	yes	B0292
+713	4270	2	collapse	greedy	-	yes	B0297
+713	4591	2	collapse	greedy	-	yes	B0050
+716	3076	2	collapse	linear	F_67^1	untested	B0209
+818	2087	2	collapse	greedy	-	not shown	B0516
+818	2125	2	collapse	greedy	-	not shown	B0453
+818	2696	2	collapse	greedy	-	not shown	B0362
+818	2700	2	collapse	greedy	-	yes	B0455
+818	2937	2	collapse	greedy	abb,acb>b=c	yes	B0261
+818	3112	2	collapse	greedy	-	not shown	B0159
+818	4405	2	collapse	greedy	E43	not shown	B0223
+818	4442	2	collapse	greedy	-	not shown	B0453
+818	4635	2	collapse	greedy	E43	not shown	B0223
+819	883	2	collapse	greedy	-	yes	B0341
+819	907	2	collapse	greedy	-	yes	B0420
+819	1083	2	collapse	greedy	-	yes	B0414
+819	1086	2	collapse	greedy	-	yes	B0340
+819	1113	2	collapse	greedy	-	yes	B0340
+819	4321	2	collapse	greedy	abc,dbc>a=d	not shown	B0319
+819	4405	2	collapse	greedy	E43	not shown	B0224
+820	1112	2	collapse	greedy	-	yes	B0349
+820	2125	2	collapse	greedy	E3511	not shown	B0243
+822	2700	2	collapse	greedy	-	yes	B0360
+822	4405	2	collapse	greedy	E43	not shown	B0224
+823	1112	2	collapse	greedy	-	yes	B0363
+826	1086	2	collapse	greedy	-	yes	B0377
+826	1109	2	collapse	greedy	-	yes	B0374
+826	2899	2	collapse	greedy	-	not shown	B0412
+832	907	2	collapse	greedy	-	yes	B0375
+832	917	2	collapse	greedy	-	yes	B0340
+832	1083	2	collapse	greedy	-	yes	B0413
+832	1086	2	collapse	greedy	-	yes	B0160
+832	1113	2	collapse	greedy	-	yes	B0342
+832	4405	2	collapse	greedy	E43	not shown	B0224
+833	2937	2	collapse	greedy	E3	not shown	B0213
+833	3149	2	collapse	greedy	abb,acb>b=c	not shown	B0279
+835	907	2	collapse	greedy	abb>a=b E40	yes	B0032
+842	907	2	collapse	greedy	-	yes	B0376
+842	2125	2	collapse	greedy	-	not shown	B0420
+846	1112	2	collapse	greedy	-	yes	B0512
+870	907	2	collapse	greedy	E3	yes	B0242
+872	873	2	collapse	greedy	-	yes	B0409
+872	3262	2	collapse	greedy	-	yes	B0041
+873	879	2	collapse	greedy	-	yes	B0070
+873	2865	2	collapse	greedy	widened	yes	B0027
+879	2257	2	collapse	greedy	E3	not shown	B0522
+882	883	2	collapse	greedy	-	yes	B0341
+882	1039	2	collapse	greedy	-	yes	B0413
+882	1252	2	collapse	greedy	abb>a=b abc,dbc>a=d	yes	B0281
+882	1286	2	collapse	greedy	E1722	untested	B0243
+882	1313	2	collapse	linear	F_67^1	untested	-
+882	2301	2	collapse	greedy	E3	yes	B0210
+882	2531	2	collapse	linear	F_67^1	untested	-
+882	2856	2	collapse	linear	F_73^1	untested	-
+882	2866	2	collapse	linear	F_67^1	untested	-
+882	3069	2	collapse	linear	F_67^1	untested	-
+882	3076	2	collapse	linear	F_89^1	untested	-
+882	3262	2	collapse	greedy	abb>a=b abc,dbc>a=d	yes	B0060
+882	3465	2	collapse	greedy	abb>a=b	yes	B0058
+882	4276	2	collapse	greedy	-	not shown	B0514
+882	4293	2	collapse	cyclotomic	q=41 e=2	not shown	-
+882	4443	2	collapse	cyclotomic	q=41 e=2	not shown	-
+882	4591	2	collapse	greedy	abb>a=b	not shown	B0265
+883	1029	2	collapse	greedy	-	yes	B0376
+883	1035	2	collapse	greedy	-	yes	B0375
+883	1048	2	collapse	greedy	abb>a=b	yes	B0261
+883	1076	2	collapse	greedy	-	yes	B0364
+883	1286	2	collapse	greedy	E3	yes	B0207
+883	3262	2	collapse	greedy	-	yes	B0390
+883	3316	2	collapse	greedy	-	yes	B0503
+906	907	2	collapse	greedy	-	yes	B0359
+906	1029	2	collapse	greedy	-	yes	B0391
+906	1039	2	collapse	greedy	E8	yes	B0222
+906	3262	2	collapse	greedy	abb>a=b	yes	B0025
+906	3279	2	collapse	greedy	E3	yes	B0014
+906	4276	2	collapse	greedy	-	yes	B0513
+906	4591	2	collapse	greedy	abc,dcb>b=c	yes	B0025
+907	917	2	collapse	greedy	-	yes	B0340
+907	1023	2	collapse	greedy	-	yes	B0510
+907	1025	2	collapse	greedy	-	yes	B0374
+907	1028	2	collapse	greedy	-	yes	B0374
+907	1049	2	collapse	greedy	abb>a=b abc,dbc>a=d	yes	B0308
+907	1109	2	collapse	greedy	abb>a=b E1691	yes	B0032
+907	1112	2	collapse	greedy	-	not shown	B0422
+907	1238	2	collapse	greedy	aba>a=b	yes	B0261
+907	1252	2	collapse	greedy	abb>a=b	yes	B0289
+907	1313	2	collapse	greedy	E1691	not shown	B0240
+907	1322	2	collapse	greedy	abb>a=b E1691	yes	B0032
+907	1435	2	collapse	greedy	abc,bac>a=b	yes	B0278
+907	1526	2	collapse	greedy	-	yes	B0143
+907	1638	2	collapse	greedy	abc,bac>a=b	yes	B0278
+907	1648	2	collapse	greedy	-	yes	B0359
+907	1728	2	collapse	greedy	abb>a=b E1691	yes	B0032
+907	1834	2	collapse	greedy	E23	yes	B0572
+907	1847	2	collapse	greedy	E3	yes	B0207
+907	1922	2	collapse	greedy	-	yes	B0423
+907	2087	2	collapse	greedy	E3	yes	B0544
+907	2253	2	collapse	greedy	-	yes	B0360
+907	2266	2	collapse	greedy	abc,dbc>a=d	not shown	B0028
+907	2293	2	collapse	greedy	-	yes	B0419
+907	2330	2	collapse	greedy	-	yes	B0143
+907	2340	2	collapse	greedy	-	yes	B0329
+907	2446	2	collapse	greedy	-	yes	B0273
+907	2456	2	collapse	greedy	E3	yes	B0527
+907	2466	2	collapse	greedy	E3	yes	B0207
+907	2469	2	collapse	greedy	abb,acb>b=c	yes	B0264
+907	2530	2	collapse	greedy	abb>a=b E1691	yes	B0031
+907	2543	2	collapse	greedy	-	not shown	B0053
+907	2649	2	collapse	greedy	-	yes	B0360
+907	2696	2	collapse	greedy	-	yes	B0455
+907	2862	2	collapse	greedy	-	yes	B0346
+907	2866	2	collapse	linear	F_67^1	untested	-
+907	2899	2	collapse	greedy	-	yes	B0455
+907	2946	2	collapse	greedy	aab,cba>b=c	not shown	B0038
+907	3065	2	collapse	greedy	-	yes	B0455
+907	3069	2	collapse	linear	F_67^1	untested	-
+907	3102	2	collapse	greedy	-	yes	B0305
+907	3139	2	collapse	greedy	E3	yes	B0544
+907	3256	2	collapse	greedy	abb>a=b abc,dbc>a=d	yes	B0253
+907	3262	2	collapse	greedy	-	yes	B0052
+907	3269	2	collapse	greedy	-	yes	B0421
+907	3279	2	collapse	greedy	E3	yes	B0015
+907	3315	2	collapse	greedy	abb>a=b E40	yes	B0034
+907	3316	2	collapse	greedy	E3353	yes	B0214
+907	3481	2	collapse	greedy	abb>a=b E1691	yes	B0031
+907	3512	2	collapse	greedy	-	yes	B0374
+907	3662	2	collapse	greedy	abb>a=b E40	yes	B0032
+907	3684	2	collapse	greedy	abb>a=b E40	yes	B0033
+907	3725	2	collapse	greedy	abb>a=b E40	yes	B0033
+907	3867	2	collapse	greedy	E3	yes	B0207
+907	3870	2	collapse	greedy	abb>a=b	yes	B0026
+907	3928	2	collapse	greedy	abb>a=b E40	yes	B0034
+907	4080	2	collapse	greedy	E3	yes	B0544
+907	4270	2	collapse	greedy	abb>a=b	yes	B0026
+907	4276	2	collapse	greedy	-	not shown	B0514
+907	4590	2	collapse	greedy	abb>a=b E40	yes	B0033
+917	1035	2	collapse	greedy	-	yes	B0377
+917	1048	2	collapse	greedy	-	yes	B0054
+917	1112	2	collapse	greedy	E3	yes	B0014
+917	1315	2	collapse	greedy	-	yes	B0344
+917	1322	2	collapse	greedy	-	yes	B0115
+917	1648	2	collapse	greedy	-	yes	B0117
+917	1728	2	collapse	greedy	-	yes	B0115
+917	3255	2	collapse	greedy	-	yes	B0518
+917	3316	2	collapse	greedy	-	yes	B0109
+917	3512	2	collapse	greedy	-	yes	B0144
+1021	2125	2	collapse	greedy	-	not shown	B0417
+1021	3112	2	collapse	greedy	-	not shown	B0375
+1022	1479	2	collapse	greedy	-	not shown	B0318
+1022	2088	2	collapse	greedy	-	not shown	B0321
+1022	2125	2	collapse	greedy	-	not shown	B0318
+1022	2700	2	collapse	greedy	E3	yes	B0527
+1023	1110	2	collapse	greedy	-	yes	B0286
+1023	1112	2	collapse	greedy	-	yes	B0312
+1023	1931	2	collapse	greedy	-	not shown	-
+1023	2087	2	collapse	greedy	-	not shown	B0503
+1023	2903	2	collapse	greedy	-	yes	B0341
+1023	3115	2	collapse	greedy	E3	not shown	B0010
+1025	2700	2	collapse	greedy	-	yes	B0272
+1026	1315	2	collapse	greedy	E3	not shown	B0522
+1026	2087	2	collapse	greedy	E8	not shown	B0529
+1026	2134	2	collapse	greedy	E8	yes	B0310
+1026	3685	2	collapse	greedy	E40	not shown	B0216
+1026	3690	2	collapse	greedy	-	not shown	B0392
+1026	4091	2	collapse	greedy	-	not shown	B0391
+1026	4093	2	collapse	greedy	E40	not shown	B0216
+1028	1076	2	collapse	greedy	abb,acb>b=c	yes	B0023
+1028	1286	2	collapse	greedy	-	yes	B0438
+1035	1076	2	collapse	greedy	-	yes	B0390
+1035	1482	2	collapse	greedy	-	not shown	B0412
+1035	2125	2	collapse	greedy	-	not shown	B0513
+1036	1112	2	collapse	greedy	-	yes	B0362
+1036	3115	2	collapse	greedy	abc,cda>a=c	not shown	B0035
+1038	1110	2	collapse	greedy	-	yes	B0310
+1038	2294	2	collapse	greedy	E3917	yes	B0223
+1039	1109	2	collapse	greedy	E8	yes	B0206
+1039	2087	2	collapse	greedy	-	not shown	B0411
+1039	3139	2	collapse	greedy	-	not shown	B0067
+1046	1931	2	collapse	greedy	-	not shown	B0047
+1046	2301	2	collapse	greedy	-	yes	B0349
+1046	2531	2	collapse	greedy	-	yes	B0346
+1046	4388	2	collapse	greedy	-	not shown	B0288
+1048	1885	2	collapse	greedy	-	not shown	B0329
+1049	1112	2	collapse	greedy	-	yes	B0517
+1049	2700	2	collapse	greedy	-	not shown	B0043
+1076	1086	2	collapse	greedy	-	yes	B0419
+1076	1279	2	collapse	greedy	-	yes	B0452
+1076	1429	2	collapse	greedy	-	yes	B0313
+1076	1722	2	collapse	greedy	-	yes	B0360
+1076	1840	2	collapse	greedy	abc,bac>a=b	not shown	B0266
+1076	1857	2	collapse	greedy	E40	yes	B0528
+1076	2264	2	collapse	greedy	-	yes	B0348
+1076	2460	2	collapse	greedy	-	yes	B0348
+1076	2506	2	collapse	greedy	-	yes	B0346
+1076	2670	2	collapse	linear	F_67^1	untested	-
+1076	2937	2	collapse	greedy	-	yes	B0360
+1076	3475	2	collapse	greedy	-	yes	B0360
+1076	3512	2	collapse	greedy	abc,bca>b=c	yes	B0023
+1076	3549	2	collapse	greedy	-	yes	B0344
+1076	4090	2	collapse	greedy	E40	yes	B0529
+1082	1648	2	collapse	greedy	-	yes	B0342
+1083	1229	2	collapse	greedy	E3	not shown	B0530
+1083	1312	2	collapse	greedy	-	not shown	B0423
+1083	3512	2	collapse	greedy	-	yes	B0415
+1085	1445	2	collapse	greedy	abb>a=b abc,dbc>a=d	yes	B0263
+1085	2257	2	collapse	greedy	E3	not shown	B0522
+1086	1286	2	collapse	greedy	-	yes	B0374
+1109	3279	2	collapse	greedy	E3	yes	B0014
+1110	1112	2	collapse	greedy	-	yes	B0413
+1110	1238	2	collapse	greedy	-	yes	B0440
+1110	1241	2	collapse	greedy	-	yes	B0424
+1110	1286	2	collapse	greedy	-	yes	B0443
+1110	1445	2	collapse	greedy	-	yes	B0515
+1110	3262	2	collapse	greedy	-	yes	B0274
+1110	4587	2	collapse	greedy	-	yes	B0054
+1112	1113	2	collapse	greedy	-	yes	B0457
+1112	1229	2	collapse	greedy	-	yes	B0504
+1112	1526	2	collapse	greedy	-	yes	B0115
+1112	1638	2	collapse	greedy	abc,bca>b=c	yes	B0253
+1112	1648	2	collapse	greedy	-	yes	B0346
+1112	2531	2	collapse	greedy	-	yes	B0348
+1112	3256	2	collapse	greedy	E40	yes	B0201
+1112	3279	2	collapse	greedy	E3	yes	B0014
+1112	3315	2	collapse	greedy	E40	yes	B0205
+1112	3662	2	collapse	greedy	-	yes	B0359
+1112	3665	2	collapse	greedy	-	yes	B0350
+1112	3721	2	collapse	greedy	-	yes	B0343
+1112	3878	2	collapse	greedy	-	yes	B0347
+1112	4270	2	collapse	greedy	-	yes	B0343
+1112	4276	2	collapse	greedy	abc,dbc>a=d	yes	B0056
+1113	1315	2	collapse	greedy	E3	not shown	B0231
+1113	3512	2	collapse	greedy	-	yes	B0342
+1119	3103	2	collapse	linear	F_103^1	untested	-
+1225	2125	2	collapse	greedy	-	not shown	B0054
+1225	2700	2	collapse	greedy	-	yes	B0360
+1225	2940	2	collapse	greedy	-	yes	B0328
+1229	2910	2	collapse	greedy	E4127	yes	B0015
+1238	1286	2	collapse	greedy	abb>a=b	yes	B0021
+1239	2700	2	collapse	greedy	-	yes	B0419
+1242	1924	2	collapse	greedy	-	yes	B0340
+1242	2700	2	collapse	greedy	-	yes	B0143
+1242	2910	2	collapse	greedy	-	yes	B0350
+1242	3113	2	collapse	greedy	-	yes	B0143
+1251	1682	2	collapse	greedy	-	not shown	B0332
+1251	2700	2	collapse	greedy	abc,adc>b=d	not shown	B0028
+1252	2700	2	collapse	greedy	-	yes	B0330
+1278	2257	2	collapse	greedy	E3	not shown	B0522
+1278	2497	2	collapse	greedy	aab,cbc>a=b	yes	B0039
+1279	1488	2	collapse	greedy	-	yes	B0333
+1279	2247	2	collapse	greedy	abb,acb>b=c	yes	B0300
+1279	2902	2	collapse	greedy	-	yes	B0445
+1286	1289	2	collapse	greedy	-	yes	B0364
+1286	1312	2	collapse	greedy	-	not shown	B0451
+1286	1722	2	collapse	greedy	-	yes	B0349
+1286	1857	2	collapse	greedy	abc,bca>b=c	not shown	B0022
+1286	1897	2	collapse	greedy	E4135	not shown	B0547
+1286	2264	2	collapse	greedy	-	not shown	B0360
+1286	2506	2	collapse	greedy	-	yes	B0349
+1286	2670	2	collapse	greedy	E3	yes	B0210
+1286	3256	2	collapse	greedy	abc,bca>b=c	yes	B0027
+1286	3475	2	collapse	greedy	-	yes	B0360
+1286	3512	2	collapse	greedy	-	yes	B0363
+1288	2301	2	collapse	greedy	-	not shown	B0360
+1288	2531	2	collapse	greedy	-	yes	B0348
+1289	3512	2	collapse	greedy	-	yes	B0094
+1289	4293	2	collapse	linear	F_71^1	untested	-
+1312	1313	2	collapse	greedy	E1691	yes	B0214
+1312	1648	2	collapse	greedy	-	yes	B0094
+1312	3279	2	collapse	greedy	E3	yes	B0014
+1313	1648	2	collapse	greedy	-	yes	B0346
+1313	1654	2	collapse	greedy	E1691	not shown	B0552
+1313	2937	2	collapse	greedy	-	yes	B0444
+1313	3076	2	collapse	greedy	-	yes	B0348
+1313	3102	2	collapse	greedy	-	yes	B0442
+1313	3105	2	collapse	greedy	-	yes	B0348
+1313	3149	2	collapse	greedy	-	yes	-
+1313	3316	2	collapse	greedy	E1691	yes	B0533
+1313	3512	2	collapse	greedy	-	yes	B0344
+1313	3549	2	collapse	greedy	-	yes	B0344
+1313	3878	2	collapse	greedy	-	yes	B0062
+1315	1648	2	collapse	greedy	-	yes	B0414
+1315	1851	2	collapse	greedy	E3	not shown	B0522
+1315	2254	2	collapse	greedy	E3	not shown	B0522
+1315	2467	2	collapse	greedy	E3	not shown	B0522
+1315	2650	2	collapse	greedy	E3	not shown	B0522
+1315	3256	2	collapse	greedy	E40	yes	B0557
+1315	3262	2	collapse	greedy	E40	yes	B0554
+1315	3272	2	collapse	greedy	-	yes	B0511
+1315	3279	2	collapse	greedy	E3	yes	B0206
+1315	3678	2	collapse	greedy	E40	yes	B0552
+1315	3868	2	collapse	greedy	-	not shown	B0438
+1322	1526	2	collapse	greedy	-	yes	B0139
+1322	3279	2	collapse	greedy	E3	yes	B0014
+1427	2503	2	collapse	greedy	E23	not shown	B0529
+1427	2530	2	collapse	greedy	-	not shown	B0503
+1427	2533	2	collapse	greedy	-	not shown	B0411
+1427	2696	2	collapse	greedy	-	not shown	B0516
+1427	2699	2	collapse	greedy	aab,cba>b=c	not shown	B0037
+1427	2700	2	collapse	greedy	E3	yes	B0544
+1427	2902	2	collapse	greedy	-	not shown	B0513
+1427	3105	2	collapse	greedy	-	not shown	B0270
+1427	3113	2	collapse	greedy	E4127	yes	B0223
+1428	2937	2	collapse	greedy	abb,acb>b=c	yes	B0312
+1429	2939	2	collapse	greedy	aba>a=b	not shown	B0276
+1431	1479	2	collapse	greedy	-	not shown	B0047
+1435	1488	2	collapse	greedy	-	yes	B0375
+1435	1682	2	collapse	greedy	-	yes	B0322
+1435	1921	2	collapse	greedy	aba>a=b	yes	B0263
+1435	2503	2	collapse	greedy	E23	yes	B0310
+1435	3105	2	collapse	greedy	-	not shown	B0510
+1435	3115	2	collapse	greedy	-	yes	B0515
+1444	2937	2	collapse	greedy	E1442	not shown	B0527
+1445	1515	2	collapse	greedy	-	yes	B0362
+1451	2125	2	collapse	greedy	E8	not shown	B0568
+1454	3103	2	collapse	linear	F_79^1	untested	-
+1479	2456	2	collapse	greedy	-	not shown	B0320
+1479	3106	2	collapse	linear	F_73^1	untested	-
+1479	3316	2	collapse	greedy	E4127	not shown	B0540
+1482	1515	2	collapse	greedy	abb>a=b	yes	B0020
+1482	1681	2	collapse	greedy	-	not shown	B0513
+1482	2043	2	collapse	greedy	E8	not shown	B0568
+1482	2253	2	collapse	greedy	-	not shown	B0044
+1482	2443	2	collapse	greedy	-	not shown	B0513
+1482	2493	2	collapse	greedy	-	not shown	B0417
+1482	2652	2	collapse	greedy	-	not shown	B0417
+1482	2696	2	collapse	greedy	-	not shown	B0453
+1482	2733	2	collapse	greedy	abc,bac>a=b	not shown	B0022
+1482	2899	2	collapse	greedy	-	not shown	B0412
+1482	2909	2	collapse	greedy	E3	not shown	B0201
+1482	2937	2	collapse	greedy	E3	yes	B0201
+1483	3659	2	collapse	greedy	-	not shown	B0280
+1486	3549	2	collapse	greedy	-	not shown	B0442
+1488	1638	2	collapse	greedy	-	yes	B0414
+1488	1858	2	collapse	greedy	-	not shown	B0055
+1488	4276	2	collapse	greedy	-	yes	B0322
+1488	4608	2	collapse	greedy	-	not shown	B0335
+1489	1684	2	collapse	greedy	abb>a=b aba>a=b abc,bac>a=b	not shown	B0036
+1515	3076	2	collapse	greedy	-	yes	B0325
+1519	3076	2	collapse	greedy	-	yes	B0324
+1519	3512	2	collapse	greedy	-	not shown	B0341
+1519	3918	2	collapse	greedy	widened	not shown	B0030
+1526	1648	2	collapse	greedy	-	yes	B0109
+1526	1728	2	collapse	greedy	-	yes	B0139
+1526	3316	2	collapse	greedy	-	yes	B0143
+1526	3512	2	collapse	greedy	-	yes	B0143
+1630	3113	2	collapse	greedy	abc,bca>b=c	yes	B0021
+1630	3115	2	collapse	greedy	-	yes	B0427
+1631	2700	2	collapse	greedy	E3	yes	B0207
+1631	2937	2	collapse	greedy	abb,acb>b=c	not shown	B0022
+1631	3113	2	collapse	greedy	-	yes	B0340
+1631	3140	2	collapse	greedy	-	yes	B0501
+1632	2134	2	collapse	greedy	abb>a=b	yes	B0263
+1635	2899	2	collapse	greedy	aab,ccb>a=c	not shown	B0286
+1637	2301	2	collapse	greedy	abc,bca>b=c	not shown	B0023
+1637	2531	2	collapse	greedy	E40	yes	B0528
+1637	2910	2	collapse	greedy	aba>a=b abc,adc>b=d	yes	B0259
+1638	2506	2	collapse	greedy	-	not shown	B0055
+1638	2940	2	collapse	greedy	aba>a=b	yes	B0022
+1638	3112	2	collapse	greedy	abc,bca>a=b	not shown	B0038
+1638	3115	2	collapse	greedy	-	yes	B0516
+1644	2700	2	collapse	greedy	E8	yes	B0572
+1645	2899	2	collapse	greedy	-	not shown	B0506
+1645	2903	2	collapse	greedy	-	yes	B0291
+1648	2330	2	collapse	greedy	-	yes	B0340
+1648	3279	2	collapse	greedy	-	yes	B0109
+1648	4276	2	collapse	greedy	-	yes	B0416
+1654	2531	2	collapse	greedy	abc,bac>a=b	yes	B0266
+1655	2301	2	collapse	greedy	E1691	not shown	B0546
+1682	2469	2	collapse	greedy	-	not shown	B0331
+1682	2937	2	collapse	greedy	-	yes	B0339
+1684	3076	2	collapse	greedy	abc,bac>a=b	not shown	B0029
+1684	3954	2	collapse	greedy	E1691	not shown	B0218
+1685	2700	2	collapse	greedy	-	yes	B0423
+1694	2041	2	collapse	greedy	aab,ccb>a=c	not shown	B0291
+1721	2257	2	collapse	greedy	E3	not shown	B0523
+1833	2125	2	collapse	greedy	-	not shown	B0514
+1838	2937	2	collapse	greedy	E1442	not shown	B0213
+1840	2294	2	collapse	greedy	E1838	not shown	B0558
+1840	2937	2	collapse	greedy	abb>a=b aba>a=b abc,bac>a=b	not shown	B0037
+1841	2101	2	collapse	greedy	-	yes	B0139
+1841	2710	2	collapse	greedy	-	yes	B0139
+1841	2903	2	collapse	greedy	-	yes	B0344
+1841	3115	2	collapse	greedy	-	yes	B0115
+1841	3143	2	collapse	greedy	-	yes	B0139
+1848	2098	2	collapse	greedy	abb>a=b aba>a=b abc,bac>a=b	not shown	B0036
+1848	2937	2	collapse	greedy	abb>a=b aba>a=b abc,bac>a=b	not shown	B0036
+1848	3113	2	collapse	greedy	E4127	not shown	B0523
+1848	3548	2	collapse	greedy	E4131	not shown	B0218
+1861	2912	2	collapse	greedy	E40	not shown	B0566
+1885	2134	2	collapse	greedy	-	yes	B0323
+1885	2266	2	collapse	greedy	-	not shown	B0334
+1885	2937	2	collapse	greedy	-	yes	B0340
+1924	2101	2	collapse	greedy	-	yes	B0109
+1924	2241	2	collapse	greedy	-	yes	B0094
+1924	2257	2	collapse	greedy	-	yes	B0414
+1924	2294	2	collapse	greedy	-	yes	B0346
+1924	2447	2	collapse	greedy	-	yes	B0342
+1924	2460	2	collapse	greedy	-	yes	B0346
+1924	2700	2	collapse	greedy	-	yes	B0359
+1924	2710	2	collapse	greedy	-	yes	B0117
+1924	2853	2	collapse	greedy	-	yes	B0117
+1924	2866	2	collapse	greedy	-	yes	B0347
+1924	2903	2	collapse	greedy	-	yes	B0105
+1924	3069	2	collapse	greedy	-	yes	B0346
+1924	3143	2	collapse	greedy	-	yes	B0117
+1924	4084	2	collapse	greedy	-	yes	B0109
+1924	4591	2	collapse	greedy	-	yes	B0416
+1925	2301	2	collapse	greedy	-	yes	B0349
+1925	2531	2	collapse	greedy	-	yes	B0360
+1925	3076	2	collapse	greedy	-	not shown	B0049
+1931	2041	2	collapse	greedy	-	yes	B0414
+1931	2460	2	collapse	greedy	abc,bca>b=c	yes	B0048
+1931	2700	2	collapse	greedy	abc,bac>a=b	yes	B0278
+1931	3069	2	collapse	greedy	-	yes	B0506
+2036	3105	2	collapse	greedy	-	not shown	B0451
+2038	2125	2	collapse	greedy	E2051	yes	B0529
+2038	2127	2	collapse	greedy	-	yes	B0362
+2040	2088	2	collapse	greedy	-	not shown	B0055
+2041	2134	2	collapse	greedy	-	yes	B0375
+2041	2328	2	collapse	greedy	-	yes	B0333
+2041	4343	2	collapse	greedy	-	not shown	B0335
+2041	4591	2	collapse	greedy	-	yes	B0322
+2053	2937	2	collapse	greedy	-	not shown	B0414
+2054	2910	2	collapse	greedy	-	yes	B0116
+2088	2456	2	collapse	greedy	-	not shown	B0319
+2088	4128	2	collapse	greedy	E3353	not shown	B0541
+2101	2247	2	collapse	greedy	-	yes	B0115
+2101	2460	2	collapse	greedy	-	yes	B0139
+2101	2700	2	collapse	greedy	-	yes	B0143
+2101	2866	2	collapse	greedy	-	yes	B0349
+2101	2910	2	collapse	greedy	E3	yes	B0207
+2101	3069	2	collapse	greedy	-	yes	B0148
+2101	3113	2	collapse	greedy	-	yes	B0144
+2101	3918	2	collapse	greedy	-	yes	B0144
+2101	4128	2	collapse	greedy	-	yes	B0116
+2124	2531	2	collapse	greedy	-	yes	B0313
+2124	3076	2	collapse	greedy	E40	yes	B0215
+2125	2443	2	collapse	greedy	-	not shown	B0412
+2125	2937	2	collapse	greedy	-	yes	B0340
+2125	3140	2	collapse	greedy	-	yes	B0424
+2126	3917	2	collapse	greedy	-	not shown	B0443
+2127	2467	2	collapse	greedy	aba>a=b abc,adc>b=d	yes	B0263
+2127	2497	2	collapse	greedy	-	yes	B0515
+2128	3076	2	collapse	greedy	-	yes	B0415
+2128	3512	2	collapse	greedy	widened	not shown	B0069
+2128	3918	2	collapse	greedy	-	not shown	B0341
+2134	2700	2	collapse	greedy	abc,bac>a=b	yes	B0279
+2134	3076	2	collapse	greedy	-	yes	B0456
+2240	2301	2	collapse	greedy	aba>a=b	yes	B0021
+2240	2497	2	collapse	greedy	-	yes	B0440
+2240	2700	2	collapse	greedy	abb>a=b	yes	B0261
+2241	2294	2	collapse	greedy	E1838	yes	B0215
+2241	2301	2	collapse	greedy	-	not shown	B0451
+2241	2504	2	collapse	greedy	-	not shown	B0423
+2241	2903	2	collapse	greedy	-	yes	B0344
+2241	3115	2	collapse	greedy	-	yes	B0139
+2241	4084	2	collapse	greedy	E3	yes	B0014
+2243	3140	2	collapse	greedy	-	yes	B0518
+2246	2910	2	collapse	greedy	abc,bca>b=c	yes	B0020
+2247	2710	2	collapse	greedy	-	yes	B0139
+2247	2903	2	collapse	greedy	-	yes	B0344
+2247	3115	2	collapse	greedy	E3	yes	B0012
+2247	3143	2	collapse	greedy	-	yes	B0139
+2247	4084	2	collapse	greedy	E3	yes	B0014
+2256	2497	2	collapse	greedy	-	yes	B0424
+2256	2910	2	collapse	greedy	abc,adc>b=d	not shown	B0027
+2256	3140	2	collapse	greedy	abc,bca>b=c	not shown	B0305
+2257	2503	2	collapse	greedy	E3	not shown	B0522
+2257	2534	2	collapse	greedy	E3	not shown	B0232
+2257	2710	2	collapse	greedy	-	yes	B0345
+2257	2903	2	collapse	greedy	E3	yes	B0206
+2257	2909	2	collapse	greedy	E23	yes	B0243
+2257	2940	2	collapse	greedy	-	yes	B0375
+2257	3112	2	collapse	greedy	abc,bca>b=c	yes	B0262
+2257	3115	2	collapse	greedy	-	yes	B0345
+2257	3143	2	collapse	greedy	E3	yes	B0206
+2257	3149	2	collapse	greedy	abc,adc>b=d	not shown	B0253
+2257	3474	2	collapse	greedy	-	not shown	B0438
+2257	3685	2	collapse	greedy	E40	yes	B0552
+2257	4084	2	collapse	greedy	E3	yes	B0206
+2257	4090	2	collapse	greedy	E40	yes	B0557
+2257	4091	2	collapse	greedy	-	yes	B0511
+2257	4093	2	collapse	greedy	E40	yes	B0554
+2264	3139	2	collapse	greedy	abb,acb>b=c	not shown	B0317
+2294	2444	2	collapse	greedy	E1838	yes	B0201
+2294	2670	2	collapse	linear	F_67^1	untested	-
+2294	2700	2	collapse	greedy	E1838	not shown	B0241
+2294	3472	2	collapse	greedy	-	yes	B0063
+2294	3917	2	collapse	greedy	-	yes	B0344
+2294	3918	2	collapse	greedy	-	yes	B0344
+2294	4128	2	collapse	greedy	E1838	yes	B0534
+2300	2460	2	collapse	greedy	-	yes	B0504
+2300	2504	2	collapse	greedy	E3	not shown	B0531
+2301	2338	2	collapse	greedy	-	yes	B0364
+2301	2466	2	collapse	greedy	-	yes	B0438
+2301	2497	2	collapse	greedy	-	yes	B0443
+2301	2541	2	collapse	greedy	-	yes	B0374
+2301	2670	2	collapse	greedy	abb>a=b abc,adc>b=d	not shown	B0031
+2301	2744	2	collapse	greedy	E3	yes	B0207
+2301	2909	2	collapse	greedy	abc,adc>b=d	yes	B0022
+2301	2910	2	collapse	greedy	E75	untested	B0524
+2301	2939	2	collapse	greedy	-	yes	B0346
+2301	3052	2	collapse	greedy	-	yes	B0359
+2301	3055	2	collapse	greedy	abc,bca>b=c	yes	B0020
+2301	3139	2	collapse	greedy	abc,bca>b=c	not shown	B0253
+2301	3149	2	collapse	greedy	-	yes	B0270
+2301	3888	2	collapse	greedy	-	yes	B0361
+2301	3918	2	collapse	greedy	-	yes	B0363
+2301	4090	2	collapse	greedy	abc,bca>b=c	yes	B0027
+2328	2531	2	collapse	greedy	-	yes	B0452
+2328	3076	2	collapse	greedy	abc,bca>b=c	not shown	B0021
+2337	3076	2	collapse	linear	F_67^1	untested	B0209
+2337	3103	2	collapse	linear	F_73^1	untested	-
+2338	3106	2	collapse	linear	F_73^1	untested	-
+2338	3918	2	collapse	greedy	-	yes	B0094
+2338	4658	2	collapse	linear	F_71^1	untested	-
+2340	2670	2	collapse	greedy	aba>a=b abc,adc>b=d	yes	B0282
+2340	2700	2	collapse	greedy	aba>a=b	yes	B0289
+2340	2873	2	collapse	greedy	-	not shown	B0444
+2443	2531	2	collapse	greedy	-	yes	B0390
+2443	2710	2	collapse	greedy	-	yes	B0376
+2443	2744	2	collapse	greedy	-	yes	B0374
+2443	2910	2	collapse	greedy	-	not shown	B0374
+2444	2533	2	collapse	greedy	E23	yes	B0206
+2444	2743	2	collapse	greedy	-	yes	B0374
+2444	3115	2	collapse	greedy	E3	yes	B0012
+2444	4084	2	collapse	greedy	E3	yes	B0014
+2446	2700	2	collapse	greedy	-	yes	B0374
+2446	2910	2	collapse	greedy	-	yes	B0159
+2446	2940	2	collapse	greedy	-	yes	B0349
+2446	3143	2	collapse	greedy	-	yes	B0143
+2447	2910	2	collapse	greedy	-	not shown	B0349
+2447	2946	2	collapse	greedy	E23	yes	B0214
+2447	3113	2	collapse	greedy	-	not shown	B0348
+2450	3116	2	collapse	greedy	-	yes	B0440
+2459	2497	2	collapse	greedy	-	yes	B0311
+2459	2910	2	collapse	greedy	abc,bca>b=c	yes	B0261
+2459	3140	2	collapse	greedy	-	yes	B0506
+2460	2496	2	collapse	greedy	-	yes	B0362
+2460	2497	2	collapse	greedy	-	yes	B0412
+2460	2530	2	collapse	greedy	-	yes	B0312
+2460	2534	2	collapse	greedy	-	yes	B0458
+2460	2543	2	collapse	greedy	-	yes	B0517
+2460	2700	2	collapse	greedy	-	not shown	B0422
+2460	2706	2	collapse	greedy	-	yes	B0364
+2460	2710	2	collapse	greedy	E3	yes	B0014
+2460	2733	2	collapse	greedy	-	yes	B0349
+2460	2746	2	collapse	greedy	-	yes	B0512
+2460	2902	2	collapse	greedy	-	yes	B0423
+2460	2903	2	collapse	greedy	-	yes	B0049
+2460	2909	2	collapse	greedy	-	yes	B0377
+2460	2940	2	collapse	greedy	-	not shown	B0049
+2460	2946	2	collapse	greedy	-	yes	B0416
+2460	2947	2	collapse	greedy	-	yes	B0445
+2460	2949	2	collapse	greedy	-	yes	B0043
+2460	3112	2	collapse	greedy	-	yes	B0348
+2460	3115	2	collapse	greedy	-	yes	B0349
+2460	3139	2	collapse	greedy	-	yes	B0415
+2460	3142	2	collapse	greedy	abc,adc>b=d	yes	B0256
+2460	3143	2	collapse	greedy	-	yes	B0391
+2460	3152	2	collapse	greedy	-	yes	B0364
+2460	3472	2	collapse	greedy	-	yes	B0347
+2460	3677	2	collapse	greedy	-	yes	B0350
+2460	3684	2	collapse	greedy	-	yes	B0359
+2460	3759	2	collapse	greedy	-	yes	B0343
+2460	4084	2	collapse	greedy	E3	yes	B0015
+2460	4090	2	collapse	greedy	E40	yes	B0202
+2460	4165	2	collapse	greedy	E40	yes	B0205
+2460	4590	2	collapse	greedy	-	yes	B0343
+2460	4591	2	collapse	greedy	abc,adc>b=d	yes	B0048
+2466	2531	2	collapse	greedy	aba,acd>a=d	yes	B0031
+2466	2910	2	collapse	greedy	-	yes	B0392
+2467	2902	2	collapse	greedy	-	yes	B0342
+2467	2909	2	collapse	greedy	-	yes	B0377
+2467	2910	2	collapse	greedy	-	yes	B0415
+2467	3112	2	collapse	greedy	-	yes	B0416
+2469	2710	2	collapse	greedy	-	yes	B0068
+2469	2744	2	collapse	greedy	E2647	untested	B0555
+2496	2866	2	collapse	greedy	-	yes	B0350
+2496	2910	2	collapse	greedy	-	yes	B0377
+2496	3069	2	collapse	greedy	-	yes	B0444
+2497	2530	2	collapse	greedy	-	yes	B0286
+2497	3105	2	collapse	greedy	-	yes	B0416
+2497	4093	2	collapse	greedy	-	yes	B0275
+2497	4268	2	collapse	greedy	-	yes	B0045
+2503	3262	2	collapse	greedy	E40	not shown	B0216
+2503	3272	2	collapse	greedy	-	not shown	B0391
+2503	3672	2	collapse	greedy	-	not shown	B0392
+2503	3678	2	collapse	greedy	E40	not shown	B0217
+2504	2646	2	collapse	greedy	-	yes	B0413
+2504	2659	2	collapse	greedy	-	yes	B0413
+2504	2910	2	collapse	greedy	abc,cda>a=b	not shown	B0038
+2504	3918	2	collapse	greedy	-	yes	B0415
+2506	4469	2	collapse	greedy	-	not shown	B0287
+2530	2700	2	collapse	greedy	-	yes	B0511
+2530	3069	2	collapse	greedy	-	yes	B0509
+2531	2541	2	collapse	greedy	-	yes	B0419
+2531	2744	2	collapse	greedy	-	yes	B0364
+2531	2939	2	collapse	greedy	-	yes	B0346
+2531	3076	2	collapse	greedy	-	not shown	B0445
+2531	3139	2	collapse	greedy	E40	yes	B0057
+2531	3256	2	collapse	greedy	E40	yes	B0529
+2531	3888	2	collapse	greedy	-	yes	B0361
+2531	3917	2	collapse	greedy	-	yes	B0344
+2531	3918	2	collapse	greedy	abc,bca>b=c	yes	B0023
+2533	2647	2	collapse	greedy	E23	yes	B0222
+2533	2670	2	collapse	greedy	-	yes	B0413
+2533	2873	2	collapse	greedy	-	yes	B0455
+2533	2940	2	collapse	greedy	-	yes	B0345
+2533	3150	2	collapse	greedy	-	yes	B0389
+2534	2646	2	collapse	greedy	-	yes	B0342
+2534	2659	2	collapse	greedy	-	yes	B0340
+2534	2852	2	collapse	greedy	-	yes	B0144
+2534	2866	2	collapse	greedy	-	not shown	B0347
+2534	2903	2	collapse	greedy	-	yes	B0411
+2534	3055	2	collapse	greedy	-	yes	B0350
+2534	3069	2	collapse	greedy	-	not shown	B0454
+2534	3115	2	collapse	greedy	-	yes	B0451
+2534	3918	2	collapse	greedy	-	yes	B0342
+2540	2647	2	collapse	greedy	-	yes	B0391
+2540	2744	2	collapse	greedy	-	yes	B0375
+2541	2646	2	collapse	greedy	-	yes	B0160
+2541	2659	2	collapse	greedy	-	yes	B0340
+2541	2743	2	collapse	greedy	-	yes	B0377
+2541	3076	2	collapse	greedy	-	not shown	B0040
+2543	2700	2	collapse	greedy	aba>a=b abc,adc>b=d	yes	B0309
+2543	2873	2	collapse	greedy	-	yes	B0302
+2646	2700	2	collapse	greedy	-	yes	B0375
+2646	2710	2	collapse	greedy	-	yes	B0340
+2646	2903	2	collapse	greedy	-	yes	B0377
+2646	3116	2	collapse	greedy	-	yes	B0408
+2647	2700	2	collapse	greedy	-	yes	B0359
+2647	2903	2	collapse	greedy	-	yes	B0376
+2647	2946	2	collapse	greedy	-	yes	B0361
+2647	3115	2	collapse	greedy	E3	yes	B0012
+2647	3149	2	collapse	greedy	-	yes	B0339
+2647	4084	2	collapse	greedy	E3	yes	B0015
+2647	4093	2	collapse	greedy	aba>a=b	yes	B0026
+2647	4276	2	collapse	greedy	aba,acd>a=d	yes	B0032
+2647	4591	2	collapse	greedy	-	not shown	B0513
+2650	2734	2	collapse	greedy	-	yes	B0071
+2652	2700	2	collapse	greedy	-	yes	B0376
+2659	2700	2	collapse	greedy	-	yes	B0420
+2659	2744	2	collapse	greedy	-	yes	B0341
+2659	2903	2	collapse	greedy	-	yes	B0341
+2659	2940	2	collapse	greedy	-	yes	B0145
+2659	3116	2	collapse	greedy	-	yes	B0409
+2659	3150	2	collapse	greedy	-	yes	B0362
+2659	4636	2	collapse	greedy	abc,adc>b=d	not shown	B0320
+2660	2734	2	collapse	greedy	-	yes	B0409
+2660	2910	2	collapse	greedy	E3	yes	B0015
+2660	4093	2	collapse	greedy	-	yes	B0051
+2662	2700	2	collapse	greedy	aba>a=b E40	yes	B0033
+2670	2744	2	collapse	greedy	-	yes	B0341
+2670	2946	2	collapse	greedy	-	not shown	B0376
+2670	2949	2	collapse	greedy	aba>a=b	yes	B0290
+2670	3149	2	collapse	greedy	-	not shown	B0345
+2670	3890	2	collapse	greedy	aba,cab>a=b	yes	B0314
+2670	4093	2	collapse	greedy	abb,acb>b=c	yes	B0061
+2670	4276	2	collapse	greedy	E47	not shown	B0313
+2670	4443	2	collapse	cyclotomic	q=41 e=2	not shown	-
+2670	4591	2	collapse	greedy	-	not shown	B0514
+2670	4658	2	collapse	cyclotomic	q=41 e=2	not shown	-
+2697	2700	2	collapse	greedy	E3	yes	B0243
+2700	2710	2	collapse	greedy	-	yes	B0340
+2700	2733	2	collapse	greedy	-	yes	B0376
+2700	2852	2	collapse	greedy	-	yes	B0342
+2700	2900	2	collapse	greedy	-	yes	B0422
+2700	2903	2	collapse	greedy	-	yes	B0348
+2700	2949	2	collapse	greedy	aba>a=b	yes	B0267
+2700	3052	2	collapse	greedy	-	yes	B0439
+2700	3065	2	collapse	greedy	-	yes	B0374
+2700	3105	2	collapse	greedy	E3	yes	B0241
+2700	3113	2	collapse	greedy	-	not shown	B0423
+2700	3115	2	collapse	greedy	-	yes	B0502
+2700	3140	2	collapse	greedy	-	yes	B0420
+2700	3143	2	collapse	greedy	-	yes	B0408
+2700	3149	2	collapse	greedy	-	yes	B0343
+2700	3152	2	collapse	greedy	aba>a=b	yes	B0268
+2700	3254	2	collapse	greedy	E3	yes	B0544
+2700	3458	2	collapse	greedy	E3	yes	B0207
+2700	3464	2	collapse	greedy	aba>a=b	yes	B0027
+2700	3509	2	collapse	greedy	aba>a=b E40	yes	B0034
+2700	3662	2	collapse	greedy	aba,cab>a=b	yes	B0034
+2700	3684	2	collapse	greedy	aba>a=b E40	yes	B0033
+2700	3712	2	collapse	greedy	aba>a=b E40	yes	B0033
+2700	3918	2	collapse	greedy	-	yes	B0374
+2700	4081	2	collapse	greedy	-	yes	B0422
+2700	4084	2	collapse	greedy	E3	yes	B0015
+2700	4090	2	collapse	greedy	aba>a=b abc,adc>b=d	yes	B0254
+2700	4093	2	collapse	greedy	-	yes	B0042
+2700	4128	2	collapse	greedy	E4127	yes	B0214
+2700	4165	2	collapse	greedy	aba>a=b E40	yes	B0035
+2700	4270	2	collapse	greedy	aba>a=b E40	yes	B0034
+2700	4590	2	collapse	greedy	aba>a=b	yes	B0027
+2700	4591	2	collapse	greedy	-	not shown	B0514
+2709	3069	2	collapse	greedy	aab,ccb>a=c	yes	B0266
+2710	2852	2	collapse	greedy	-	yes	B0040
+2710	2862	2	collapse	greedy	-	yes	B0144
+2710	2866	2	collapse	greedy	-	yes	B0348
+2710	2910	2	collapse	greedy	-	yes	B0361
+2710	3065	2	collapse	greedy	-	yes	B0343
+2710	3069	2	collapse	greedy	-	yes	B0345
+2710	3918	2	collapse	greedy	-	yes	B0144
+2710	4070	2	collapse	greedy	-	yes	B0519
+2710	4128	2	collapse	greedy	-	yes	B0109
+2733	3069	2	collapse	greedy	-	yes	B0417
+2744	2862	2	collapse	greedy	-	yes	B0144
+2744	2873	2	collapse	greedy	-	yes	B0280
+2744	2946	2	collapse	greedy	E2647	untested	B0239
+2744	3052	2	collapse	greedy	-	yes	B0159
+2744	3065	2	collapse	greedy	-	yes	B0341
+2744	3076	2	collapse	greedy	-	not shown	B0049
+2744	3149	2	collapse	greedy	E2647	untested	B0223
+2744	4093	2	collapse	greedy	-	yes	B0391
+2744	4128	2	collapse	greedy	-	yes	B0504
+2852	2910	2	collapse	greedy	-	yes	B0117
+2852	3143	2	collapse	greedy	-	yes	B0156
+2852	3150	2	collapse	greedy	-	yes	B0115
+2853	2910	2	collapse	greedy	-	yes	B0344
+2853	2946	2	collapse	greedy	-	yes	B0443
+2853	3113	2	collapse	greedy	-	not shown	B0348
+2853	3149	2	collapse	greedy	-	yes	B0117
+2853	3690	2	collapse	greedy	-	yes	B0390
+2853	4093	2	collapse	greedy	E40	yes	B0211
+2853	4591	2	collapse	greedy	-	not shown	B0049
+2855	2903	2	collapse	greedy	E3	yes	B0012
+2855	4084	2	collapse	greedy	E3	yes	B0012
+2856	2946	2	collapse	greedy	aba>a=b abc,adc>b=d	yes	B0277
+2856	3116	2	collapse	greedy	-	yes	B0392
+2856	3677	2	collapse	greedy	-	yes	B0293
+2856	3684	2	collapse	greedy	-	yes	B0298
+2856	4276	2	collapse	greedy	aba>a=b abc,adc>b=d	yes	B0262
+2856	4590	2	collapse	greedy	-	yes	B0299
+2862	2910	2	collapse	greedy	-	yes	B0093
+2862	2937	2	collapse	greedy	abb,acb>b=c	yes	B0020
+2866	2940	2	collapse	greedy	-	yes	B0345
+2866	2947	2	collapse	greedy	-	yes	B0440
+2866	3112	2	collapse	greedy	-	yes	B0409
+2866	3115	2	collapse	greedy	-	yes	B0376
+2866	3143	2	collapse	greedy	-	yes	B0374
+2866	4084	2	collapse	greedy	E3	yes	B0207
+2866	4591	2	collapse	greedy	-	yes	B0514
+2873	3112	2	collapse	greedy	-	yes	B0449
+2873	4090	2	collapse	greedy	aab>bbb	yes	B0260
+2873	4093	2	collapse	greedy	E47	yes	B0545
+2873	4591	2	collapse	greedy	-	yes	B0439
+2900	2903	2	collapse	greedy	-	yes	B0336
+2902	3069	2	collapse	greedy	-	yes	B0420
+2902	4636	2	collapse	greedy	abc,adc>b=d	not shown	B0307
+2903	2910	2	collapse	greedy	-	yes	B0501
+2903	3069	2	collapse	greedy	-	yes	B0143
+2903	3113	2	collapse	greedy	-	yes	B0143
+2903	3865	2	collapse	greedy	-	yes	B0115
+2903	3918	2	collapse	greedy	-	yes	B0118
+2903	4128	2	collapse	greedy	-	yes	B0095
+2909	2910	2	collapse	greedy	-	yes	B0110
+2909	3069	2	collapse	greedy	-	yes	B0345
+2910	2947	2	collapse	greedy	-	yes	B0408
+2910	3055	2	collapse	greedy	-	yes	B0144
+2910	3056	2	collapse	greedy	-	yes	B0139
+2910	3068	2	collapse	greedy	-	yes	B0285
+2910	3115	2	collapse	greedy	-	yes	B0347
+2910	3116	2	collapse	greedy	-	yes	B0424
+2910	3139	2	collapse	greedy	-	yes	B0340
+2910	3140	2	collapse	greedy	abc,bca>b=c	yes	B0020
+2910	3143	2	collapse	greedy	-	yes	B0361
+2910	3149	2	collapse	greedy	-	yes	B0117
+2910	3150	2	collapse	greedy	-	yes	B0362
+2910	3256	2	collapse	greedy	aba>a=b E40	not shown	B0035
+2910	3918	2	collapse	greedy	-	yes	B0110
+2910	4071	2	collapse	greedy	-	yes	B0139
+2910	4084	2	collapse	greedy	E3	yes	B0207
+2910	4090	2	collapse	greedy	-	yes	B0375
+2910	4128	2	collapse	greedy	-	yes	B0095
+2910	4293	2	collapse	linear	F_71^1	untested	-
+2910	4388	2	collapse	greedy	abc,bca>b=c	yes	B0306
+2910	4469	2	collapse	greedy	abc,bca>b=c	yes	B0306
+2912	3256	2	collapse	greedy	E40	not shown	B0564
+2937	3066	2	collapse	greedy	E2051	not shown	B0221
+2937	3140	2	collapse	greedy	abb,acb>b=c	yes	B0264
+2937	3511	2	collapse	greedy	E3	yes	B0192
+2937	3675	2	collapse	greedy	-	yes	B0340
+2937	3917	2	collapse	greedy	-	yes	B0093
+2937	4127	2	collapse	greedy	E1442	not shown	B0213
+2937	4128	2	collapse	greedy	-	yes	B0144
+2939	3076	2	collapse	greedy	abc,bca>b=c	not shown	B0021
+2939	4469	2	collapse	greedy	-	not shown	B0441
+2940	3052	2	collapse	greedy	-	yes	B0408
+2940	3055	2	collapse	greedy	-	yes	B0145
+2940	3069	2	collapse	greedy	-	not shown	B0341
+2940	3918	2	collapse	greedy	-	yes	B0118
+2940	4128	2	collapse	greedy	-	yes	B0105
+2946	3069	2	collapse	greedy	-	yes	B0408
+2946	3076	2	collapse	greedy	-	yes	B0040
+3052	3116	2	collapse	greedy	-	yes	B0411
+3055	3116	2	collapse	greedy	-	yes	B0409
+3056	3113	2	collapse	greedy	-	yes	B0342
+3065	3113	2	collapse	greedy	-	yes	B0425
+3065	3140	2	collapse	greedy	-	yes	B0414
+3065	3143	2	collapse	greedy	-	yes	B0159
+3065	3150	2	collapse	greedy	-	yes	B0143
+3066	3140	2	collapse	greedy	-	yes	B0407
+3066	3890	2	collapse	greedy	-	yes	B0505
+3069	3115	2	collapse	greedy	-	yes	B0438
+3069	3139	2	collapse	greedy	-	yes	B0376
+3069	3142	2	collapse	greedy	-	yes	B0413
+3069	3143	2	collapse	greedy	-	yes	B0342
+3069	3149	2	collapse	greedy	-	yes	B0408
+3069	3677	2	collapse	greedy	-	yes	B0410
+3069	3684	2	collapse	greedy	-	yes	B0412
+3069	4084	2	collapse	greedy	E3	yes	B0015
+3069	4090	2	collapse	greedy	E23	yes	B0539
+3069	4276	2	collapse	greedy	aab,ccb>a=c	not shown	B0042
+3069	4590	2	collapse	greedy	-	yes	B0410
+3069	4591	2	collapse	greedy	-	yes	B0446
+3076	3112	2	collapse	greedy	-	yes	B0407
+3076	3139	2	collapse	greedy	-	yes	B0361
+3076	3140	2	collapse	greedy	-	yes	B0365
+3076	3149	2	collapse	greedy	aba>a=b	yes	B0272
+3076	3150	2	collapse	greedy	-	yes	B0343
+3076	3281	2	collapse	linear	F_67^1	untested	-
+3076	3472	2	collapse	greedy	E40	yes	B0205
+3076	3677	2	collapse	greedy	-	yes	B0363
+3076	3684	2	collapse	greedy	-	yes	B0363
+3076	3878	2	collapse	greedy	E40	yes	B0217
+3076	3888	2	collapse	greedy	-	not shown	B0040
+3076	3890	2	collapse	greedy	-	yes	B0304
+3076	4276	2	collapse	greedy	aba>a=b	not shown	B0283
+3076	4293	2	collapse	linear	F_79^1	untested	-
+3076	4590	2	collapse	greedy	-	yes	B0363
+3076	4591	2	collapse	greedy	aba>a=b	yes	B0271
+3103	3281	2	collapse	linear	F_73^1	untested	-
+3103	4293	2	collapse	linear	F_89^1	untested	-
+3106	3355	2	collapse	linear	F_73^1	untested	-
+3112	3457	2	collapse	greedy	-	not shown	B0411
+3113	3115	2	collapse	greedy	E3	yes	B0015
+3113	3116	2	collapse	greedy	-	yes	B0376
+3113	3512	2	collapse	greedy	E3306	untested	B0239
+3113	3918	2	collapse	greedy	-	yes	B0117
+3113	4070	2	collapse	greedy	-	yes	B0437
+3113	4084	2	collapse	greedy	E3	yes	B0015
+3113	4276	2	collapse	greedy	aba>a=b abc,adc>b=d	not shown	B0065
+3115	3511	2	collapse	greedy	-	not shown	B0409
+3115	3865	2	collapse	greedy	-	yes	B0094
+3116	3918	2	collapse	greedy	-	yes	B0360
+3116	4128	2	collapse	greedy	-	yes	B0347
+3116	4293	2	collapse	linear	F_71^1	untested	-
+3140	3864	2	collapse	greedy	abc,cda>a=b	yes	B0032
+3140	4584	2	collapse	greedy	-	yes	B0500
+3143	3864	2	collapse	greedy	abc,cda>a=b	yes	B0030
+3143	3918	2	collapse	greedy	-	yes	B0144
+3143	4070	2	collapse	greedy	-	yes	B0499
+3143	4128	2	collapse	greedy	-	yes	B0344
+3149	4636	2	collapse	greedy	abc,adc>b=d	not shown	B0287
+3	63	1489	order3	greedy	E4135	not shown	B0228
+3	63	4435	order3	greedy	E4135	not shown	B0228
+3	65	1491	order3	greedy	-	yes	B0000
+3	73	125	order3	greedy	-	yes	B0000
+3	73	640	order3	greedy	-	yes	B0000
+3	73	910	order3	greedy	-	yes	B0000
+3	73	1046	order3	greedy	-	yes	B0000
+3	73	1110	order3	greedy	-	yes	B0000
+3	73	1323	order3	greedy	-	yes	B0000
+3	73	1729	order3	greedy	-	yes	B0000
+3	73	2328	order3	greedy	-	yes	B0000
+3	73	2533	order3	greedy	-	yes	B0000
+3	73	2744	order3	greedy	-	yes	B0000
+3	73	2939	order3	greedy	-	yes	B0000
+3	73	3482	order3	greedy	-	yes	B0000
+3	73	3888	order3	greedy	-	yes	B0000
+3	118	222	order3	greedy	-	yes	B0000
+3	118	1039	order3	greedy	-	yes	B0000
+3	118	1242	order3	greedy	-	yes	B0000
+3	118	1898	order3	greedy	-	yes	B0000
+3	118	2304	order3	greedy	-	yes	B0001
+3	118	2497	order3	greedy	-	yes	B0001
+3	118	2710	order3	greedy	-	yes	B0001
+3	118	2737	order3	greedy	-	yes	B0001
+3	118	2903	order3	greedy	-	yes	B0001
+3	118	2912	order3	greedy	-	yes	B0001
+3	118	3115	order3	greedy	-	yes	B0001
+3	118	3881	order3	greedy	-	yes	B0001
+3	118	4084	order3	greedy	-	yes	B0001
+3	124	1924	order3	greedy	-	yes	B0000
+3	206	1648	order3	greedy	-	yes	B0000
+3	229	125	order3	greedy	-	yes	B0001
+3	229	437	order3	greedy	-	yes	B0001
+3	229	640	order3	greedy	-	yes	B0001
+3	229	704	order3	greedy	-	yes	B0001
+3	229	910	order3	greedy	-	yes	B0001
+3	229	917	order3	greedy	-	yes	B0001
+3	229	1110	order3	greedy	-	yes	B0001
+3	229	1323	order3	greedy	-	yes	B0001
+3	229	1729	order3	greedy	-	yes	B0001
+3	229	2330	order3	greedy	-	yes	B0001
+3	229	2533	order3	greedy	-	yes	B0001
+3	229	3279	order3	greedy	-	yes	B0001
+3	229	3482	order3	greedy	-	yes	B0001
+3	261	2061	order3	greedy	-	yes	B0000
+3	271	2098	order3	greedy	E1691	not shown	B0010
+3	271	4435	order3	greedy	E1691	not shown	B0010
+3	274	222	order3	greedy	-	yes	B0001
+3	274	633	order3	greedy	-	yes	B0001
+3	274	883	order3	greedy	-	yes	B0001
+3	274	1039	order3	greedy	-	yes	B0001
+3	274	1279	order3	greedy	-	yes	B0001
+3	274	1898	order3	greedy	-	yes	B0001
+3	274	2304	order3	greedy	-	yes	B0001
+3	274	2497	order3	greedy	-	yes	B0001
+3	274	2506	order3	greedy	-	yes	B0001
+3	274	2737	order3	greedy	-	yes	B0001
+3	274	2912	order3	greedy	-	yes	B0001
+3	274	3475	order3	greedy	-	yes	B0001
+3	274	3881	order3	greedy	-	yes	B0001
+8	63	1489	order3	greedy	E4135	not shown	B0229
+8	63	4435	order3	greedy	E4135	not shown	B0229
+8	65	1491	order3	greedy	-	yes	B0000
+8	73	125	order3	greedy	-	yes	B0001
+8	73	640	order3	greedy	-	yes	B0001
+8	73	910	order3	greedy	-	yes	B0001
+8	73	1046	order3	greedy	-	yes	B0001
+8	73	1110	order3	greedy	-	yes	B0001
+8	73	1323	order3	greedy	-	yes	B0001
+8	73	1729	order3	greedy	-	yes	B0001
+8	73	2328	order3	greedy	-	yes	B0001
+8	73	2533	order3	greedy	-	yes	B0002
+8	73	2744	order3	greedy	-	yes	B0002
+8	73	2939	order3	greedy	-	yes	B0002
+8	73	3482	order3	greedy	-	yes	B0002
+8	73	3888	order3	greedy	-	yes	B0002
+8	118	222	order3	greedy	-	yes	B0002
+8	118	1039	order3	greedy	-	yes	B0002
+8	118	1242	order3	greedy	-	yes	B0002
+8	118	1898	order3	greedy	-	yes	B0002
+8	118	2304	order3	greedy	-	yes	B0002
+8	118	2497	order3	greedy	-	yes	B0002
+8	118	2710	order3	greedy	-	yes	B0002
+8	118	2737	order3	greedy	-	yes	B0002
+8	118	2903	order3	greedy	-	yes	B0002
+8	118	2912	order3	greedy	-	yes	B0002
+8	118	3115	order3	greedy	-	yes	B0002
+8	118	3881	order3	greedy	-	yes	B0002
+8	118	4084	order3	greedy	-	yes	B0002
+8	206	1648	order3	greedy	-	yes	B0000
+8	229	125	order3	greedy	-	yes	B0002
+8	229	437	order3	greedy	-	yes	B0002
+8	229	640	order3	greedy	-	yes	B0002
+8	229	704	order3	greedy	-	yes	B0002
+8	229	910	order3	greedy	-	yes	B0002
+8	229	917	order3	greedy	-	yes	B0002
+8	229	1110	order3	greedy	-	yes	B0002
+8	229	1323	order3	greedy	-	yes	B0002
+8	229	1729	order3	greedy	-	yes	B0002
+8	229	2330	order3	greedy	-	yes	B0002
+8	229	2533	order3	greedy	-	yes	B0002
+8	229	3279	order3	greedy	-	yes	B0002
+8	229	3482	order3	greedy	-	yes	B0002
+8	261	2061	order3	greedy	-	yes	B0000
+8	274	222	order3	greedy	-	yes	B0002
+8	274	633	order3	greedy	-	yes	B0002
+8	274	883	order3	greedy	-	yes	B0002
+8	274	1039	order3	greedy	-	yes	B0002
+8	274	1279	order3	greedy	-	yes	B0002
+8	274	1898	order3	greedy	-	yes	B0002
+8	274	2304	order3	greedy	-	yes	B0002
+8	274	2497	order3	greedy	-	yes	B0002
+8	274	2506	order3	greedy	-	yes	B0002
+8	274	2737	order3	greedy	-	yes	B0002
+8	274	2912	order3	greedy	-	yes	B0002
+8	274	3475	order3	greedy	-	yes	B0002
+8	274	3881	order3	greedy	-	yes	B0003
+9	261	26	order3	greedy	-	yes	B0009
+9	261	101	order3	greedy	-	yes	B0009
+9	261	160	order3	greedy	-	yes	B0009
+9	261	362	order3	greedy	-	yes	B0009
+9	261	377	order3	greedy	-	yes	B0009
+9	261	822	order3	greedy	-	yes	B0009
+9	261	1225	order3	greedy	-	yes	B0009
+9	261	1233	order3	greedy	-	yes	B0009
+9	261	1236	order3	greedy	-	yes	B0009
+9	261	1456	order3	greedy	-	yes	B0009
+9	261	1631	order3	greedy	-	yes	B0009
+9	261	2044	order3	greedy	-	yes	B0009
+9	261	2062	order3	greedy	-	yes	B0009
+9	261	2446	order3	greedy	-	yes	B0009
+9	261	2653	order3	greedy	-	yes	B0009
+9	261	2672	order3	greedy	-	yes	B0009
+9	261	3668	order3	greedy	-	yes	B0009
+9	261	3721	order3	greedy	-	yes	B0009
+9	261	3871	order3	greedy	-	yes	B0009
+9	261	3927	order3	greedy	-	yes	B0009
+9	261	4120	order3	greedy	-	yes	B0072
+9	261	4403	order3	greedy	-	yes	B0072
+9	261	4472	order3	greedy	-	yes	B0072
+11	271	273	order3	greedy	E1691	not shown	B0185
+11	271	474	order3	greedy	E1691	not shown	B0186
+11	271	543	order3	greedy	E1691	not shown	B0186
+11	271	882	order3	greedy	E1691	not shown	B0186
+11	271	2506	order3	greedy	E1691	not shown	B0186
+11	271	3345	order3	greedy	E1691	not shown	B0187
+11	271	3749	order3	greedy	E1691	not shown	B0187
+11	271	4321	order3	greedy	E1691	not shown	B0187
+23	65	1491	order3	greedy	-	yes	B0000
+23	73	125	order3	greedy	-	yes	B0003
+23	73	640	order3	greedy	-	yes	B0003
+23	73	910	order3	greedy	-	yes	B0003
+23	73	1046	order3	greedy	-	yes	B0003
+23	73	1110	order3	greedy	-	yes	B0003
+23	73	1323	order3	greedy	-	yes	B0003
+23	73	1729	order3	greedy	-	yes	B0003
+23	73	2328	order3	greedy	-	yes	B0003
+23	73	2533	order3	greedy	-	yes	B0003
+23	73	2744	order3	greedy	-	yes	B0003
+23	73	2939	order3	greedy	-	yes	B0003
+23	73	3482	order3	greedy	-	yes	B0003
+23	73	3888	order3	greedy	-	yes	B0003
+23	118	222	order3	greedy	-	yes	B0003
+23	118	1039	order3	greedy	-	yes	B0003
+23	118	1242	order3	greedy	-	yes	B0003
+23	118	1898	order3	greedy	-	yes	B0003
+23	118	2304	order3	greedy	-	yes	B0003
+23	118	2497	order3	greedy	-	yes	B0003
+23	118	2710	order3	greedy	-	yes	B0003
+23	118	2737	order3	greedy	-	yes	B0003
+23	118	2903	order3	greedy	-	yes	B0003
+23	118	2912	order3	greedy	-	yes	B0003
+23	118	3115	order3	greedy	-	yes	B0003
+23	118	3881	order3	greedy	-	yes	B0003
+23	118	4084	order3	greedy	-	yes	B0003
+23	124	1924	order3	greedy	-	yes	B0000
+23	229	125	order3	greedy	-	yes	B0003
+23	229	437	order3	greedy	-	yes	B0003
+23	229	640	order3	greedy	-	yes	B0003
+23	229	704	order3	greedy	-	yes	B0003
+23	229	910	order3	greedy	-	yes	B0003
+23	229	917	order3	greedy	-	yes	B0003
+23	229	1110	order3	greedy	-	yes	B0003
+23	229	1323	order3	greedy	-	yes	B0003
+23	229	1729	order3	greedy	-	yes	B0003
+23	229	2330	order3	greedy	-	yes	B0003
+23	229	2533	order3	greedy	-	yes	B0003
+23	229	3279	order3	greedy	-	yes	B0003
+23	229	3482	order3	greedy	-	yes	B0003
+23	261	2061	order3	greedy	-	yes	B0000
+23	271	2098	order3	greedy	E1691	not shown	B0010
+23	271	4435	order3	greedy	E1691	not shown	B0010
+23	274	222	order3	greedy	-	yes	B0003
+23	274	633	order3	greedy	-	yes	B0003
+23	274	883	order3	greedy	-	yes	B0003
+23	274	1039	order3	greedy	-	yes	B0004
+23	274	1279	order3	greedy	-	yes	B0004
+23	274	1898	order3	greedy	-	yes	B0004
+23	274	2304	order3	greedy	-	yes	B0004
+23	274	2497	order3	greedy	-	yes	B0004
+23	274	2506	order3	greedy	-	yes	B0004
+23	274	2737	order3	greedy	-	yes	B0004
+23	274	2912	order3	greedy	-	yes	B0004
+23	274	3475	order3	greedy	-	yes	B0004
+23	274	3881	order3	greedy	-	yes	B0004
+28	65	16	order3	greedy	-	yes	B0072
+28	65	127	order3	greedy	-	yes	B0072
+28	65	208	order3	greedy	-	yes	B0072
+28	65	315	order3	greedy	-	yes	B0072
+28	65	333	order3	greedy	-	yes	B0072
+28	65	723	order3	greedy	-	yes	B0072
+28	65	845	order3	greedy	-	yes	B0072
+28	65	916	order3	greedy	-	yes	B0072
+28	65	1025	order3	greedy	-	yes	B0072
+28	65	1370	order3	greedy	-	yes	B0072
+28	65	1525	order3	greedy	-	yes	B0072
+28	65	1847	order3	greedy	-	yes	B0072
+28	65	2253	order3	greedy	-	yes	B0072
+28	65	2347	order3	greedy	-	yes	B0072
+28	65	2398	order3	greedy	-	yes	B0072
+28	65	2649	order3	greedy	-	yes	B0072
+28	65	3346	order3	greedy	-	yes	B0072
+28	65	3484	order3	greedy	-	yes	B0072
+28	65	3546	order3	greedy	-	yes	B0072
+28	65	3687	order3	greedy	-	yes	B0072
+28	65	3759	order3	greedy	-	yes	B0072
+28	65	4420	order3	greedy	-	yes	B0072
+28	65	4445	order3	greedy	-	yes	B0073
+31	63	53	order3	greedy	E4135	not shown	B0183
+31	63	1046	order3	greedy	E4135	not shown	B0184
+31	63	1090	order3	greedy	E4135	not shown	B0184
+31	63	2670	order3	greedy	E4135	not shown	B0184
+31	63	3113	order3	greedy	E4135	not shown	B0184
+31	63	3724	order3	greedy	E4135	not shown	B0185
+31	63	4157	order3	greedy	E4135	not shown	B0185
+31	63	4636	order3	greedy	E4135	not shown	B0185
+40	63	53	order3	greedy	E4135	not shown	B0194
+40	63	1046	order3	greedy	E4135	not shown	B0195
+40	63	1090	order3	greedy	E4135	not shown	B0195
+40	63	2670	order3	greedy	E4135	not shown	B0195
+40	63	3113	order3	greedy	E4135	not shown	B0196
+40	63	3724	order3	greedy	E4135	not shown	B0196
+40	63	4157	order3	greedy	E4135	not shown	B0196
+40	63	4636	order3	greedy	E4135	not shown	B0197
+40	73	43	order3	greedy	-	not shown	B0118
+40	73	75	order3	greedy	-	not shown	B0118
+40	73	125	order3	greedy	-	yes	B0118
+40	73	211	order3	greedy	-	yes	B0118
+40	73	222	order3	greedy	-	not shown	B0118
+40	73	264	order3	greedy	-	not shown	B0118
+40	73	280	order3	greedy	-	yes	B0119
+40	73	3703	order3	greedy	-	not shown	B0119
+40	73	4497	order3	greedy	-	yes	B0119
+40	118	43	order3	greedy	-	not shown	B0377
+40	118	75	order3	greedy	-	not shown	B0378
+40	118	125	order3	greedy	-	not shown	B0378
+40	118	222	order3	greedy	-	yes	B0379
+40	118	264	order3	greedy	-	not shown	B0379
+40	118	3703	order3	greedy	-	not shown	B0380
+40	229	43	order3	greedy	-	not shown	B0380
+40	229	75	order3	greedy	-	not shown	B0381
+40	229	125	order3	greedy	-	yes	B0381
+40	229	222	order3	greedy	-	not shown	B0382
+40	229	264	order3	greedy	-	not shown	B0382
+40	229	3703	order3	greedy	-	not shown	B0383
+40	271	273	order3	greedy	E1691	not shown	B0187
+40	271	474	order3	greedy	E1691	not shown	B0188
+40	271	543	order3	greedy	E1691	not shown	B0188
+40	271	882	order3	greedy	E1691	not shown	B0188
+40	271	2506	order3	greedy	E1691	not shown	B0188
+40	271	3345	order3	greedy	E1691	not shown	B0189
+40	271	3749	order3	greedy	E1691	not shown	B0189
+40	271	4321	order3	greedy	E1691	not shown	B0189
+40	274	43	order3	greedy	-	not shown	B0119
+40	274	50	order3	greedy	-	yes	B0119
+40	274	75	order3	greedy	-	not shown	B0119
+40	274	107	order3	greedy	-	yes	B0120
+40	274	125	order3	greedy	-	not shown	B0120
+40	274	222	order3	greedy	-	yes	B0120
+40	274	264	order3	greedy	-	not shown	B0120
+40	274	3703	order3	greedy	-	not shown	B0120
+40	274	4497	order3	greedy	-	yes	B0120
+47	124	1924	order3	greedy	-	yes	B0000
+47	206	1648	order3	greedy	-	yes	B0000
+47	261	2061	order3	greedy	-	yes	B0000
+47	271	2098	order3	greedy	E1691	not shown	B0010
+47	271	4435	order3	greedy	E1691	not shown	B0010
+47	274	222	order3	greedy	-	yes	B0155
+49	65	62	order3	greedy	-	yes	B0080
+49	260	10	order3	greedy	-	not shown	B0078
+49	260	25	order3	greedy	-	not shown	B0078
+49	260	153	order3	greedy	-	not shown	B0078
+49	260	156	order3	greedy	-	not shown	B0078
+49	260	309	order3	greedy	-	not shown	B0078
+49	260	361	order3	greedy	-	not shown	B0078
+49	260	419	order3	greedy	-	not shown	B0078
+49	260	436	order3	greedy	-	not shown	B0078
+49	260	439	order3	greedy	-	not shown	B0078
+49	260	635	order3	greedy	-	not shown	B0078
+49	260	1431	order3	greedy	-	not shown	B0078
+49	260	1434	order3	greedy	-	not shown	B0078
+49	260	1447	order3	greedy	-	not shown	B0079
+49	260	2040	order3	greedy	-	not shown	B0079
+49	260	2056	order3	greedy	-	not shown	B0079
+49	260	2060	order3	greedy	-	not shown	B0079
+49	260	2868	order3	greedy	-	not shown	B0079
+49	260	3058	order3	greedy	-	not shown	B0079
+49	260	3075	order3	greedy	-	not shown	B0079
+49	260	3078	order3	greedy	-	not shown	B0079
+49	260	3261	order3	greedy	-	not shown	B0079
+49	260	3309	order3	greedy	-	not shown	B0079
+49	260	3509	order3	greedy	-	not shown	B0079
+49	260	3512	order3	greedy	-	not shown	B0079
+49	260	3661	order3	greedy	-	not shown	B0079
+49	260	3664	order3	greedy	-	not shown	B0079
+49	260	3712	order3	greedy	-	not shown	B0079
+49	260	3725	order3	greedy	-	not shown	B0079
+49	260	3918	order3	greedy	-	not shown	B0079
+49	260	3928	order3	greedy	-	not shown	B0079
+49	260	4073	order3	greedy	-	not shown	B0079
+49	260	4121	order3	greedy	-	not shown	B0079
+49	260	4284	order3	greedy	-	not shown	B0079
+49	260	4396	order3	greedy	-	not shown	B0079
+49	260	4399	order3	greedy	-	not shown	B0079
+49	260	4438	order3	greedy	-	not shown	B0079
+49	260	4473	order3	greedy	-	not shown	B0079
+49	260	4599	order3	greedy	-	not shown	B0079
+49	261	26	order3	greedy	-	yes	B0073
+49	261	101	order3	greedy	-	yes	B0073
+49	261	160	order3	greedy	-	yes	B0073
+49	261	362	order3	greedy	-	yes	B0073
+49	261	377	order3	greedy	-	yes	B0073
+49	261	822	order3	greedy	-	yes	B0073
+49	261	1225	order3	greedy	-	yes	B0073
+49	261	1233	order3	greedy	-	yes	B0073
+49	261	1236	order3	greedy	-	yes	B0073
+49	261	1456	order3	greedy	-	yes	B0073
+49	261	1631	order3	greedy	-	yes	B0073
+49	261	2044	order3	greedy	-	yes	B0073
+49	261	2062	order3	greedy	-	yes	B0073
+49	261	2446	order3	greedy	-	yes	B0073
+49	261	2653	order3	greedy	-	yes	B0073
+49	261	2672	order3	greedy	-	yes	B0073
+49	261	3668	order3	greedy	-	yes	B0073
+49	261	3721	order3	greedy	-	yes	B0073
+49	261	3871	order3	greedy	-	yes	B0073
+49	261	3927	order3	greedy	-	yes	B0073
+49	261	4120	order3	greedy	-	yes	B0073
+49	261	4403	order3	greedy	-	yes	B0073
+49	261	4472	order3	greedy	-	yes	B0073
+49	364	1431	order3	greedy	abc,dcb>b=c	yes	B0020
+49	364	4269	order3	greedy	abc,dcb>b=c	yes	B0020
+50	63	53	order3	greedy	E4135	not shown	B0197
+50	63	1046	order3	greedy	E4135	not shown	B0197
+50	63	1090	order3	greedy	E4135	not shown	B0198
+50	63	2670	order3	greedy	E4135	not shown	B0198
+50	63	3113	order3	greedy	E4135	not shown	B0198
+50	63	3724	order3	greedy	E4135	not shown	B0199
+50	63	4157	order3	greedy	E4135	not shown	B0199
+50	63	4636	order3	greedy	E4135	not shown	B0199
+50	73	43	order3	greedy	-	not shown	B0121
+50	73	75	order3	greedy	-	not shown	B0121
+50	73	125	order3	greedy	-	yes	B0121
+50	73	211	order3	greedy	-	yes	B0121
+50	73	222	order3	greedy	-	not shown	B0121
+50	73	264	order3	greedy	-	not shown	B0121
+50	73	280	order3	greedy	-	yes	B0122
+50	73	3703	order3	greedy	-	not shown	B0122
+50	73	4497	order3	greedy	-	yes	B0122
+50	118	43	order3	greedy	-	not shown	B0433
+50	118	75	order3	greedy	-	not shown	B0434
+50	118	125	order3	greedy	-	not shown	B0434
+50	118	222	order3	greedy	-	yes	B0435
+50	118	264	order3	greedy	-	not shown	B0435
+50	118	3703	order3	greedy	-	not shown	B0436
+50	229	43	order3	greedy	-	not shown	B0383
+50	229	75	order3	greedy	-	not shown	B0384
+50	229	125	order3	greedy	-	yes	B0384
+50	229	222	order3	greedy	-	not shown	B0385
+50	229	264	order3	greedy	-	not shown	B0385
+50	229	3703	order3	greedy	-	not shown	B0386
+50	261	26	order3	greedy	-	yes	B0073
+50	261	101	order3	greedy	-	yes	B0074
+50	261	160	order3	greedy	-	yes	B0074
+50	261	362	order3	greedy	-	yes	B0074
+50	261	377	order3	greedy	-	yes	B0074
+50	261	822	order3	greedy	-	yes	B0074
+50	261	1225	order3	greedy	-	yes	B0074
+50	261	1233	order3	greedy	-	yes	B0074
+50	261	1236	order3	greedy	-	yes	B0074
+50	261	1456	order3	greedy	-	yes	B0074
+50	261	1631	order3	greedy	-	yes	B0074
+50	261	2044	order3	greedy	-	yes	B0074
+50	261	2062	order3	greedy	-	yes	B0074
+50	261	2446	order3	greedy	-	yes	B0074
+50	261	2653	order3	greedy	-	yes	B0074
+50	261	2672	order3	greedy	-	yes	B0074
+50	261	3668	order3	greedy	-	yes	B0074
+50	261	3721	order3	greedy	-	yes	B0074
+50	261	3871	order3	greedy	-	yes	B0074
+50	261	3927	order3	greedy	-	yes	B0074
+50	261	4120	order3	greedy	-	yes	B0074
+50	261	4403	order3	greedy	-	yes	B0074
+50	261	4472	order3	greedy	-	yes	B0074
+50	274	43	order3	greedy	-	not shown	B0427
+50	274	75	order3	greedy	-	not shown	B0428
+50	274	125	order3	greedy	-	not shown	B0428
+50	274	222	order3	greedy	-	yes	B0429
+50	274	264	order3	greedy	-	not shown	B0429
+50	274	3703	order3	greedy	-	not shown	B0430
+53	75	1117	order3	greedy	-	not shown	B0446
+53	75	2538	order3	greedy	-	not shown	B0447
+53	75	4684	order3	greedy	-	not shown	B0448
+53	206	105	order3	greedy	-	not shown	B0105
+53	206	159	order3	greedy	-	not shown	B0105
+53	206	439	order3	greedy	-	not shown	B0105
+53	206	620	order3	greedy	-	not shown	B0105
+53	206	639	order3	greedy	-	not shown	B0105
+53	206	825	order3	greedy	-	not shown	B0105
+53	206	836	order3	greedy	-	not shown	B0106
+53	206	1036	order3	greedy	-	not shown	B0106
+53	206	1232	order3	greedy	-	not shown	B0106
+53	206	1241	order3	greedy	-	not shown	B0106
+53	206	1249	order3	greedy	-	not shown	B0106
+53	206	1442	order3	greedy	-	not shown	B0106
+53	206	1451	order3	greedy	-	not shown	B0106
+53	206	1635	order3	greedy	-	not shown	B0106
+53	206	1648	order3	greedy	-	yes	B0106
+53	206	1657	order3	greedy	-	not shown	B0106
+53	206	1848	order3	greedy	-	not shown	B0106
+53	206	1860	order3	greedy	-	not shown	B0107
+53	206	2264	order3	greedy	-	not shown	B0107
+53	206	2457	order3	greedy	-	not shown	B0107
+53	206	2459	order3	greedy	-	not shown	B0107
+53	206	3667	order3	greedy	-	not shown	B0107
+53	206	4130	order3	greedy	-	not shown	B0107
+55	261	1647	order3	greedy	-	not shown	B0116
+55	261	2061	order3	greedy	-	yes	B0116
+55	261	2450	order3	greedy	-	not shown	B0116
+55	261	4130	order3	greedy	-	not shown	B0116
+55	271	669	order3	greedy	-	not shown	B0095
+55	271	1286	order3	greedy	-	not shown	B0095
+55	271	1444	order3	greedy	-	not shown	B0095
+55	271	2098	order3	greedy	-	not shown	B0095
+55	271	2257	order3	greedy	-	not shown	B0095
+55	271	2301	order3	greedy	-	not shown	B0095
+55	271	2460	order3	greedy	-	not shown	B0096
+55	271	2504	order3	greedy	-	not shown	B0096
+55	271	3556	order3	greedy	-	not shown	B0096
+55	271	4157	order3	greedy	-	not shown	B0096
+55	271	4435	order3	greedy	-	not shown	B0096
+55	325	4	order3	greedy	E4135	not shown	B0202
+56	63	1694	order3	greedy	E4135	not shown	B0244
+56	63	1719	order3	greedy	E4135	not shown	B0245
+56	63	1721	order3	greedy	E4135	not shown	B0245
+56	63	1888	order3	greedy	E4135	not shown	B0246
+56	63	1897	order3	greedy	E4135	not shown	B0246
+56	63	2497	order3	greedy	E4135	not shown	B0247
+56	63	2533	order3	greedy	E4135	not shown	B0247
+56	63	2540	order3	greedy	E4135	not shown	B0248
+56	63	3091	order3	greedy	E4135	not shown	B0248
+56	63	3482	order3	greedy	E4135	not shown	B0249
+56	63	3484	order3	greedy	E4135	not shown	B0249
+56	63	3546	order3	greedy	E4135	not shown	B0250
+56	63	4143	order3	greedy	E4135	not shown	B0250
+56	63	4321	order3	greedy	E4135	not shown	B0251
+56	63	4343	order3	greedy	E4135	not shown	B0251
+56	73	43	order3	greedy	-	not shown	B0479
+56	73	66	order3	greedy	-	not shown	B0480
+56	73	75	order3	greedy	-	not shown	B0481
+56	73	125	order3	greedy	-	yes	B0482
+56	73	127	order3	greedy	-	not shown	B0483
+56	73	160	order3	greedy	-	not shown	B0484
+56	73	222	order3	greedy	-	not shown	B0485
+56	73	231	order3	greedy	-	yes	B0486
+56	73	264	order3	greedy	-	not shown	B0487
+56	73	283	order3	greedy	-	yes	B0488
+56	73	4362	order3	greedy	-	not shown	B0489
+56	73	4364	order3	greedy	-	not shown	B0490
+56	73	4369	order3	greedy	-	not shown	B0491
+56	73	4512	order3	greedy	-	not shown	B0492
+56	73	4515	order3	greedy	-	not shown	B0493
+56	73	4525	order3	greedy	-	not shown	B0494
+56	73	4541	order3	greedy	-	not shown	B0495
+56	73	4673	order3	greedy	-	not shown	B0496
+56	73	4679	order3	greedy	-	not shown	B0497
+56	73	4684	order3	greedy	-	not shown	B0498
+56	118	43	order3	greedy	-	not shown	B0110
+56	118	66	order3	greedy	-	not shown	B0110
+56	118	75	order3	greedy	-	not shown	B0110
+56	118	125	order3	greedy	-	not shown	B0110
+56	118	127	order3	greedy	-	not shown	B0110
+56	118	160	order3	greedy	-	not shown	B0111
+56	118	222	order3	greedy	-	yes	B0111
+56	118	264	order3	greedy	-	not shown	B0111
+56	118	4362	order3	greedy	-	not shown	B0111
+56	118	4364	order3	greedy	-	not shown	B0111
+56	118	4369	order3	greedy	-	not shown	B0111
+56	118	4512	order3	greedy	-	not shown	B0111
+56	118	4515	order3	greedy	-	not shown	B0112
+56	118	4525	order3	greedy	-	not shown	B0112
+56	118	4541	order3	greedy	-	not shown	B0112
+56	118	4673	order3	greedy	-	not shown	B0112
+56	118	4679	order3	greedy	-	not shown	B0112
+56	118	4684	order3	greedy	-	not shown	B0112
+56	125	66	order3	greedy	E43	not shown	B0015
+56	125	127	order3	greedy	E43	not shown	B0016
+56	125	160	order3	greedy	E43	not shown	B0016
+56	125	4362	order3	greedy	E43	not shown	B0016
+56	125	4364	order3	greedy	E43	not shown	B0016
+56	125	4369	order3	greedy	E43	not shown	B0017
+56	125	4512	order3	greedy	E43	not shown	B0017
+56	125	4515	order3	greedy	E43	not shown	B0017
+56	125	4525	order3	greedy	E43	not shown	B0017
+56	125	4541	order3	greedy	E43	not shown	B0018
+56	125	4673	order3	greedy	E43	not shown	B0018
+56	125	4679	order3	greedy	E43	not shown	B0018
+56	125	4684	order3	greedy	E43	not shown	B0018
+56	222	66	order3	greedy	E43	not shown	B0019
+56	222	127	order3	greedy	E43	not shown	B0019
+56	222	160	order3	greedy	E43	not shown	B0019
+56	222	4362	order3	greedy	E43	not shown	B0019
+56	222	4364	order3	greedy	E43	not shown	B0162
+56	222	4369	order3	greedy	E43	not shown	B0162
+56	222	4512	order3	greedy	E43	not shown	B0162
+56	222	4515	order3	greedy	E43	not shown	B0162
+56	222	4525	order3	greedy	E43	not shown	B0163
+56	222	4541	order3	greedy	E43	not shown	B0163
+56	222	4673	order3	greedy	E43	not shown	B0163
+56	222	4679	order3	greedy	E43	not shown	B0163
+56	222	4684	order3	greedy	E43	not shown	B0164
+56	229	43	order3	greedy	-	not shown	B0127
+56	229	66	order3	greedy	-	not shown	B0127
+56	229	75	order3	greedy	-	not shown	B0127
+56	229	125	order3	greedy	-	yes	B0127
+56	229	127	order3	greedy	-	not shown	B0127
+56	229	160	order3	greedy	-	not shown	B0127
+56	229	222	order3	greedy	-	not shown	B0128
+56	229	264	order3	greedy	-	not shown	B0128
+56	229	4362	order3	greedy	-	not shown	B0128
+56	229	4364	order3	greedy	-	not shown	B0128
+56	229	4369	order3	greedy	-	not shown	B0128
+56	229	4512	order3	greedy	-	not shown	B0128
+56	229	4515	order3	greedy	-	not shown	B0129
+56	229	4525	order3	greedy	-	not shown	B0129
+56	229	4541	order3	greedy	-	not shown	B0129
+56	229	4673	order3	greedy	-	not shown	B0129
+56	229	4679	order3	greedy	-	not shown	B0129
+56	229	4684	order3	greedy	-	not shown	B0129
+56	274	43	order3	greedy	-	not shown	B0148
+56	274	66	order3	greedy	-	not shown	B0148
+56	274	75	order3	greedy	-	not shown	B0149
+56	274	125	order3	greedy	-	not shown	B0149
+56	274	127	order3	greedy	-	not shown	B0149
+56	274	160	order3	greedy	-	not shown	B0149
+56	274	222	order3	greedy	-	yes	B0149
+56	274	264	order3	greedy	-	not shown	B0150
+56	274	4362	order3	greedy	-	not shown	B0150
+56	274	4364	order3	greedy	-	not shown	B0150
+56	274	4369	order3	greedy	-	not shown	B0150
+56	274	4512	order3	greedy	-	not shown	B0150
+56	274	4515	order3	greedy	-	not shown	B0151
+56	274	4525	order3	greedy	-	not shown	B0151
+56	274	4541	order3	greedy	-	not shown	B0151
+56	274	4673	order3	greedy	-	not shown	B0151
+56	274	4679	order3	greedy	-	not shown	B0151
+56	274	4684	order3	greedy	-	not shown	B0152
+63	99	1489	order3	greedy	E4135	not shown	B0012
+63	99	4435	order3	greedy	E4135	not shown	B0012
+63	102	1083	order3	greedy	-	not shown	B0090
+63	102	1112	order3	greedy	-	not shown	B0090
+63	102	1286	order3	greedy	-	not shown	B0090
+63	102	1315	order3	greedy	-	not shown	B0090
+63	102	1489	order3	greedy	-	not shown	B0090
+63	102	2053	order3	greedy	-	not shown	B0090
+63	102	2301	order3	greedy	-	not shown	B0090
+63	102	2863	order3	greedy	-	not shown	B0090
+63	102	3345	order3	greedy	-	not shown	B0090
+63	102	3924	order3	greedy	-	not shown	B0091
+63	102	4435	order3	greedy	-	not shown	B0091
+63	151	1489	order3	greedy	E4135	not shown	B0193
+63	151	4435	order3	greedy	E4135	not shown	B0193
+63	160	1083	order3	greedy	-	not shown	B0104
+63	160	1112	order3	greedy	-	not shown	B0104
+63	160	1286	order3	greedy	-	not shown	B0104
+63	160	1315	order3	greedy	-	not shown	B0104
+63	160	1489	order3	greedy	-	not shown	B0104
+63	160	2053	order3	greedy	-	not shown	B0104
+63	160	2301	order3	greedy	-	not shown	B0104
+63	160	2863	order3	greedy	-	not shown	B0104
+63	160	3345	order3	greedy	-	not shown	B0104
+63	160	3924	order3	greedy	-	not shown	B0105
+63	160	4435	order3	greedy	-	not shown	B0105
+63	203	1489	order3	greedy	E4135	not shown	B0013
+63	203	4435	order3	greedy	E4135	not shown	B0013
+63	255	1489	order3	greedy	E4135	not shown	B0013
+63	255	4435	order3	greedy	E4135	not shown	B0013
+63	258	1083	order3	greedy	-	not shown	B0096
+63	258	1112	order3	greedy	-	not shown	B0096
+63	258	1286	order3	greedy	-	not shown	B0096
+63	258	1315	order3	greedy	-	not shown	B0096
+63	258	1489	order3	greedy	-	not shown	B0096
+63	258	2053	order3	greedy	-	not shown	B0097
+63	258	2301	order3	greedy	-	not shown	B0097
+63	258	2863	order3	greedy	-	not shown	B0097
+63	258	3345	order3	greedy	-	not shown	B0097
+63	258	3924	order3	greedy	-	not shown	B0097
+63	258	4435	order3	greedy	-	not shown	B0097
+63	263	1083	order3	greedy	-	not shown	B0091
+63	263	1112	order3	greedy	-	not shown	B0091
+63	263	1286	order3	greedy	-	not shown	B0091
+63	263	1315	order3	greedy	-	not shown	B0091
+63	263	1489	order3	greedy	-	not shown	B0091
+63	263	2053	order3	greedy	-	not shown	B0091
+63	263	2301	order3	greedy	-	not shown	B0091
+63	263	2863	order3	greedy	-	not shown	B0091
+63	263	3345	order3	greedy	-	not shown	B0091
+63	263	3924	order3	greedy	-	not shown	B0092
+63	263	4435	order3	greedy	-	not shown	B0092
+63	271	556	order3	greedy	E43	not shown	B0193
+63	307	1489	order3	greedy	E4135	not shown	B0229
+63	307	4435	order3	greedy	E4135	not shown	B0230
+63	326	1489	order3	greedy	E4135	not shown	B0230
+63	326	4435	order3	greedy	E4135	not shown	B0230
+63	359	1489	order3	greedy	E4135	not shown	B0200
+63	359	4435	order3	greedy	E4135	not shown	B0200
+63	362	1083	order3	greedy	-	not shown	B0160
+63	362	1112	order3	greedy	-	not shown	B0160
+63	362	1286	order3	greedy	-	not shown	B0160
+63	362	1315	order3	greedy	-	not shown	B0160
+63	362	1489	order3	greedy	-	not shown	B0160
+63	362	2053	order3	greedy	-	not shown	B0160
+63	362	2301	order3	greedy	-	not shown	B0160
+63	362	2863	order3	greedy	-	not shown	B0160
+63	362	3345	order3	greedy	-	not shown	B0160
+63	362	3924	order3	greedy	-	not shown	B0161
+63	362	4435	order3	greedy	-	not shown	B0161
+63	375	1489	order3	greedy	E4135	not shown	B0231
+63	375	4435	order3	greedy	E4135	not shown	B0231
+65	73	102	order3	greedy	-	yes	B0084
+65	73	117	order3	greedy	-	yes	B0084
+65	73	125	order3	greedy	-	yes	B0084
+65	73	160	order3	greedy	-	yes	B0084
+65	73	167	order3	greedy	-	yes	B0084
+65	73	258	order3	greedy	-	yes	B0084
+65	73	335	order3	greedy	-	yes	B0084
+65	73	362	order3	greedy	-	yes	B0085
+65	73	546	order3	greedy	-	not shown	B0085
+65	73	632	order3	greedy	-	yes	B0085
+65	73	640	order3	greedy	-	yes	B0085
+65	73	1046	order3	greedy	-	yes	B0085
+65	73	1076	order3	greedy	-	yes	B0085
+65	73	1085	order3	greedy	-	yes	B0085
+65	73	1110	order3	greedy	-	yes	B0085
+65	73	1119	order3	greedy	-	yes	B0085
+65	73	1231	order3	greedy	-	yes	B0085
+65	73	1278	order3	greedy	-	yes	B0085
+65	73	1323	order3	greedy	-	yes	B0085
+65	73	1455	order3	greedy	-	yes	B0085
+65	73	1482	order3	greedy	-	yes	B0085
+65	73	1491	order3	greedy	-	yes	B0085
+65	73	1721	order3	greedy	-	yes	B0085
+65	73	1897	order3	greedy	-	yes	B0085
+65	73	2044	order3	greedy	-	yes	B0085
+65	73	2053	order3	greedy	-	yes	B0085
+65	73	2125	order3	greedy	-	yes	B0085
+65	73	2294	order3	greedy	-	yes	B0085
+65	73	2328	order3	greedy	-	yes	B0086
+65	73	2533	order3	greedy	-	yes	B0086
+65	73	2653	order3	greedy	-	yes	B0086
+65	73	2672	order3	greedy	-	yes	B0086
+65	73	2699	order3	greedy	-	yes	B0086
+65	73	2744	order3	greedy	-	yes	B0086
+65	73	2863	order3	greedy	-	yes	B0086
+65	73	2910	order3	greedy	-	yes	B0086
+65	73	2939	order3	greedy	-	yes	B0086
+65	73	3113	order3	greedy	-	yes	B0086
+65	73	3352	order3	greedy	-	yes	B0086
+65	73	3482	order3	greedy	-	yes	B0086
+65	73	3668	order3	greedy	-	yes	B0086
+65	73	3675	order3	greedy	-	yes	B0086
+65	73	3761	order3	greedy	-	yes	B0086
+65	73	3871	order3	greedy	-	yes	B0086
+65	73	3888	order3	greedy	-	yes	B0086
+65	73	3924	order3	greedy	-	yes	B0086
+65	73	3954	order3	greedy	-	yes	B0086
+65	73	4157	order3	greedy	-	yes	B0086
+65	73	4321	order3	greedy	-	yes	B0086
+65	73	4383	order3	greedy	-	yes	B0087
+65	73	4408	order3	greedy	-	yes	B0087
+65	73	4443	order3	greedy	-	yes	B0087
+65	73	4636	order3	greedy	-	yes	B0087
+65	99	1491	order3	greedy	-	yes	B0000
+65	104	16	order3	greedy	-	yes	B0074
+65	104	127	order3	greedy	-	yes	B0074
+65	104	208	order3	greedy	-	yes	B0074
+65	104	315	order3	greedy	-	yes	B0075
+65	104	333	order3	greedy	-	yes	B0075
+65	104	723	order3	greedy	-	yes	B0075
+65	104	845	order3	greedy	-	yes	B0075
+65	104	916	order3	greedy	-	yes	B0075
+65	104	1025	order3	greedy	-	yes	B0075
+65	104	1370	order3	greedy	-	yes	B0075
+65	104	1525	order3	greedy	-	yes	B0075
+65	104	1847	order3	greedy	-	yes	B0075
+65	104	2253	order3	greedy	-	yes	B0075
+65	104	2347	order3	greedy	-	yes	B0075
+65	104	2398	order3	greedy	-	yes	B0075
+65	104	2649	order3	greedy	-	yes	B0075
+65	104	3346	order3	greedy	-	yes	B0075
+65	104	3484	order3	greedy	-	yes	B0075
+65	104	3546	order3	greedy	-	yes	B0075
+65	104	3687	order3	greedy	-	yes	B0075
+65	104	3759	order3	greedy	-	yes	B0075
+65	104	4420	order3	greedy	-	yes	B0075
+65	104	4445	order3	greedy	-	yes	B0075
+65	124	1491	order3	greedy	-	yes	B0084
+65	124	1924	order3	greedy	-	yes	B0084
+65	124	4442	order3	greedy	-	yes	B0084
+65	151	1491	order3	greedy	-	yes	B0000
+65	166	16	order3	greedy	-	yes	B0080
+65	166	127	order3	greedy	-	yes	B0080
+65	166	208	order3	greedy	-	yes	B0080
+65	166	315	order3	greedy	-	yes	B0080
+65	166	333	order3	greedy	-	yes	B0080
+65	166	723	order3	greedy	-	yes	B0080
+65	166	845	order3	greedy	-	yes	B0080
+65	166	916	order3	greedy	-	yes	B0080
+65	166	1025	order3	greedy	-	yes	B0080
+65	166	1370	order3	greedy	-	yes	B0080
+65	166	1525	order3	greedy	-	yes	B0080
+65	166	1847	order3	greedy	-	yes	B0080
+65	166	2253	order3	greedy	-	yes	B0080
+65	166	2347	order3	greedy	-	yes	B0080
+65	166	2398	order3	greedy	-	yes	B0080
+65	166	2649	order3	greedy	-	yes	B0080
+65	166	3346	order3	greedy	-	yes	B0080
+65	166	3484	order3	greedy	-	yes	B0080
+65	166	3546	order3	greedy	-	yes	B0080
+65	166	3687	order3	greedy	-	yes	B0081
+65	166	3759	order3	greedy	-	yes	B0081
+65	166	4420	order3	greedy	-	yes	B0081
+65	166	4445	order3	greedy	-	yes	B0081
+65	167	546	order3	greedy	E4135	not shown	B0204
+65	203	1491	order3	greedy	-	yes	B0000
+65	218	16	order3	greedy	-	yes	B0081
+65	218	127	order3	greedy	-	yes	B0081
+65	218	208	order3	greedy	-	yes	B0081
+65	218	315	order3	greedy	-	yes	B0081
+65	218	333	order3	greedy	-	yes	B0081
+65	218	723	order3	greedy	-	yes	B0081
+65	218	845	order3	greedy	-	yes	B0081
+65	218	916	order3	greedy	-	yes	B0081
+65	218	1025	order3	greedy	-	yes	B0081
+65	218	1370	order3	greedy	-	yes	B0081
+65	218	1525	order3	greedy	-	yes	B0081
+65	218	1847	order3	greedy	-	yes	B0081
+65	218	2253	order3	greedy	-	yes	B0081
+65	218	2347	order3	greedy	-	yes	B0081
+65	218	2398	order3	greedy	-	yes	B0081
+65	218	2649	order3	greedy	-	yes	B0081
+65	218	3346	order3	greedy	-	yes	B0081
+65	218	3484	order3	greedy	-	yes	B0081
+65	218	3546	order3	greedy	-	yes	B0081
+65	218	3687	order3	greedy	-	yes	B0082
+65	218	3759	order3	greedy	-	yes	B0082
+65	218	4420	order3	greedy	-	yes	B0082
+65	218	4445	order3	greedy	-	yes	B0082
+65	255	1491	order3	greedy	-	yes	B0000
+65	260	16	order3	greedy	-	yes	B0075
+65	260	127	order3	greedy	-	yes	B0075
+65	260	208	order3	greedy	-	yes	B0075
+65	260	315	order3	greedy	-	yes	B0075
+65	260	333	order3	greedy	-	yes	B0075
+65	260	723	order3	greedy	-	yes	B0076
+65	260	845	order3	greedy	-	yes	B0076
+65	260	916	order3	greedy	-	yes	B0076
+65	260	1025	order3	greedy	-	yes	B0076
+65	260	1370	order3	greedy	-	yes	B0076
+65	260	1525	order3	greedy	-	yes	B0076
+65	260	1847	order3	greedy	-	yes	B0076
+65	260	2253	order3	greedy	-	yes	B0076
+65	260	2347	order3	greedy	-	yes	B0076
+65	260	2398	order3	greedy	-	yes	B0076
+65	260	2649	order3	greedy	-	yes	B0076
+65	260	3346	order3	greedy	-	yes	B0076
+65	260	3484	order3	greedy	-	yes	B0076
+65	260	3546	order3	greedy	-	yes	B0076
+65	260	3687	order3	greedy	-	yes	B0076
+65	260	3759	order3	greedy	-	yes	B0076
+65	260	4420	order3	greedy	-	yes	B0076
+65	260	4445	order3	greedy	-	yes	B0076
+65	261	556	order3	greedy	E43	not shown	B0194
+65	263	1119	order3	greedy	-	not shown	B0089
+65	263	1491	order3	greedy	-	yes	B0090
+65	263	1850	order3	greedy	-	not shown	B0090
+65	263	3343	order3	greedy	-	not shown	B0090
+65	280	16	order3	greedy	-	yes	B0076
+65	280	127	order3	greedy	-	yes	B0076
+65	280	208	order3	greedy	-	yes	B0076
+65	280	315	order3	greedy	-	yes	B0076
+65	280	333	order3	greedy	-	yes	B0076
+65	280	723	order3	greedy	-	yes	B0076
+65	280	845	order3	greedy	-	yes	B0076
+65	280	916	order3	greedy	-	yes	B0077
+65	280	1025	order3	greedy	-	yes	B0077
+65	280	1370	order3	greedy	-	yes	B0077
+65	280	1525	order3	greedy	-	yes	B0077
+65	280	1847	order3	greedy	-	yes	B0077
+65	280	2253	order3	greedy	-	yes	B0077
+65	280	2347	order3	greedy	-	yes	B0077
+65	280	2398	order3	greedy	-	yes	B0077
+65	280	2649	order3	greedy	-	yes	B0077
+65	280	3346	order3	greedy	-	yes	B0077
+65	280	3484	order3	greedy	-	yes	B0077
+65	280	3546	order3	greedy	-	yes	B0077
+65	280	3687	order3	greedy	-	yes	B0077
+65	280	3759	order3	greedy	-	yes	B0077
+65	280	4420	order3	greedy	-	yes	B0077
+65	280	4445	order3	greedy	-	yes	B0077
+65	307	1491	order3	greedy	-	yes	B0000
+65	326	1491	order3	greedy	-	yes	B0000
+65	359	1491	order3	greedy	-	yes	B0009
+65	364	723	order3	greedy	E3	yes	B0010
+65	375	1491	order3	greedy	E3	yes	B0010
+66	75	4369	order3	greedy	E3	not shown	B0014
+66	75	4684	order3	greedy	E3	not shown	B0014
+66	159	53	order3	linear	F_2^4	untested	-
+66	159	75	order3	linear	F_2^4	untested	-
+66	159	264	order3	linear	F_2^4	untested	-
+66	159	273	order3	linear	F_2^4	untested	-
+66	159	1073	order3	linear	F_2^4	untested	-
+66	159	1117	order3	greedy	-	not shown	B0040
+66	159	1152	order3	linear	F_2^4	untested	-
+66	159	2538	order3	greedy	-	not shown	B0049
+66	159	4369	order3	linear	F_2^4	untested	-
+66	159	4684	order3	linear	F_2^4	untested	-
+66	264	4369	order3	greedy	E3	not shown	B0014
+66	264	4684	order3	greedy	E3	not shown	B0014
+72	264	669	order3	greedy	-	not shown	B0097
+72	264	1286	order3	greedy	-	not shown	B0097
+72	264	1444	order3	greedy	-	not shown	B0097
+72	264	2098	order3	greedy	-	not shown	B0097
+72	264	2257	order3	greedy	-	not shown	B0098
+72	264	2301	order3	greedy	-	not shown	B0098
+72	264	2460	order3	greedy	-	not shown	B0098
+72	264	2504	order3	greedy	-	not shown	B0098
+72	264	3556	order3	greedy	-	not shown	B0098
+72	264	4157	order3	greedy	-	not shown	B0098
+72	264	4435	order3	greedy	-	not shown	B0098
+72	271	669	order3	greedy	-	not shown	B0098
+72	271	1286	order3	greedy	-	not shown	B0098
+72	271	1444	order3	greedy	-	not shown	B0098
+72	271	2098	order3	greedy	-	not shown	B0099
+72	271	2257	order3	greedy	-	not shown	B0099
+72	271	2301	order3	greedy	-	not shown	B0099
+72	271	2460	order3	greedy	-	not shown	B0099
+72	271	2504	order3	greedy	-	not shown	B0099
+72	271	3556	order3	greedy	-	not shown	B0099
+72	271	4157	order3	greedy	-	not shown	B0099
+72	271	4435	order3	greedy	-	not shown	B0099
+73	99	125	order3	greedy	-	yes	B0079
+73	107	43	order3	greedy	-	not shown	B0122
+73	107	75	order3	greedy	-	not shown	B0122
+73	107	125	order3	greedy	-	yes	B0122
+73	107	211	order3	greedy	-	yes	B0123
+73	107	222	order3	greedy	-	not shown	B0123
+73	107	264	order3	greedy	-	not shown	B0123
+73	107	280	order3	greedy	-	yes	B0123
+73	107	3703	order3	greedy	-	not shown	B0123
+73	107	4497	order3	greedy	-	yes	B0123
+73	108	43	order3	greedy	-	not shown	B0350
+73	108	56	order3	greedy	-	yes	B0350
+73	108	66	order3	greedy	-	not shown	B0350
+73	108	75	order3	greedy	-	not shown	B0351
+73	108	125	order3	greedy	-	yes	B0351
+73	108	127	order3	greedy	-	not shown	B0351
+73	108	160	order3	greedy	-	not shown	B0351
+73	108	222	order3	greedy	-	not shown	B0351
+73	108	231	order3	greedy	-	yes	B0352
+73	108	264	order3	greedy	-	not shown	B0352
+73	108	283	order3	greedy	-	yes	B0352
+73	108	4362	order3	greedy	-	not shown	B0352
+73	108	4364	order3	greedy	-	not shown	B0352
+73	108	4369	order3	greedy	-	not shown	B0353
+73	108	4389	order3	greedy	-	yes	B0353
+73	108	4512	order3	greedy	-	not shown	B0353
+73	108	4515	order3	greedy	-	not shown	B0353
+73	108	4525	order3	greedy	-	not shown	B0353
+73	108	4541	order3	greedy	-	not shown	B0354
+73	108	4673	order3	greedy	-	not shown	B0354
+73	108	4679	order3	greedy	-	not shown	B0354
+73	108	4684	order3	greedy	-	not shown	B0354
+73	151	125	order3	greedy	-	yes	B0009
+73	203	125	order3	greedy	-	yes	B0080
+73	211	43	order3	greedy	-	not shown	B0156
+73	211	75	order3	greedy	-	not shown	B0156
+73	211	125	order3	greedy	-	yes	B0156
+73	211	222	order3	greedy	-	not shown	B0156
+73	211	264	order3	greedy	-	not shown	B0157
+73	211	280	order3	greedy	-	yes	B0157
+73	211	3703	order3	greedy	-	not shown	B0157
+73	211	4497	order3	greedy	-	yes	B0157
+73	231	43	order3	greedy	-	not shown	B0152
+73	231	66	order3	greedy	-	not shown	B0152
+73	231	75	order3	greedy	-	not shown	B0152
+73	231	125	order3	greedy	-	yes	B0152
+73	231	127	order3	greedy	-	not shown	B0153
+73	231	160	order3	greedy	-	not shown	B0153
+73	231	222	order3	greedy	-	not shown	B0153
+73	231	264	order3	greedy	-	not shown	B0153
+73	231	4362	order3	greedy	-	not shown	B0153
+73	231	4364	order3	greedy	-	not shown	B0154
+73	231	4369	order3	greedy	-	not shown	B0154
+73	231	4512	order3	greedy	-	not shown	B0154
+73	231	4515	order3	greedy	-	not shown	B0154
+73	231	4525	order3	greedy	-	not shown	B0154
+73	231	4541	order3	greedy	-	not shown	B0155
+73	231	4673	order3	greedy	-	not shown	B0155
+73	231	4679	order3	greedy	-	not shown	B0155
+73	231	4684	order3	greedy	-	not shown	B0155
+73	255	125	order3	greedy	-	yes	B0155
+73	280	43	order3	greedy	-	not shown	B0398
+73	280	75	order3	greedy	-	not shown	B0399
+73	280	125	order3	greedy	-	yes	B0399
+73	280	222	order3	greedy	-	not shown	B0400
+73	280	264	order3	greedy	-	not shown	B0400
+73	280	3703	order3	greedy	-	not shown	B0401
+73	283	43	order3	greedy	-	not shown	B0145
+73	283	66	order3	greedy	-	not shown	B0145
+73	283	75	order3	greedy	-	not shown	B0145
+73	283	125	order3	greedy	-	yes	B0145
+73	283	127	order3	greedy	-	not shown	B0145
+73	283	160	order3	greedy	-	not shown	B0146
+73	283	222	order3	greedy	-	not shown	B0146
+73	283	264	order3	greedy	-	not shown	B0146
+73	283	4362	order3	greedy	-	not shown	B0146
+73	283	4364	order3	greedy	-	not shown	B0146
+73	283	4369	order3	greedy	-	not shown	B0147
+73	283	4512	order3	greedy	-	not shown	B0147
+73	283	4515	order3	greedy	-	not shown	B0147
+73	283	4525	order3	greedy	-	not shown	B0147
+73	283	4541	order3	greedy	-	not shown	B0147
+73	283	4673	order3	greedy	-	not shown	B0148
+73	283	4679	order3	greedy	-	not shown	B0148
+73	283	4684	order3	greedy	-	not shown	B0148
+73	307	125	order3	greedy	-	yes	B0004
+73	307	640	order3	greedy	-	yes	B0004
+73	307	910	order3	greedy	-	yes	B0004
+73	307	1046	order3	greedy	-	yes	B0004
+73	307	1110	order3	greedy	-	yes	B0004
+73	307	1323	order3	greedy	-	yes	B0004
+73	307	1729	order3	greedy	-	yes	B0004
+73	307	2328	order3	greedy	-	yes	B0004
+73	307	2533	order3	greedy	-	yes	B0004
+73	307	2744	order3	greedy	-	yes	B0004
+73	307	2939	order3	greedy	-	yes	B0004
+73	307	3482	order3	greedy	-	yes	B0004
+73	307	3888	order3	greedy	-	yes	B0004
+73	326	125	order3	greedy	-	yes	B0004
+73	326	640	order3	greedy	-	yes	B0004
+73	326	910	order3	greedy	-	yes	B0004
+73	326	1046	order3	greedy	-	yes	B0004
+73	326	1110	order3	greedy	-	yes	B0004
+73	326	1323	order3	greedy	-	yes	B0004
+73	326	1729	order3	greedy	-	yes	B0004
+73	326	2328	order3	greedy	-	yes	B0004
+73	326	2533	order3	greedy	-	yes	B0004
+73	326	2744	order3	greedy	-	yes	B0004
+73	326	2939	order3	greedy	-	yes	B0004
+73	326	3482	order3	greedy	-	yes	B0004
+73	326	3888	order3	greedy	-	yes	B0004
+73	359	125	order3	greedy	-	yes	B0004
+73	359	640	order3	greedy	-	yes	B0004
+73	359	910	order3	greedy	-	yes	B0004
+73	359	1046	order3	greedy	-	yes	B0004
+73	359	1110	order3	greedy	-	yes	B0004
+73	359	1323	order3	greedy	-	yes	B0004
+73	359	1729	order3	greedy	-	yes	B0004
+73	359	2328	order3	greedy	-	yes	B0005
+73	359	2533	order3	greedy	-	yes	B0005
+73	359	2744	order3	greedy	-	yes	B0005
+73	359	2939	order3	greedy	-	yes	B0005
+73	359	3482	order3	greedy	-	yes	B0005
+73	359	3888	order3	greedy	-	yes	B0005
+73	375	125	order3	greedy	-	yes	B0005
+73	375	640	order3	greedy	-	yes	B0005
+73	375	910	order3	greedy	-	yes	B0005
+73	375	1046	order3	greedy	-	yes	B0005
+73	375	1110	order3	greedy	-	yes	B0005
+73	375	1323	order3	greedy	-	yes	B0005
+73	375	1729	order3	greedy	-	yes	B0005
+73	375	2328	order3	greedy	-	yes	B0005
+73	375	2533	order3	greedy	-	yes	B0005
+73	375	2744	order3	greedy	-	yes	B0005
+73	375	2939	order3	greedy	-	yes	B0005
+73	375	3482	order3	greedy	-	yes	B0005
+73	375	3888	order3	greedy	-	yes	B0005
+75	102	1083	order3	greedy	-	not shown	B0099
+75	102	1112	order3	greedy	-	not shown	B0099
+75	102	1286	order3	greedy	-	not shown	B0100
+75	102	1315	order3	greedy	-	not shown	B0100
+75	102	1489	order3	greedy	-	not shown	B0100
+75	102	2053	order3	greedy	-	not shown	B0100
+75	102	2301	order3	greedy	-	not shown	B0100
+75	102	2863	order3	greedy	-	not shown	B0100
+75	102	3345	order3	greedy	-	not shown	B0100
+75	102	3924	order3	greedy	-	not shown	B0100
+75	102	4435	order3	greedy	-	not shown	B0100
+75	258	1083	order3	greedy	-	not shown	B0100
+75	258	1112	order3	greedy	-	not shown	B0100
+75	258	1286	order3	greedy	-	not shown	B0101
+75	258	1315	order3	greedy	-	not shown	B0101
+75	258	1489	order3	greedy	-	not shown	B0101
+75	258	2053	order3	greedy	-	not shown	B0101
+75	258	2301	order3	greedy	-	not shown	B0101
+75	258	2863	order3	greedy	-	not shown	B0101
+75	258	3345	order3	greedy	-	not shown	B0101
+75	258	3924	order3	greedy	-	not shown	B0101
+75	258	4435	order3	greedy	-	not shown	B0101
+75	362	1083	order3	greedy	-	not shown	B0161
+75	362	1112	order3	greedy	-	not shown	B0161
+75	362	1286	order3	greedy	-	not shown	B0161
+75	362	1315	order3	greedy	-	not shown	B0161
+75	362	1489	order3	greedy	-	not shown	B0161
+75	362	2053	order3	greedy	-	not shown	B0161
+75	362	2301	order3	greedy	-	not shown	B0161
+75	362	2863	order3	greedy	-	not shown	B0161
+75	362	3345	order3	greedy	-	not shown	B0337
+75	362	3924	order3	greedy	-	not shown	B0337
+75	362	4435	order3	greedy	-	not shown	B0337
+99	206	1648	order3	greedy	-	yes	B0000
+99	261	2061	order3	greedy	-	yes	B0000
+99	271	2098	order3	greedy	E1691	not shown	B0010
+99	271	4435	order3	greedy	E1691	not shown	B0011
+99	274	222	order3	greedy	-	yes	B0080
+100	261	26	order3	greedy	-	yes	B0082
+100	261	101	order3	greedy	-	yes	B0082
+100	261	160	order3	greedy	-	yes	B0082
+100	261	362	order3	greedy	-	yes	B0082
+100	261	377	order3	greedy	-	yes	B0082
+100	261	822	order3	greedy	-	yes	B0082
+100	261	1225	order3	greedy	-	yes	B0082
+100	261	1233	order3	greedy	-	yes	B0082
+100	261	1236	order3	greedy	-	yes	B0082
+100	261	1456	order3	greedy	-	yes	B0082
+100	261	1631	order3	greedy	-	yes	B0082
+100	261	2044	order3	greedy	-	yes	B0082
+100	261	2062	order3	greedy	-	yes	B0082
+100	261	2446	order3	greedy	-	yes	B0082
+100	261	2653	order3	greedy	-	yes	B0082
+100	261	2672	order3	greedy	-	yes	B0082
+100	261	3668	order3	greedy	-	yes	B0082
+100	261	3721	order3	greedy	-	yes	B0082
+100	261	3871	order3	greedy	-	yes	B0082
+100	261	3927	order3	greedy	-	yes	B0083
+100	261	4120	order3	greedy	-	yes	B0083
+100	261	4403	order3	greedy	-	yes	B0083
+100	261	4472	order3	greedy	-	yes	B0083
+101	206	4	order3	greedy	-	not shown	B0079
+105	206	639	order3	greedy	-	not shown	B0116
+105	206	1232	order3	greedy	-	yes	B0116
+105	206	1442	order3	greedy	-	not shown	B0116
+105	206	1648	order3	greedy	-	yes	B0116
+105	206	4130	order3	greedy	-	not shown	B0116
+105	325	4	order3	greedy	E4135	not shown	B0192
+107	118	43	order3	greedy	-	not shown	B0392
+107	118	75	order3	greedy	-	not shown	B0393
+107	118	125	order3	greedy	-	not shown	B0393
+107	118	222	order3	greedy	-	yes	B0394
+107	118	264	order3	greedy	-	not shown	B0394
+107	118	3703	order3	greedy	-	not shown	B0395
+107	229	43	order3	greedy	-	not shown	B0401
+107	229	75	order3	greedy	-	not shown	B0402
+107	229	125	order3	greedy	-	yes	B0402
+107	229	222	order3	greedy	-	not shown	B0403
+107	229	264	order3	greedy	-	not shown	B0403
+107	229	3703	order3	greedy	-	not shown	B0404
+107	274	43	order3	greedy	-	not shown	B0157
+107	274	50	order3	greedy	-	yes	B0158
+107	274	75	order3	greedy	-	not shown	B0158
+107	274	125	order3	greedy	-	not shown	B0158
+107	274	222	order3	greedy	-	yes	B0158
+107	274	264	order3	greedy	-	not shown	B0158
+107	274	3703	order3	greedy	-	not shown	B0159
+107	274	4497	order3	greedy	-	yes	B0159
+108	118	43	order3	greedy	-	not shown	B0136
+108	118	66	order3	greedy	-	not shown	B0136
+108	118	75	order3	greedy	-	not shown	B0136
+108	118	125	order3	greedy	-	not shown	B0136
+108	118	127	order3	greedy	-	not shown	B0136
+108	118	160	order3	greedy	-	not shown	B0136
+108	118	222	order3	greedy	-	yes	B0137
+108	118	264	order3	greedy	-	not shown	B0137
+108	118	4362	order3	greedy	-	not shown	B0137
+108	118	4364	order3	greedy	-	not shown	B0137
+108	118	4369	order3	greedy	-	not shown	B0137
+108	118	4512	order3	greedy	-	not shown	B0137
+108	118	4515	order3	greedy	-	not shown	B0138
+108	118	4525	order3	greedy	-	not shown	B0138
+108	118	4541	order3	greedy	-	not shown	B0138
+108	118	4673	order3	greedy	-	not shown	B0138
+108	118	4679	order3	greedy	-	not shown	B0138
+108	118	4684	order3	greedy	-	not shown	B0138
+108	125	66	order3	greedy	E43	not shown	B0164
+108	125	127	order3	greedy	E43	not shown	B0164
+108	125	160	order3	greedy	E43	not shown	B0164
+108	125	4362	order3	greedy	E43	not shown	B0165
+108	125	4364	order3	greedy	E43	not shown	B0165
+108	125	4369	order3	greedy	E43	not shown	B0165
+108	125	4512	order3	greedy	E43	not shown	B0165
+108	125	4515	order3	greedy	E43	not shown	B0166
+108	125	4525	order3	greedy	E43	not shown	B0166
+108	125	4541	order3	greedy	E43	not shown	B0166
+108	125	4673	order3	greedy	E43	not shown	B0166
+108	125	4679	order3	greedy	E43	not shown	B0167
+108	125	4684	order3	greedy	E43	not shown	B0167
+108	222	66	order3	greedy	E43	not shown	B0167
+108	222	127	order3	greedy	E43	not shown	B0167
+108	222	160	order3	greedy	E43	not shown	B0168
+108	222	4362	order3	greedy	E43	not shown	B0168
+108	222	4364	order3	greedy	E43	not shown	B0168
+108	222	4369	order3	greedy	E43	not shown	B0168
+108	222	4512	order3	greedy	E43	not shown	B0169
+108	222	4515	order3	greedy	E43	not shown	B0169
+108	222	4525	order3	greedy	E43	not shown	B0169
+108	222	4541	order3	greedy	E43	not shown	B0169
+108	222	4673	order3	greedy	E43	not shown	B0170
+108	222	4679	order3	greedy	E43	not shown	B0170
+108	222	4684	order3	greedy	E43	not shown	B0170
+108	229	43	order3	greedy	-	not shown	B0139
+108	229	66	order3	greedy	-	not shown	B0140
+108	229	75	order3	greedy	-	not shown	B0140
+108	229	125	order3	greedy	-	yes	B0140
+108	229	127	order3	greedy	-	not shown	B0140
+108	229	160	order3	greedy	-	not shown	B0140
+108	229	222	order3	greedy	-	not shown	B0140
+108	229	264	order3	greedy	-	not shown	B0141
+108	229	4362	order3	greedy	-	not shown	B0141
+108	229	4364	order3	greedy	-	not shown	B0141
+108	229	4369	order3	greedy	-	not shown	B0141
+108	229	4512	order3	greedy	-	not shown	B0141
+108	229	4515	order3	greedy	-	not shown	B0141
+108	229	4525	order3	greedy	-	not shown	B0142
+108	229	4541	order3	greedy	-	not shown	B0142
+108	229	4673	order3	greedy	-	not shown	B0142
+108	229	4679	order3	greedy	-	not shown	B0142
+108	229	4684	order3	greedy	-	not shown	B0142
+108	274	43	order3	greedy	-	not shown	B0365
+108	274	66	order3	greedy	-	not shown	B0365
+108	274	75	order3	greedy	-	not shown	B0365
+108	274	125	order3	greedy	-	not shown	B0365
+108	274	127	order3	greedy	-	not shown	B0366
+108	274	160	order3	greedy	-	not shown	B0366
+108	274	222	order3	greedy	-	yes	B0366
+108	274	264	order3	greedy	-	not shown	B0366
+108	274	4362	order3	greedy	-	not shown	B0367
+108	274	4364	order3	greedy	-	not shown	B0367
+108	274	4369	order3	greedy	-	not shown	B0367
+108	274	4512	order3	greedy	-	not shown	B0367
+108	274	4515	order3	greedy	-	not shown	B0368
+108	274	4525	order3	greedy	-	not shown	B0368
+108	274	4541	order3	greedy	-	not shown	B0368
+108	274	4673	order3	greedy	-	not shown	B0368
+108	274	4679	order3	greedy	-	not shown	B0369
+108	274	4684	order3	greedy	-	not shown	B0369
+117	167	3079	order3	cyclotomic	q=41 e=2	not shown	-
+118	127	4684	order3	greedy	E3	not shown	B0203
+118	151	222	order3	greedy	-	yes	B0110
+118	211	43	order3	greedy	-	not shown	B0404
+118	211	75	order3	greedy	-	not shown	B0405
+118	211	125	order3	greedy	-	not shown	B0405
+118	211	222	order3	greedy	-	yes	B0406
+118	211	264	order3	greedy	-	not shown	B0406
+118	211	3703	order3	greedy	-	not shown	B0407
+118	231	43	order3	greedy	-	not shown	B0369
+118	231	66	order3	greedy	-	not shown	B0369
+118	231	75	order3	greedy	-	not shown	B0370
+118	231	125	order3	greedy	-	not shown	B0370
+118	231	127	order3	greedy	-	not shown	B0370
+118	231	160	order3	greedy	-	not shown	B0370
+118	231	222	order3	greedy	-	yes	B0371
+118	231	264	order3	greedy	-	not shown	B0371
+118	231	4362	order3	greedy	-	not shown	B0371
+118	231	4364	order3	greedy	-	not shown	B0371
+118	231	4369	order3	greedy	-	not shown	B0372
+118	231	4512	order3	greedy	-	not shown	B0372
+118	231	4515	order3	greedy	-	not shown	B0372
+118	231	4525	order3	greedy	-	not shown	B0372
+118	231	4541	order3	greedy	-	not shown	B0373
+118	231	4673	order3	greedy	-	not shown	B0373
+118	231	4679	order3	greedy	-	not shown	B0373
+118	231	4684	order3	greedy	-	not shown	B0373
+118	280	43	order3	greedy	-	not shown	B0386
+118	280	75	order3	greedy	-	not shown	B0387
+118	280	125	order3	greedy	-	not shown	B0387
+118	280	222	order3	greedy	-	yes	B0388
+118	280	264	order3	greedy	-	not shown	B0388
+118	280	3703	order3	greedy	-	not shown	B0389
+118	283	43	order3	greedy	-	not shown	B0130
+118	283	66	order3	greedy	-	not shown	B0130
+118	283	75	order3	greedy	-	not shown	B0130
+118	283	125	order3	greedy	-	not shown	B0130
+118	283	127	order3	greedy	-	not shown	B0130
+118	283	160	order3	greedy	-	not shown	B0130
+118	283	222	order3	greedy	-	yes	B0131
+118	283	264	order3	greedy	-	not shown	B0131
+118	283	4362	order3	greedy	-	not shown	B0131
+118	283	4364	order3	greedy	-	not shown	B0131
+118	283	4369	order3	greedy	-	not shown	B0131
+118	283	4512	order3	greedy	-	not shown	B0131
+118	283	4515	order3	greedy	-	not shown	B0132
+118	283	4525	order3	greedy	-	not shown	B0132
+118	283	4541	order3	greedy	-	not shown	B0132
+118	283	4673	order3	greedy	-	not shown	B0132
+118	283	4679	order3	greedy	-	not shown	B0132
+118	283	4684	order3	greedy	-	not shown	B0132
+118	307	222	order3	greedy	-	yes	B0005
+118	307	1039	order3	greedy	-	yes	B0005
+118	307	1242	order3	greedy	-	yes	B0005
+118	307	1898	order3	greedy	-	yes	B0005
+118	307	2304	order3	greedy	-	yes	B0005
+118	307	2497	order3	greedy	-	yes	B0005
+118	307	2710	order3	greedy	-	yes	B0005
+118	307	2737	order3	greedy	-	yes	B0005
+118	307	2903	order3	greedy	-	yes	B0005
+118	307	2912	order3	greedy	-	yes	B0005
+118	307	3115	order3	greedy	-	yes	B0005
+118	307	3881	order3	greedy	-	yes	B0005
+118	307	4084	order3	greedy	-	yes	B0005
+118	326	222	order3	greedy	-	yes	B0005
+118	326	1039	order3	greedy	-	yes	B0005
+118	326	1242	order3	greedy	-	yes	B0005
+118	326	1898	order3	greedy	-	yes	B0005
+118	326	2304	order3	greedy	-	yes	B0005
+118	326	2497	order3	greedy	-	yes	B0005
+118	326	2710	order3	greedy	-	yes	B0005
+118	326	2737	order3	greedy	-	yes	B0005
+118	326	2903	order3	greedy	-	yes	B0005
+118	326	2912	order3	greedy	-	yes	B0005
+118	326	3115	order3	greedy	-	yes	B0005
+118	326	3881	order3	greedy	-	yes	B0006
+118	326	4084	order3	greedy	-	yes	B0006
+118	359	222	order3	greedy	-	yes	B0006
+118	359	1039	order3	greedy	-	yes	B0006
+118	359	1242	order3	greedy	-	yes	B0006
+118	359	1898	order3	greedy	-	yes	B0006
+118	359	2304	order3	greedy	-	yes	B0006
+118	359	2497	order3	greedy	-	yes	B0006
+118	359	2710	order3	greedy	-	yes	B0006
+118	359	2737	order3	greedy	-	yes	B0006
+118	359	2903	order3	greedy	-	yes	B0006
+118	359	2912	order3	greedy	-	yes	B0006
+118	359	3115	order3	greedy	-	yes	B0006
+118	359	3881	order3	greedy	-	yes	B0006
+118	359	4084	order3	greedy	-	yes	B0006
+118	375	222	order3	greedy	-	yes	B0006
+118	375	1039	order3	greedy	-	yes	B0006
+118	375	1242	order3	greedy	-	yes	B0006
+118	375	1898	order3	greedy	-	yes	B0006
+118	375	2304	order3	greedy	-	yes	B0006
+118	375	2497	order3	greedy	-	yes	B0006
+118	375	2710	order3	greedy	-	yes	B0006
+118	375	2737	order3	greedy	-	yes	B0006
+118	375	2903	order3	greedy	-	yes	B0006
+118	375	2912	order3	greedy	-	yes	B0006
+118	375	3115	order3	greedy	-	yes	B0006
+118	375	3881	order3	greedy	-	yes	B0006
+118	375	4084	order3	greedy	-	yes	B0006
+124	203	1924	order3	greedy	-	yes	B0000
+124	208	5	order3	greedy	-	not shown	B0079
+124	221	1924	order3	greedy	-	yes	B0116
+124	221	2090	order3	greedy	-	not shown	B0116
+124	221	2337	order3	greedy	-	yes	B0116
+124	221	2855	order3	greedy	-	not shown	B0116
+124	221	3343	order3	greedy	-	not shown	B0116
+124	255	1924	order3	greedy	-	yes	B0000
+124	273	159	order3	greedy	-	not shown	B0107
+124	273	221	order3	greedy	-	not shown	B0107
+124	273	1038	order3	greedy	-	not shown	B0107
+124	273	1075	order3	greedy	-	not shown	B0107
+124	273	1288	order3	greedy	-	not shown	B0107
+124	273	1657	order3	greedy	-	not shown	B0108
+124	273	1684	order3	greedy	-	not shown	B0108
+124	273	1860	order3	greedy	-	not shown	B0108
+124	273	1894	order3	greedy	-	not shown	B0108
+124	273	1924	order3	greedy	-	yes	B0108
+124	273	2043	order3	greedy	-	not shown	B0108
+124	273	2090	order3	greedy	-	not shown	B0108
+124	273	2256	order3	greedy	-	not shown	B0108
+124	273	2303	order3	greedy	-	not shown	B0108
+124	273	2337	order3	greedy	-	not shown	B0108
+124	273	2496	order3	greedy	-	not shown	B0108
+124	273	2669	order3	greedy	-	not shown	B0109
+124	273	2736	order3	greedy	-	not shown	B0109
+124	273	2855	order3	greedy	-	not shown	B0109
+124	273	2909	order3	greedy	-	not shown	B0109
+124	273	3078	order3	greedy	-	not shown	B0109
+124	273	3343	order3	greedy	-	not shown	B0109
+124	273	3667	order3	greedy	-	not shown	B0109
+124	307	1924	order3	greedy	-	yes	B0000
+124	326	1924	order3	greedy	-	yes	B0000
+124	375	1924	order3	greedy	-	yes	B0093
+125	231	66	order3	greedy	E43	not shown	B0170
+125	231	127	order3	greedy	E43	not shown	B0171
+125	231	160	order3	greedy	E43	not shown	B0171
+125	231	4362	order3	greedy	E43	not shown	B0171
+125	231	4364	order3	greedy	E43	not shown	B0171
+125	231	4369	order3	greedy	E43	not shown	B0172
+125	231	4512	order3	greedy	E43	not shown	B0172
+125	231	4515	order3	greedy	E43	not shown	B0172
+125	231	4525	order3	greedy	E43	not shown	B0172
+125	231	4541	order3	greedy	E43	not shown	B0173
+125	231	4673	order3	greedy	E43	not shown	B0173
+125	231	4679	order3	greedy	E43	not shown	B0173
+125	231	4684	order3	greedy	E43	not shown	B0173
+125	283	66	order3	greedy	E43	not shown	B0174
+125	283	127	order3	greedy	E43	not shown	B0174
+125	283	160	order3	greedy	E43	not shown	B0174
+125	283	4362	order3	greedy	E43	not shown	B0174
+125	283	4364	order3	greedy	E43	not shown	B0175
+125	283	4369	order3	greedy	E43	not shown	B0175
+125	283	4512	order3	greedy	E43	not shown	B0175
+125	283	4515	order3	greedy	E43	not shown	B0175
+125	283	4525	order3	greedy	E43	not shown	B0176
+125	283	4541	order3	greedy	E43	not shown	B0176
+125	283	4673	order3	greedy	E43	not shown	B0176
+125	283	4679	order3	greedy	E43	not shown	B0176
+125	283	4684	order3	greedy	E43	not shown	B0177
+127	167	3091	order3	greedy	E3	not shown	B0203
+127	222	4684	order3	greedy	E3	not shown	B0203
+127	264	4435	order3	greedy	E3	not shown	B0012
+127	271	669	order3	greedy	-	not shown	B0101
+127	271	1286	order3	greedy	-	not shown	B0102
+127	271	1444	order3	greedy	-	not shown	B0102
+127	271	2098	order3	greedy	-	not shown	B0102
+127	271	2257	order3	greedy	-	not shown	B0102
+127	271	2301	order3	greedy	-	not shown	B0102
+127	271	2460	order3	greedy	-	not shown	B0102
+127	271	2504	order3	greedy	-	not shown	B0102
+127	271	3556	order3	greedy	-	not shown	B0102
+127	271	4157	order3	greedy	-	not shown	B0102
+127	271	4435	order3	greedy	-	not shown	B0102
+127	274	4684	order3	greedy	E3	not shown	B0204
+151	229	125	order3	greedy	-	yes	B0110
+151	261	2061	order3	greedy	-	yes	B0000
+151	271	2098	order3	greedy	E1691	not shown	B0011
+151	271	4435	order3	greedy	E1691	not shown	B0011
+151	274	222	order3	greedy	-	yes	B0009
+152	261	26	order3	greedy	-	yes	B0083
+152	261	101	order3	greedy	-	yes	B0083
+152	261	160	order3	greedy	-	yes	B0083
+152	261	362	order3	greedy	-	yes	B0083
+152	261	377	order3	greedy	-	yes	B0083
+152	261	822	order3	greedy	-	yes	B0083
+152	261	1225	order3	greedy	-	yes	B0083
+152	261	1233	order3	greedy	-	yes	B0083
+152	261	1236	order3	greedy	-	yes	B0083
+152	261	1456	order3	greedy	-	yes	B0083
+152	261	1631	order3	greedy	-	yes	B0083
+152	261	2044	order3	greedy	-	yes	B0083
+152	261	2062	order3	greedy	-	yes	B0083
+152	261	2446	order3	greedy	-	yes	B0083
+152	261	2653	order3	greedy	-	yes	B0083
+152	261	2672	order3	greedy	-	yes	B0083
+152	261	3668	order3	greedy	-	yes	B0083
+152	261	3721	order3	greedy	-	yes	B0083
+152	261	3871	order3	greedy	-	yes	B0083
+152	261	3927	order3	greedy	-	yes	B0084
+152	261	4120	order3	greedy	-	yes	B0084
+152	261	4403	order3	greedy	-	yes	B0084
+152	261	4472	order3	greedy	-	yes	B0084
+159	274	898	order3	greedy	abb>a=b abc,dbc>a=d	not shown	B0024
+160	167	562	order3	greedy	E3	not shown	B0204
+167	209	513	order3	cyclotomic	q=41 e=2	not shown	-
+167	261	1098	order3	greedy	E1691	not shown	B0194
+203	261	2061	order3	greedy	-	yes	B0000
+203	271	2098	order3	greedy	E1691	not shown	B0011
+203	271	4435	order3	greedy	E1691	not shown	B0011
+203	274	222	order3	greedy	-	yes	B0080
+205	261	26	order3	greedy	-	yes	B0077
+205	261	101	order3	greedy	-	yes	B0077
+205	261	160	order3	greedy	-	yes	B0077
+205	261	362	order3	greedy	-	yes	B0077
+205	261	377	order3	greedy	-	yes	B0077
+205	261	822	order3	greedy	-	yes	B0077
+205	261	1225	order3	greedy	-	yes	B0077
+205	261	1233	order3	greedy	-	yes	B0077
+205	261	1236	order3	greedy	-	yes	B0077
+205	261	1456	order3	greedy	-	yes	B0078
+205	261	1631	order3	greedy	-	yes	B0078
+205	261	2044	order3	greedy	-	yes	B0078
+205	261	2062	order3	greedy	-	yes	B0078
+205	261	2446	order3	greedy	-	yes	B0078
+205	261	2653	order3	greedy	-	yes	B0078
+205	261	2672	order3	greedy	-	yes	B0078
+205	261	3668	order3	greedy	-	yes	B0078
+205	261	3721	order3	greedy	-	yes	B0078
+205	261	3871	order3	greedy	-	yes	B0078
+205	261	3927	order3	greedy	-	yes	B0078
+205	261	4120	order3	greedy	-	yes	B0078
+205	261	4403	order3	greedy	-	yes	B0078
+205	261	4472	order3	greedy	-	yes	B0078
+206	255	1648	order3	greedy	-	yes	B0000
+206	261	1648	order3	greedy	-	yes	B0084
+206	261	2061	order3	greedy	-	yes	B0084
+206	261	4398	order3	greedy	-	yes	B0084
+206	326	1648	order3	greedy	-	yes	B0093
+206	359	1648	order3	greedy	-	yes	B0000
+206	375	1648	order3	greedy	-	yes	B0000
+211	229	43	order3	greedy	-	not shown	B0395
+211	229	75	order3	greedy	-	not shown	B0396
+211	229	125	order3	greedy	-	yes	B0396
+211	229	222	order3	greedy	-	not shown	B0397
+211	229	264	order3	greedy	-	not shown	B0397
+211	229	3703	order3	greedy	-	not shown	B0398
+211	274	43	order3	greedy	-	not shown	B0124
+211	274	50	order3	greedy	-	yes	B0124
+211	274	75	order3	greedy	-	not shown	B0124
+211	274	107	order3	greedy	-	yes	B0124
+211	274	125	order3	greedy	-	not shown	B0124
+211	274	222	order3	greedy	-	yes	B0124
+211	274	264	order3	greedy	-	not shown	B0125
+211	274	3703	order3	greedy	-	not shown	B0125
+211	274	4497	order3	greedy	-	yes	B0125
+221	385	5	order3	greedy	E16	not shown	B0192
+222	231	66	order3	greedy	E43	not shown	B0177
+222	231	127	order3	greedy	E43	not shown	B0177
+222	231	160	order3	greedy	E43	not shown	B0177
+222	231	4362	order3	greedy	E43	not shown	B0178
+222	231	4364	order3	greedy	E43	not shown	B0178
+222	231	4369	order3	greedy	E43	not shown	B0178
+222	231	4512	order3	greedy	E43	not shown	B0178
+222	231	4515	order3	greedy	E43	not shown	B0179
+222	231	4525	order3	greedy	E43	not shown	B0179
+222	231	4541	order3	greedy	E43	not shown	B0179
+222	231	4673	order3	greedy	E43	not shown	B0179
+222	231	4679	order3	greedy	E43	not shown	B0180
+222	231	4684	order3	greedy	E43	not shown	B0180
+222	283	66	order3	greedy	E43	not shown	B0180
+222	283	127	order3	greedy	E43	not shown	B0180
+222	283	160	order3	greedy	E43	not shown	B0181
+222	283	4362	order3	greedy	E43	not shown	B0181
+222	283	4364	order3	greedy	E43	not shown	B0181
+222	283	4369	order3	greedy	E43	not shown	B0181
+222	283	4512	order3	greedy	E43	not shown	B0182
+222	283	4515	order3	greedy	E43	not shown	B0182
+222	283	4525	order3	greedy	E43	not shown	B0182
+222	283	4541	order3	greedy	E43	not shown	B0182
+222	283	4673	order3	greedy	E43	not shown	B0183
+222	283	4679	order3	greedy	E43	not shown	B0183
+222	283	4684	order3	greedy	E43	not shown	B0183
+228	264	669	order3	greedy	-	not shown	B0103
+228	264	1286	order3	greedy	-	not shown	B0103
+228	264	1444	order3	greedy	-	not shown	B0103
+228	264	2098	order3	greedy	-	not shown	B0103
+228	264	2257	order3	greedy	-	not shown	B0103
+228	264	2301	order3	greedy	-	not shown	B0103
+228	264	2460	order3	greedy	-	not shown	B0103
+228	264	2504	order3	greedy	-	not shown	B0103
+228	264	3556	order3	greedy	-	not shown	B0103
+228	264	4157	order3	greedy	-	not shown	B0103
+228	264	4435	order3	greedy	-	not shown	B0103
+228	271	669	order3	greedy	-	not shown	B0092
+228	271	1286	order3	greedy	-	not shown	B0092
+228	271	1444	order3	greedy	-	not shown	B0092
+228	271	2098	order3	greedy	-	not shown	B0092
+228	271	2257	order3	greedy	-	not shown	B0092
+228	271	2301	order3	greedy	-	not shown	B0092
+228	271	2460	order3	greedy	-	not shown	B0092
+228	271	2504	order3	greedy	-	not shown	B0092
+228	271	3556	order3	greedy	-	not shown	B0092
+228	271	4157	order3	greedy	-	not shown	B0093
+228	271	4435	order3	greedy	-	not shown	B0093
+229	231	43	order3	greedy	-	not shown	B0133
+229	231	66	order3	greedy	-	not shown	B0133
+229	231	75	order3	greedy	-	not shown	B0133
+229	231	125	order3	greedy	-	yes	B0133
+229	231	127	order3	greedy	-	not shown	B0133
+229	231	160	order3	greedy	-	not shown	B0133
+229	231	222	order3	greedy	-	not shown	B0134
+229	231	264	order3	greedy	-	not shown	B0134
+229	231	4362	order3	greedy	-	not shown	B0134
+229	231	4364	order3	greedy	-	not shown	B0134
+229	231	4369	order3	greedy	-	not shown	B0134
+229	231	4512	order3	greedy	-	not shown	B0134
+229	231	4515	order3	greedy	-	not shown	B0135
+229	231	4525	order3	greedy	-	not shown	B0135
+229	231	4541	order3	greedy	-	not shown	B0135
+229	231	4673	order3	greedy	-	not shown	B0135
+229	231	4679	order3	greedy	-	not shown	B0135
+229	231	4684	order3	greedy	-	not shown	B0135
+229	280	43	order3	greedy	-	not shown	B0430
+229	280	75	order3	greedy	-	not shown	B0431
+229	280	125	order3	greedy	-	yes	B0431
+229	280	222	order3	greedy	-	not shown	B0432
+229	280	264	order3	greedy	-	not shown	B0432
+229	280	3703	order3	greedy	-	not shown	B0433
+229	283	43	order3	greedy	-	not shown	B0112
+229	283	66	order3	greedy	-	not shown	B0113
+229	283	75	order3	greedy	-	not shown	B0113
+229	283	125	order3	greedy	-	yes	B0113
+229	283	127	order3	greedy	-	not shown	B0113
+229	283	160	order3	greedy	-	not shown	B0113
+229	283	222	order3	greedy	-	not shown	B0113
+229	283	264	order3	greedy	-	not shown	B0113
+229	283	4362	order3	greedy	-	not shown	B0114
+229	283	4364	order3	greedy	-	not shown	B0114
+229	283	4369	order3	greedy	-	not shown	B0114
+229	283	4512	order3	greedy	-	not shown	B0114
+229	283	4515	order3	greedy	-	not shown	B0114
+229	283	4525	order3	greedy	-	not shown	B0114
+229	283	4541	order3	greedy	-	not shown	B0114
+229	283	4673	order3	greedy	-	not shown	B0115
+229	283	4679	order3	greedy	-	not shown	B0115
+229	283	4684	order3	greedy	-	not shown	B0115
+229	307	125	order3	greedy	-	yes	B0006
+229	307	437	order3	greedy	-	yes	B0006
+229	307	640	order3	greedy	-	yes	B0006
+229	307	704	order3	greedy	-	yes	B0006
+229	307	910	order3	greedy	-	yes	B0006
+229	307	917	order3	greedy	-	yes	B0006
+229	307	1110	order3	greedy	-	yes	B0006
+229	307	1323	order3	greedy	-	yes	B0006
+229	307	1729	order3	greedy	-	yes	B0006
+229	307	2330	order3	greedy	-	yes	B0006
+229	307	2533	order3	greedy	-	yes	B0006
+229	307	3279	order3	greedy	-	yes	B0006
+229	307	3482	order3	greedy	-	yes	B0006
+229	326	125	order3	greedy	-	yes	B0006
+229	326	437	order3	greedy	-	yes	B0006
+229	326	640	order3	greedy	-	yes	B0007
+229	326	704	order3	greedy	-	yes	B0007
+229	326	910	order3	greedy	-	yes	B0007
+229	326	917	order3	greedy	-	yes	B0007
+229	326	1110	order3	greedy	-	yes	B0007
+229	326	1323	order3	greedy	-	yes	B0007
+229	326	1729	order3	greedy	-	yes	B0007
+229	326	2330	order3	greedy	-	yes	B0007
+229	326	2533	order3	greedy	-	yes	B0007
+229	326	3279	order3	greedy	-	yes	B0007
+229	326	3482	order3	greedy	-	yes	B0007
+229	359	125	order3	greedy	-	yes	B0007
+229	359	437	order3	greedy	-	yes	B0007
+229	359	640	order3	greedy	-	yes	B0007
+229	359	704	order3	greedy	-	yes	B0007
+229	359	910	order3	greedy	-	yes	B0007
+229	359	917	order3	greedy	-	yes	B0007
+229	359	1110	order3	greedy	-	yes	B0007
+229	359	1323	order3	greedy	-	yes	B0007
+229	359	1729	order3	greedy	-	yes	B0007
+229	359	2330	order3	greedy	-	yes	B0007
+229	359	2533	order3	greedy	-	yes	B0007
+229	359	3279	order3	greedy	-	yes	B0007
+229	359	3482	order3	greedy	-	yes	B0007
+229	375	125	order3	greedy	-	yes	B0007
+229	375	437	order3	greedy	-	yes	B0007
+229	375	640	order3	greedy	-	yes	B0007
+229	375	704	order3	greedy	-	yes	B0007
+229	375	910	order3	greedy	-	yes	B0007
+229	375	917	order3	greedy	-	yes	B0007
+229	375	1110	order3	greedy	-	yes	B0007
+229	375	1323	order3	greedy	-	yes	B0007
+229	375	1729	order3	greedy	-	yes	B0007
+229	375	2330	order3	greedy	-	yes	B0007
+229	375	2533	order3	greedy	-	yes	B0007
+229	375	3279	order3	greedy	-	yes	B0007
+229	375	3482	order3	greedy	-	yes	B0007
+231	274	43	order3	greedy	-	not shown	B0354
+231	274	56	order3	greedy	-	yes	B0355
+231	274	66	order3	greedy	-	not shown	B0355
+231	274	75	order3	greedy	-	not shown	B0355
+231	274	108	order3	greedy	-	yes	B0355
+231	274	125	order3	greedy	-	not shown	B0355
+231	274	127	order3	greedy	-	not shown	B0356
+231	274	160	order3	greedy	-	not shown	B0356
+231	274	222	order3	greedy	-	yes	B0356
+231	274	264	order3	greedy	-	not shown	B0356
+231	274	283	order3	greedy	-	yes	B0356
+231	274	4362	order3	greedy	-	not shown	B0357
+231	274	4364	order3	greedy	-	not shown	B0357
+231	274	4369	order3	greedy	-	not shown	B0357
+231	274	4389	order3	greedy	-	yes	B0357
+231	274	4512	order3	greedy	-	not shown	B0357
+231	274	4515	order3	greedy	-	not shown	B0358
+231	274	4525	order3	greedy	-	not shown	B0358
+231	274	4541	order3	greedy	-	not shown	B0358
+231	274	4673	order3	greedy	-	not shown	B0358
+231	274	4679	order3	greedy	-	not shown	B0358
+231	274	4684	order3	greedy	-	not shown	B0359
+260	261	256	order3	greedy	-	yes	B0080
+260	308	2040	order3	greedy	abc,cda>a=b	yes	B0030
+260	308	4584	order3	greedy	abc,cda>a=b	yes	B0030
+261	274	72	order3	greedy	-	yes	B0087
+261	274	127	order3	greedy	-	yes	B0087
+261	274	167	order3	greedy	-	yes	B0087
+261	274	209	order3	greedy	-	yes	B0087
+261	274	222	order3	greedy	-	yes	B0087
+261	274	228	order3	greedy	-	yes	B0087
+261	274	315	order3	greedy	-	yes	B0087
+261	274	384	order3	greedy	-	yes	B0087
+261	274	474	order3	greedy	-	yes	B0087
+261	274	633	order3	greedy	-	yes	B0087
+261	274	669	order3	greedy	-	yes	B0087
+261	274	677	order3	greedy	-	yes	B0087
+261	274	833	order3	greedy	-	yes	B0087
+261	274	845	order3	greedy	-	yes	B0087
+261	274	883	order3	greedy	-	yes	B0087
+261	274	916	order3	greedy	-	yes	B0087
+261	274	1039	order3	greedy	-	yes	B0087
+261	274	1098	order3	greedy	-	not shown	B0088
+261	274	1279	order3	greedy	-	yes	B0088
+261	274	1313	order3	greedy	-	yes	B0088
+261	274	1325	order3	greedy	-	yes	B0088
+261	274	1444	order3	greedy	-	yes	B0088
+261	274	1482	order3	greedy	-	yes	B0088
+261	274	1525	order3	greedy	-	yes	B0088
+261	274	1655	order3	greedy	-	yes	B0088
+261	274	1851	order3	greedy	-	yes	B0088
+261	274	2061	order3	greedy	-	yes	B0088
+261	274	2125	order3	greedy	-	yes	B0088
+261	274	2254	order3	greedy	-	yes	B0088
+261	274	2263	order3	greedy	-	yes	B0088
+261	274	2304	order3	greedy	-	yes	B0088
+261	274	2450	order3	greedy	-	yes	B0088
+261	274	2467	order3	greedy	-	yes	B0088
+261	274	2497	order3	greedy	-	yes	B0088
+261	274	2506	order3	greedy	-	yes	B0088
+261	274	2531	order3	greedy	-	yes	B0088
+261	274	2865	order3	greedy	-	yes	B0088
+261	274	2912	order3	greedy	-	yes	B0088
+261	274	3345	order3	greedy	-	yes	B0089
+261	274	3475	order3	greedy	-	yes	B0089
+261	274	3484	order3	greedy	-	yes	B0089
+261	274	3548	order3	greedy	-	yes	B0089
+261	274	3556	order3	greedy	-	yes	B0089
+261	274	3675	order3	greedy	-	yes	B0089
+261	274	3687	order3	greedy	-	yes	B0089
+261	274	3748	order3	greedy	-	yes	B0089
+261	274	3881	order3	greedy	-	yes	B0089
+261	274	4164	order3	greedy	-	yes	B0089
+261	274	4321	order3	greedy	-	yes	B0089
+261	274	4409	order3	greedy	-	yes	B0089
+261	274	4443	order3	greedy	-	yes	B0089
+261	274	4479	order3	greedy	-	yes	B0089
+261	274	4636	order3	greedy	-	yes	B0089
+261	307	2061	order3	greedy	-	yes	B0009
+261	308	2062	order3	greedy	E3	yes	B0010
+261	326	2061	order3	greedy	E3	yes	B0010
+261	359	2061	order3	greedy	-	yes	B0000
+261	375	2061	order3	greedy	-	yes	B0000
+263	385	5	order3	greedy	E16	not shown	B0193
+264	315	669	order3	greedy	-	not shown	B0337
+264	315	1286	order3	greedy	-	not shown	B0337
+264	315	1444	order3	greedy	-	not shown	B0337
+264	315	2098	order3	greedy	-	not shown	B0337
+264	315	2257	order3	greedy	-	not shown	B0337
+264	315	2301	order3	greedy	-	not shown	B0337
+264	315	2460	order3	greedy	-	not shown	B0337
+264	315	2504	order3	greedy	-	not shown	B0338
+264	315	3556	order3	greedy	-	not shown	B0338
+264	315	4157	order3	greedy	-	not shown	B0338
+264	315	4435	order3	greedy	-	not shown	B0338
+271	280	273	order3	greedy	E1691	not shown	B0189
+271	280	474	order3	greedy	E1691	not shown	B0190
+271	280	543	order3	greedy	E1691	not shown	B0190
+271	280	882	order3	greedy	E1691	not shown	B0190
+271	280	2506	order3	greedy	E1691	not shown	B0190
+271	280	3345	order3	greedy	E1691	not shown	B0191
+271	280	3749	order3	greedy	E1691	not shown	B0191
+271	280	4321	order3	greedy	E1691	not shown	B0191
+271	283	562	order3	greedy	E1691	not shown	B0232
+271	283	1029	order3	greedy	E1691	not shown	B0232
+271	283	1039	order3	greedy	E1691	not shown	B0233
+271	283	1110	order3	greedy	E1691	not shown	B0233
+271	283	1655	order3	greedy	E1691	not shown	B0234
+271	283	1719	order3	greedy	E1691	not shown	B0234
+271	283	1851	order3	greedy	E1691	not shown	B0235
+271	283	1858	order3	greedy	E1691	not shown	B0235
+271	283	1888	order3	greedy	E1691	not shown	B0236
+271	283	3388	order3	greedy	E1691	not shown	B0236
+271	283	3871	order3	greedy	E1691	not shown	B0237
+271	283	3881	order3	greedy	E1691	not shown	B0237
+271	283	3927	order3	greedy	E1691	not shown	B0238
+271	283	4608	order3	greedy	E1691	not shown	B0238
+271	283	4636	order3	greedy	E1691	not shown	B0239
+271	307	2098	order3	greedy	E1691	not shown	B0011
+271	307	4435	order3	greedy	E1691	not shown	B0011
+271	315	669	order3	greedy	-	not shown	B0338
+271	315	1286	order3	greedy	-	not shown	B0338
+271	315	1444	order3	greedy	-	not shown	B0338
+271	315	2098	order3	greedy	-	not shown	B0338
+271	315	2257	order3	greedy	-	not shown	B0338
+271	315	2301	order3	greedy	-	not shown	B0338
+271	315	2460	order3	greedy	-	not shown	B0339
+271	315	2504	order3	greedy	-	not shown	B0339
+271	315	3556	order3	greedy	-	not shown	B0339
+271	315	4157	order3	greedy	-	not shown	B0339
+271	315	4435	order3	greedy	-	not shown	B0339
+271	326	2098	order3	greedy	E1691	not shown	B0011
+271	326	4435	order3	greedy	E1691	not shown	B0011
+271	359	2098	order3	greedy	E1691	not shown	B0011
+271	359	4435	order3	greedy	E1691	not shown	B0011
+271	375	2098	order3	greedy	E1691	not shown	B0012
+271	375	4435	order3	greedy	E1691	not shown	B0012
+274	280	43	order3	greedy	-	not shown	B0125
+274	280	50	order3	greedy	-	yes	B0125
+274	280	75	order3	greedy	-	not shown	B0125
+274	280	107	order3	greedy	-	yes	B0126
+274	280	125	order3	greedy	-	not shown	B0126
+274	280	222	order3	greedy	-	yes	B0126
+274	280	264	order3	greedy	-	not shown	B0126
+274	280	3703	order3	greedy	-	not shown	B0126
+274	280	4497	order3	greedy	-	yes	B0126
+274	283	43	order3	greedy	-	not shown	B0459
+274	283	56	order3	greedy	-	yes	B0460
+274	283	66	order3	greedy	-	not shown	B0461
+274	283	75	order3	greedy	-	not shown	B0462
+274	283	108	order3	greedy	-	yes	B0463
+274	283	125	order3	greedy	-	not shown	B0464
+274	283	127	order3	greedy	-	not shown	B0465
+274	283	160	order3	greedy	-	not shown	B0466
+274	283	222	order3	greedy	-	yes	B0467
+274	283	264	order3	greedy	-	not shown	B0468
+274	283	4362	order3	greedy	-	not shown	B0469
+274	283	4364	order3	greedy	-	not shown	B0470
+274	283	4369	order3	greedy	-	not shown	B0471
+274	283	4512	order3	greedy	-	not shown	B0472
+274	283	4515	order3	greedy	-	not shown	B0473
+274	283	4525	order3	greedy	-	not shown	B0474
+274	283	4541	order3	greedy	-	not shown	B0475
+274	283	4673	order3	greedy	-	not shown	B0476
+274	283	4679	order3	greedy	-	not shown	B0477
+274	283	4684	order3	greedy	-	not shown	B0478
+274	307	222	order3	greedy	-	yes	B0007
+274	307	633	order3	greedy	-	yes	B0007
+274	307	883	order3	greedy	-	yes	B0007
+274	307	1039	order3	greedy	-	yes	B0007
+274	307	1279	order3	greedy	-	yes	B0007
+274	307	1898	order3	greedy	-	yes	B0007
+274	307	2304	order3	greedy	-	yes	B0008
+274	307	2497	order3	greedy	-	yes	B0008
+274	307	2506	order3	greedy	-	yes	B0008
+274	307	2737	order3	greedy	-	yes	B0008
+274	307	2912	order3	greedy	-	yes	B0008
+274	307	3475	order3	greedy	-	yes	B0008
+274	307	3881	order3	greedy	-	yes	B0008
+274	326	222	order3	greedy	-	yes	B0008
+274	326	633	order3	greedy	-	yes	B0008
+274	326	883	order3	greedy	-	yes	B0008
+274	326	1039	order3	greedy	-	yes	B0008
+274	326	1279	order3	greedy	-	yes	B0008
+274	326	1898	order3	greedy	-	yes	B0008
+274	326	2304	order3	greedy	-	yes	B0008
+274	326	2497	order3	greedy	-	yes	B0008
+274	326	2506	order3	greedy	-	yes	B0008
+274	326	2737	order3	greedy	-	yes	B0008
+274	326	2912	order3	greedy	-	yes	B0008
+274	326	3475	order3	greedy	-	yes	B0008
+274	326	3881	order3	greedy	-	yes	B0008
+274	359	222	order3	greedy	-	yes	B0008
+274	359	633	order3	greedy	-	yes	B0008
+274	359	883	order3	greedy	-	yes	B0008
+274	359	1039	order3	greedy	-	yes	B0008
+274	359	1279	order3	greedy	-	yes	B0008
+274	359	1898	order3	greedy	-	yes	B0008
+274	359	2304	order3	greedy	-	yes	B0008
+274	359	2497	order3	greedy	-	yes	B0008
+274	359	2506	order3	greedy	-	yes	B0008
+274	359	2737	order3	greedy	-	yes	B0008
+274	359	2912	order3	greedy	-	yes	B0008
+274	359	3475	order3	greedy	-	yes	B0008
+274	359	3881	order3	greedy	-	yes	B0008
+274	375	222	order3	greedy	-	yes	B0008
+274	375	633	order3	greedy	-	yes	B0008
+274	375	883	order3	greedy	-	yes	B0008
+274	375	1039	order3	greedy	-	yes	B0008
+274	375	1279	order3	greedy	-	yes	B0008
+274	375	1898	order3	greedy	-	yes	B0008
+274	375	2304	order3	greedy	-	yes	B0008
+274	375	2497	order3	greedy	-	yes	B0008
+274	375	2506	order3	greedy	-	yes	B0008
+274	375	2737	order3	greedy	-	yes	B0008
+274	375	2912	order3	greedy	-	yes	B0009
+274	375	3475	order3	greedy	-	yes	B0009
+274	375	3881	order3	greedy	-	yes	B0009
+2531	3278	222	sample	greedy	E3	yes	B0211
+65	511	209	sample	greedy	-	yes	B0117
+907	1684	1719	sample	greedy	abc,bac>a=b	not shown	B0025
+707	907	221	sample	greedy	-	not shown	B0159
+209	1075	4084	sample	cyclotomic	q=13 e=6	not shown	-
+2467	3115	633	sample	greedy	E23	yes	B0535
+707	1288	1924	sample	greedy	abc,bca>b=c E8	not shown	B0030
+1076	2449	167	sample	greedy	-	yes	B0364
+1655	2531	2061	sample	greedy	E1691	yes	B0556
+2043	2328	3548	sample	greedy	-	yes	B0331
+206	1288	3620	sample	greedy	E2051	not shown	B0210
+474	3748	1655	sample	linear	F_5^2	untested	-
+1838	2700	258	sample	greedy	-	not shown	B0364
+1288	1635	1117	sample	greedy	E3	not shown	B0010
+65	511	879	sample	greedy	-	yes	B0117
+1731	2257	4081	sample	greedy	-	not shown	B0040
+1315	2460	3751	sample	greedy	abc,adc>b=d	yes	B0029
+65	704	2044	sample	greedy	-	yes	B0095
+1020	2900	411	sample	greedy	-	not shown	B0270
+2128	2447	1731	sample	greedy	-	yes	B0342
+2647	2947	778	sample	greedy	E3	not shown	B0219
+2744	3058	3271	sample	greedy	-	yes	B0418
+4093	4155	39	sample	greedy	E43	not shown	B0220
+819	3066	2653	sample	greedy	-	yes	B0127
+707	872	3868	sample	greedy	E3	not shown	B0015
+1039	2450	2054	sample	greedy	-	not shown	B0284
+2328	3659	2533	sample	greedy	-	yes	B0089
+707	1226	2327	sample	greedy	-	yes	B0390
+1045	2460	1647	sample	greedy	-	not shown	B0340
+1491	2939	1231	sample	cyclotomic	q=31 e=3	not shown	-
+273	417	4091	sample	greedy	-	not shown	B0051
+1229	2875	2672	sample	greedy	abb,acb>b=c	not shown	B0057
+1322	2459	2909	sample	greedy	E3	not shown	B0206
+1451	3278	8	sample	greedy	E4131	yes	B0560
+260	622	439	sample	greedy	-	not shown	B0093
+716	3259	3620	sample	greedy	E3	not shown	B0209
+2035	3675	1426	sample	greedy	E40	not shown	B0222
+3661	4155	3264	sample	greedy	E43	not shown	B0240
+1630	2457	1839	sample	greedy	E4135	not shown	B0010
+105	3918	4432	sample	greedy	-	not shown	B0339
+1312	2263	2090	sample	greedy	-	not shown	B0390
+676	2496	2327	sample	greedy	-	not shown	B0361
+1834	2646	2037	sample	greedy	-	not shown	B0415
+2660	4068	1455	sample	greedy	-	not shown	B0455
+872	2340	2964	sample	greedy	-	yes	B0427
+1122	2743	16	sample	greedy	-	not shown	B0449
+1231	2444	3509	sample	greedy	E3	not shown	B0192
+2669	2743	228	sample	greedy	-	not shown	B0143
+630	2466	23	sample	greedy	-	not shown	B0363
+1045	2038	2872	sample	greedy	-	yes	B0515

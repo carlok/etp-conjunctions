@@ -1,0 +1,4045 @@
+A	B	C	sets	holds_in_finite
+50	1286	2	collapse	yes
+50	1315	2	collapse	yes
+50	1518	2	collapse	yes
+50	2088	2	collapse	not shown
+56	2088	2	collapse	not shown
+56	3106	2	collapse	not shown
+65	1848	2	collapse	yes
+65	2460	2	collapse	yes
+65	2504	2	collapse	not shown
+65	3308	2	collapse	yes
+65	3318	2	collapse	yes
+65	3548	2	collapse	yes
+65	4629	2	collapse	yes
+73	670	2	collapse	not shown
+73	1444	2	collapse	yes
+73	3076	2	collapse	not shown
+73	3519	2	collapse	yes
+73	3555	2	collapse	yes
+73	4293	2	collapse	yes
+73	4436	2	collapse	yes
+75	474	2	collapse	not shown
+75	677	2	collapse	not shown
+75	3927	2	collapse	yes
+75	4436	2	collapse	not shown
+107	2088	2	collapse	not shown
+108	1315	2	collapse	yes
+117	1083	2	collapse	not shown
+117	3345	2	collapse	not shown
+117	4436	2	collapse	not shown
+118	882	2	collapse	yes
+118	2937	2	collapse	not shown
+118	3318	2	collapse	yes
+124	1076	2	collapse	yes
+124	2460	2	collapse	yes
+124	3318	2	collapse	yes
+124	3924	2	collapse	yes
+124	4293	2	collapse	yes
+124	4436	2	collapse	yes
+159	4405	2	collapse	not shown
+159	4443	2	collapse	not shown
+167	427	2	collapse	yes
+167	467	2	collapse	yes
+167	667	2	collapse	yes
+167	870	2	collapse	yes
+167	1239	2	collapse	yes
+167	1489	2	collapse	not shown
+167	1516	2	collapse	yes
+167	1684	2	collapse	not shown
+167	1685	2	collapse	not shown
+167	1848	2	collapse	not shown
+167	1922	2	collapse	not shown
+167	2091	2	collapse	yes
+167	2098	2	collapse	not shown
+167	2293	2	collapse	yes
+167	2697	2	collapse	yes
+167	2900	2	collapse	yes
+167	3105	2	collapse	yes
+167	3140	2	collapse	yes
+167	3259	2	collapse	not shown
+167	3269	2	collapse	yes
+167	3316	2	collapse	not shown
+167	3318	2	collapse	not shown
+167	3458	2	collapse	not shown
+167	3519	2	collapse	not shown
+167	3867	2	collapse	not shown
+167	3925	2	collapse	not shown
+167	4081	2	collapse	yes
+167	4083	2	collapse	not shown
+167	4128	2	collapse	not shown
+167	4155	2	collapse	not shown
+167	4283	2	collapse	not shown
+167	4291	2	collapse	not shown
+167	4629	2	collapse	not shown
+167	4635	2	collapse	not shown
+206	1112	2	collapse	yes
+206	2531	2	collapse	yes
+206	2700	2	collapse	yes
+206	3556	2	collapse	yes
+206	4155	2	collapse	yes
+206	4406	2	collapse	yes
+206	4658	2	collapse	yes
+209	2504	2	collapse	not shown
+209	4157	2	collapse	not shown
+209	4406	2	collapse	not shown
+211	1479	2	collapse	not shown
+229	670	2	collapse	not shown
+229	2670	2	collapse	yes
+229	4155	2	collapse	yes
+231	843	2	collapse	not shown
+231	2257	2	collapse	yes
+261	1083	2	collapse	not shown
+261	1112	2	collapse	yes
+261	1684	2	collapse	yes
+261	3954	2	collapse	yes
+261	4155	2	collapse	yes
+261	4158	2	collapse	yes
+261	4291	2	collapse	yes
+264	2910	2	collapse	not shown
+264	3113	2	collapse	not shown
+264	3546	2	collapse	yes
+264	4406	2	collapse	not shown
+274	476	2	collapse	not shown
+274	2053	2	collapse	yes
+274	2937	2	collapse	not shown
+274	3925	2	collapse	yes
+274	3961	2	collapse	yes
+274	4406	2	collapse	yes
+274	4658	2	collapse	yes
+280	1479	2	collapse	not shown
+280	2054	2	collapse	yes
+280	2257	2	collapse	yes
+280	2301	2	collapse	yes
+283	501	2	collapse	not shown
+283	1479	2	collapse	not shown
+325	1119	2	collapse	yes
+325	1315	2	collapse	yes
+385	2257	2	collapse	yes
+385	2450	2	collapse	yes
+414	670	2	collapse	yes
+414	1288	2	collapse	not shown
+414	1315	2	collapse	not shown
+414	1518	2	collapse	yes
+414	2504	2	collapse	not shown
+414	2910	2	collapse	yes
+414	2937	2	collapse	yes
+414	3555	2	collapse	not shown
+416	1083	2	collapse	yes
+416	3279	2	collapse	not shown
+416	3345	2	collapse	not shown
+416	4321	2	collapse	not shown
+417	670	2	collapse	yes
+417	1694	2	collapse	not shown
+417	1721	2	collapse	not shown
+417	2125	2	collapse	not shown
+417	2294	2	collapse	yes
+417	2497	2	collapse	yes
+417	2912	2	collapse	not shown
+417	3115	2	collapse	not shown
+417	3881	2	collapse	not shown
+417	4080	2	collapse	yes
+417	4084	2	collapse	not shown
+417	4385	2	collapse	not shown
+417	4606	2	collapse	not shown
+419	670	2	collapse	yes
+420	670	2	collapse	yes
+420	1075	2	collapse	yes
+420	1082	2	collapse	yes
+420	1285	2	collapse	not shown
+420	1288	2	collapse	not shown
+420	1721	2	collapse	not shown
+420	1728	2	collapse	not shown
+420	1887	2	collapse	not shown
+420	1897	2	collapse	not shown
+420	2101	2	collapse	yes
+420	2125	2	collapse	not shown
+420	2504	2	collapse	not shown
+420	2697	2	collapse	not shown
+420	2710	2	collapse	yes
+420	2736	2	collapse	not shown
+420	2910	2	collapse	yes
+420	2937	2	collapse	yes
+420	3106	2	collapse	not shown
+420	3113	2	collapse	not shown
+420	3115	2	collapse	not shown
+420	3481	2	collapse	not shown
+420	3555	2	collapse	not shown
+420	4084	2	collapse	not shown
+420	4157	2	collapse	not shown
+420	4158	2	collapse	not shown
+420	4164	2	collapse	not shown
+420	4320	2	collapse	not shown
+420	4480	2	collapse	not shown
+420	4606	2	collapse	not shown
+426	4290	2	collapse	yes
+426	4321	2	collapse	not shown
+427	670	2	collapse	yes
+427	1313	2	collapse	yes
+427	1482	2	collapse	yes
+427	2125	2	collapse	not shown
+427	2493	2	collapse	not shown
+427	2531	2	collapse	yes
+427	2937	2	collapse	yes
+427	4155	2	collapse	yes
+427	4587	2	collapse	yes
+429	2504	2	collapse	not shown
+429	3548	2	collapse	yes
+430	2493	2	collapse	not shown
+430	2503	2	collapse	not shown
+430	3345	2	collapse	not shown
+430	4320	2	collapse	yes
+430	4321	2	collapse	not shown
+436	670	2	collapse	yes
+436	3555	2	collapse	not shown
+437	670	2	collapse	not shown
+437	1694	2	collapse	not shown
+437	1894	2	collapse	not shown
+437	2087	2	collapse	not shown
+437	2097	2	collapse	not shown
+437	2493	2	collapse	not shown
+437	2540	2	collapse	not shown
+437	2743	2	collapse	not shown
+437	2902	2	collapse	not shown
+437	3555	2	collapse	yes
+437	3703	2	collapse	not shown
+437	3880	2	collapse	not shown
+437	3952	2	collapse	not shown
+437	4320	2	collapse	yes
+439	474	2	collapse	not shown
+439	677	2	collapse	not shown
+440	706	2	collapse	yes
+440	1288	2	collapse	not shown
+440	1489	2	collapse	not shown
+440	1721	2	collapse	yes
+440	2504	2	collapse	not shown
+440	2700	2	collapse	not shown
+440	2736	2	collapse	not shown
+440	2910	2	collapse	yes
+440	2912	2	collapse	not shown
+440	3555	2	collapse	not shown
+464	474	2	collapse	yes
+464	677	2	collapse	not shown
+464	1489	2	collapse	not shown
+464	1922	2	collapse	yes
+464	3316	2	collapse	yes
+464	3918	2	collapse	yes
+464	3925	2	collapse	yes
+464	4155	2	collapse	yes
+464	4406	2	collapse	not shown
+464	4436	2	collapse	not shown
+466	1445	2	collapse	yes
+466	1489	2	collapse	not shown
+466	1922	2	collapse	yes
+466	3318	2	collapse	yes
+466	4314	2	collapse	yes
+466	4436	2	collapse	not shown
+466	4629	2	collapse	yes
+467	474	2	collapse	yes
+467	640	2	collapse	yes
+467	669	2	collapse	yes
+467	833	2	collapse	yes
+467	1045	2	collapse	yes
+467	1075	2	collapse	yes
+467	1076	2	collapse	yes
+467	1238	2	collapse	yes
+467	1249	2	collapse	yes
+467	1313	2	collapse	yes
+467	1428	2	collapse	yes
+467	1444	2	collapse	yes
+467	1479	2	collapse	yes
+467	1682	2	collapse	yes
+467	1684	2	collapse	not shown
+467	1848	2	collapse	yes
+467	1885	2	collapse	yes
+467	1894	2	collapse	yes
+467	1921	2	collapse	yes
+467	2041	2	collapse	yes
+467	2125	2	collapse	yes
+467	2264	2	collapse	yes
+467	2294	2	collapse	yes
+467	2459	2	collapse	yes
+467	2531	2	collapse	yes
+467	2533	2	collapse	yes
+467	3316	2	collapse	yes
+467	3462	2	collapse	yes
+467	3519	2	collapse	yes
+467	3521	2	collapse	yes
+467	3675	2	collapse	yes
+467	3867	2	collapse	yes
+467	3880	2	collapse	yes
+467	3918	2	collapse	yes
+467	3925	2	collapse	yes
+467	3952	2	collapse	yes
+467	3962	2	collapse	yes
+467	4083	2	collapse	yes
+467	4120	2	collapse	yes
+467	4155	2	collapse	yes
+467	4158	2	collapse	yes
+467	4314	2	collapse	yes
+467	4321	2	collapse	not shown
+467	4436	2	collapse	not shown
+467	4587	2	collapse	yes
+467	4599	2	collapse	yes
+467	4606	2	collapse	yes
+473	1249	2	collapse	yes
+473	1445	2	collapse	yes
+473	2460	2	collapse	yes
+473	2504	2	collapse	not shown
+473	3318	2	collapse	yes
+473	3345	2	collapse	yes
+473	3521	2	collapse	yes
+473	3548	2	collapse	yes
+473	4084	2	collapse	yes
+473	4629	2	collapse	yes
+474	667	2	collapse	yes
+474	716	2	collapse	not shown
+474	1285	2	collapse	not shown
+474	1286	2	collapse	not shown
+474	1489	2	collapse	yes
+474	1516	2	collapse	yes
+474	1858	2	collapse	yes
+474	1894	2	collapse	yes
+474	1897	2	collapse	not shown
+474	1922	2	collapse	not shown
+474	2097	2	collapse	yes
+474	2134	2	collapse	yes
+474	2241	2	collapse	not shown
+474	2293	2	collapse	yes
+474	2337	2	collapse	not shown
+474	2504	2	collapse	not shown
+474	3149	2	collapse	not shown
+474	3281	2	collapse	not shown
+474	3308	2	collapse	yes
+474	3318	2	collapse	yes
+474	3346	2	collapse	yes
+474	3355	2	collapse	not shown
+474	3519	2	collapse	yes
+474	3752	2	collapse	yes
+474	3952	2	collapse	yes
+474	3955	2	collapse	yes
+474	4128	2	collapse	yes
+474	4155	2	collapse	not shown
+474	4158	2	collapse	not shown
+474	4165	2	collapse	yes
+474	4406	2	collapse	not shown
+474	4436	2	collapse	not shown
+474	4480	2	collapse	yes
+474	4587	2	collapse	yes
+474	4606	2	collapse	yes
+474	4629	2	collapse	yes
+476	620	2	collapse	yes
+476	843	2	collapse	yes
+476	1039	2	collapse	not shown
+476	1242	2	collapse	not shown
+476	1249	2	collapse	yes
+476	1445	2	collapse	yes
+476	1489	2	collapse	yes
+476	1922	2	collapse	not shown
+476	2041	2	collapse	yes
+476	2101	2	collapse	not shown
+476	2497	2	collapse	not shown
+476	2710	2	collapse	not shown
+476	2903	2	collapse	not shown
+476	3143	2	collapse	not shown
+476	3259	2	collapse	yes
+476	3308	2	collapse	yes
+476	3315	2	collapse	yes
+476	3462	2	collapse	yes
+476	3521	2	collapse	yes
+476	3714	2	collapse	yes
+476	3881	2	collapse	not shown
+476	4084	2	collapse	not shown
+476	4314	2	collapse	yes
+476	4433	2	collapse	yes
+476	4436	2	collapse	not shown
+476	4472	2	collapse	yes
+476	4629	2	collapse	yes
+477	1046	2	collapse	yes
+477	1076	2	collapse	yes
+477	1251	2	collapse	yes
+477	1286	2	collapse	yes
+477	1655	2	collapse	yes
+477	2469	2	collapse	yes
+477	3461	2	collapse	yes
+477	3519	2	collapse	yes
+477	4314	2	collapse	yes
+477	4591	2	collapse	yes
+501	623	2	collapse	not shown
+501	643	2	collapse	not shown
+501	677	2	collapse	not shown
+501	1028	2	collapse	not shown
+501	1048	2	collapse	not shown
+501	1238	2	collapse	not shown
+501	1248	2	collapse	not shown
+501	1251	2	collapse	not shown
+501	1444	2	collapse	not shown
+501	1489	2	collapse	not shown
+501	1931	2	collapse	not shown
+501	2050	2	collapse	not shown
+501	2087	2	collapse	not shown
+501	2134	2	collapse	not shown
+501	2456	2	collapse	not shown
+501	2696	2	collapse	not shown
+501	2743	2	collapse	not shown
+501	3149	2	collapse	not shown
+501	3877	2	collapse	not shown
+501	3890	2	collapse	not shown
+501	3925	2	collapse	not shown
+501	4070	2	collapse	not shown
+501	4080	2	collapse	not shown
+501	4090	2	collapse	not shown
+501	4093	2	collapse	not shown
+501	4155	2	collapse	not shown
+501	4320	2	collapse	not shown
+501	4436	2	collapse	not shown
+501	4473	2	collapse	not shown
+501	4587	2	collapse	not shown
+501	4591	2	collapse	not shown
+501	4606	2	collapse	not shown
+503	836	2	collapse	yes
+503	1249	2	collapse	yes
+503	1635	2	collapse	yes
+503	1848	2	collapse	not shown
+503	2460	2	collapse	not shown
+503	2534	2	collapse	not shown
+503	2940	2	collapse	not shown
+503	3272	2	collapse	yes
+503	3308	2	collapse	yes
+503	3315	2	collapse	yes
+503	3318	2	collapse	yes
+503	3548	2	collapse	not shown
+503	3927	2	collapse	yes
+503	4120	2	collapse	yes
+503	4293	2	collapse	not shown
+503	4314	2	collapse	yes
+503	4436	2	collapse	not shown
+503	4472	2	collapse	yes
+503	4591	2	collapse	not shown
+503	4629	2	collapse	yes
+504	670	2	collapse	not shown
+504	1251	2	collapse	yes
+504	1286	2	collapse	yes
+504	1445	2	collapse	yes
+504	1634	2	collapse	yes
+504	1847	2	collapse	yes
+504	2469	2	collapse	yes
+504	3076	2	collapse	not shown
+504	3318	2	collapse	yes
+504	3519	2	collapse	yes
+504	3521	2	collapse	yes
+504	3555	2	collapse	yes
+504	4269	2	collapse	yes
+504	4314	2	collapse	yes
+504	4436	2	collapse	yes
+504	4591	2	collapse	yes
+510	4436	2	collapse	not shown
+511	3318	2	collapse	yes
+511	3519	2	collapse	yes
+511	4406	2	collapse	yes
+511	4436	2	collapse	yes
+511	4629	2	collapse	yes
+615	1897	2	collapse	yes
+615	2912	2	collapse	not shown
+615	3880	2	collapse	not shown
+615	3952	2	collapse	not shown
+615	4157	2	collapse	not shown
+615	4164	2	collapse	yes
+615	4587	2	collapse	not shown
+616	670	2	collapse	yes
+616	2910	2	collapse	yes
+616	3951	2	collapse	not shown
+616	4157	2	collapse	not shown
+616	4164	2	collapse	yes
+616	4293	2	collapse	not shown
+616	4605	2	collapse	not shown
+616	4658	2	collapse	not shown
+617	3881	2	collapse	not shown
+617	4606	2	collapse	not shown
+619	670	2	collapse	yes
+619	1076	2	collapse	yes
+619	1722	2	collapse	yes
+620	1694	2	collapse	not shown
+620	1721	2	collapse	yes
+620	1897	2	collapse	not shown
+620	2903	2	collapse	yes
+620	2910	2	collapse	yes
+620	4080	2	collapse	yes
+620	4385	2	collapse	not shown
+620	4445	2	collapse	not shown
+622	1286	2	collapse	yes
+622	1313	2	collapse	yes
+622	2910	2	collapse	yes
+622	3961	2	collapse	not shown
+622	4164	2	collapse	yes
+623	870	2	collapse	not shown
+623	879	2	collapse	yes
+623	1076	2	collapse	yes
+623	1286	2	collapse	not shown
+623	1288	2	collapse	not shown
+623	1313	2	collapse	yes
+623	1315	2	collapse	yes
+623	1479	2	collapse	not shown
+623	1518	2	collapse	yes
+623	1526	2	collapse	yes
+623	1885	2	collapse	not shown
+623	2088	2	collapse	not shown
+623	2697	2	collapse	not shown
+623	2710	2	collapse	yes
+623	2744	2	collapse	yes
+623	2910	2	collapse	yes
+623	3345	2	collapse	not shown
+623	3951	2	collapse	not shown
+623	3961	2	collapse	not shown
+623	4157	2	collapse	not shown
+623	4480	2	collapse	not shown
+629	4321	2	collapse	not shown
+629	4636	2	collapse	not shown
+630	1315	2	collapse	yes
+630	1694	2	collapse	not shown
+630	1721	2	collapse	yes
+630	2912	2	collapse	not shown
+630	3115	2	collapse	not shown
+630	3345	2	collapse	not shown
+630	4157	2	collapse	not shown
+632	1083	2	collapse	not shown
+632	3345	2	collapse	not shown
+632	4084	2	collapse	not shown
+633	713	2	collapse	yes
+633	872	2	collapse	yes
+633	882	2	collapse	yes
+633	1478	2	collapse	not shown
+633	2087	2	collapse	not shown
+633	2127	2	collapse	not shown
+633	2937	2	collapse	not shown
+633	3346	2	collapse	not shown
+633	3952	2	collapse	yes
+639	1076	2	collapse	yes
+639	4293	2	collapse	not shown
+640	670	2	collapse	not shown
+640	680	2	collapse	not shown
+640	706	2	collapse	yes
+640	707	2	collapse	yes
+640	1286	2	collapse	yes
+640	1315	2	collapse	yes
+640	1488	2	collapse	not shown
+640	1684	2	collapse	not shown
+640	1694	2	collapse	not shown
+640	1894	2	collapse	not shown
+640	2293	2	collapse	not shown
+640	2303	2	collapse	not shown
+640	2743	2	collapse	not shown
+640	2902	2	collapse	not shown
+640	2937	2	collapse	yes
+640	2947	2	collapse	not shown
+640	3112	2	collapse	not shown
+640	3152	2	collapse	not shown
+640	3346	2	collapse	not shown
+640	3887	2	collapse	not shown
+640	4083	2	collapse	not shown
+640	4093	2	collapse	not shown
+640	4165	2	collapse	not shown
+640	4445	2	collapse	not shown
+642	1076	2	collapse	yes
+642	3961	2	collapse	not shown
+643	1286	2	collapse	yes
+643	1315	2	collapse	yes
+643	1322	2	collapse	yes
+643	1482	2	collapse	not shown
+643	2091	2	collapse	yes
+643	2098	2	collapse	not shown
+643	2700	2	collapse	not shown
+643	2709	2	collapse	not shown
+643	2910	2	collapse	yes
+643	3345	2	collapse	not shown
+643	3352	2	collapse	not shown
+643	3961	2	collapse	not shown
+667	670	2	collapse	yes
+667	677	2	collapse	yes
+667	1046	2	collapse	not shown
+667	1313	2	collapse	yes
+667	1435	2	collapse	yes
+667	1445	2	collapse	yes
+667	1482	2	collapse	yes
+667	1858	2	collapse	yes
+667	1931	2	collapse	yes
+667	2125	2	collapse	yes
+667	2134	2	collapse	yes
+667	2531	2	collapse	yes
+667	2937	2	collapse	yes
+667	3316	2	collapse	yes
+667	3925	2	collapse	yes
+667	3927	2	collapse	yes
+667	3961	2	collapse	yes
+667	4155	2	collapse	yes
+667	4406	2	collapse	not shown
+667	4436	2	collapse	not shown
+667	4472	2	collapse	yes
+667	4606	2	collapse	yes
+669	670	2	collapse	yes
+669	1076	2	collapse	not shown
+669	1489	2	collapse	not shown
+669	1516	2	collapse	yes
+669	1922	2	collapse	not shown
+669	2294	2	collapse	not shown
+669	2937	2	collapse	not shown
+669	3318	2	collapse	yes
+669	4436	2	collapse	not shown
+670	870	2	collapse	yes
+670	917	2	collapse	not shown
+670	1023	2	collapse	yes
+670	1039	2	collapse	yes
+670	1045	2	collapse	not shown
+670	1046	2	collapse	not shown
+670	1048	2	collapse	not shown
+670	1049	2	collapse	not shown
+670	1075	2	collapse	not shown
+670	1076	2	collapse	not shown
+670	1109	2	collapse	yes
+670	1110	2	collapse	not shown
+670	1113	2	collapse	not shown
+670	1239	2	collapse	yes
+670	1241	2	collapse	yes
+670	1248	2	collapse	yes
+670	1249	2	collapse	yes
+670	1251	2	collapse	yes
+670	1322	2	collapse	yes
+670	1428	2	collapse	yes
+670	1478	2	collapse	yes
+670	1489	2	collapse	not shown
+670	1516	2	collapse	yes
+670	1526	2	collapse	not shown
+670	1635	2	collapse	yes
+670	1637	2	collapse	yes
+670	1685	2	collapse	yes
+670	1691	2	collapse	not shown
+670	1694	2	collapse	yes
+670	1840	2	collapse	not shown
+670	1847	2	collapse	not shown
+670	1848	2	collapse	not shown
+670	1922	2	collapse	not shown
+670	1925	2	collapse	not shown
+670	2041	2	collapse	yes
+670	2050	2	collapse	yes
+670	2053	2	collapse	not shown
+670	2091	2	collapse	yes
+670	2098	2	collapse	not shown
+670	2127	2	collapse	yes
+670	2134	2	collapse	yes
+670	2246	2	collapse	yes
+670	2247	2	collapse	yes
+670	2256	2	collapse	not shown
+670	2266	2	collapse	not shown
+670	2293	2	collapse	yes
+670	2328	2	collapse	not shown
+670	2330	2	collapse	not shown
+670	2457	2	collapse	not shown
+670	2533	2	collapse	not shown
+670	2534	2	collapse	not shown
+670	2541	2	collapse	not shown
+670	2672	2	collapse	yes
+670	2696	2	collapse	yes
+670	2697	2	collapse	yes
+670	2743	2	collapse	not shown
+670	2744	2	collapse	not shown
+670	2856	2	collapse	not shown
+670	2863	2	collapse	not shown
+670	2875	2	collapse	yes
+670	2900	2	collapse	yes
+670	2912	2	collapse	yes
+670	2939	2	collapse	not shown
+670	2946	2	collapse	yes
+670	3105	2	collapse	yes
+670	3139	2	collapse	yes
+670	3149	2	collapse	yes
+670	3256	2	collapse	yes
+670	3262	2	collapse	yes
+670	3269	2	collapse	yes
+670	3278	2	collapse	yes
+670	3279	2	collapse	not shown
+670	3308	2	collapse	yes
+670	3309	2	collapse	yes
+670	3315	2	collapse	yes
+670	3318	2	collapse	yes
+670	3346	2	collapse	yes
+670	3353	2	collapse	not shown
+670	3482	2	collapse	not shown
+670	3518	2	collapse	yes
+670	3519	2	collapse	yes
+670	3521	2	collapse	yes
+670	3556	2	collapse	not shown
+670	3714	2	collapse	yes
+670	3752	2	collapse	yes
+670	3867	2	collapse	yes
+670	3887	2	collapse	yes
+670	3888	2	collapse	not shown
+670	3890	2	collapse	yes
+670	3918	2	collapse	yes
+670	3924	2	collapse	not shown
+670	3925	2	collapse	not shown
+670	3928	2	collapse	yes
+670	3952	2	collapse	yes
+670	3961	2	collapse	not shown
+670	3962	2	collapse	not shown
+670	4073	2	collapse	yes
+670	4081	2	collapse	yes
+670	4083	2	collapse	yes
+670	4128	2	collapse	yes
+670	4131	2	collapse	yes
+670	4158	2	collapse	yes
+670	4165	2	collapse	yes
+670	4284	2	collapse	yes
+670	4291	2	collapse	not shown
+670	4314	2	collapse	yes
+670	4406	2	collapse	not shown
+670	4433	2	collapse	yes
+670	4436	2	collapse	not shown
+670	4443	2	collapse	yes
+670	4445	2	collapse	yes
+670	4472	2	collapse	yes
+670	4480	2	collapse	yes
+670	4606	2	collapse	not shown
+670	4636	2	collapse	not shown
+676	1076	2	collapse	not shown
+676	1083	2	collapse	not shown
+676	1286	2	collapse	yes
+676	1435	2	collapse	yes
+676	2257	2	collapse	yes
+676	2294	2	collapse	not shown
+676	2301	2	collapse	not shown
+676	2460	2	collapse	not shown
+676	2504	2	collapse	not shown
+676	3318	2	collapse	yes
+676	3465	2	collapse	yes
+676	4314	2	collapse	yes
+676	4436	2	collapse	not shown
+676	4472	2	collapse	yes
+676	4591	2	collapse	yes
+676	4629	2	collapse	yes
+677	1046	2	collapse	yes
+677	1048	2	collapse	not shown
+677	1238	2	collapse	not shown
+677	1249	2	collapse	yes
+677	1251	2	collapse	not shown
+677	1278	2	collapse	yes
+677	1285	2	collapse	not shown
+677	1428	2	collapse	yes
+677	1445	2	collapse	yes
+677	1478	2	collapse	yes
+677	1488	2	collapse	yes
+677	1515	2	collapse	yes
+677	1634	2	collapse	yes
+677	1635	2	collapse	yes
+677	1684	2	collapse	not shown
+677	1694	2	collapse	yes
+677	1721	2	collapse	yes
+677	1848	2	collapse	not shown
+677	1897	2	collapse	not shown
+677	1922	2	collapse	not shown
+677	1931	2	collapse	yes
+677	2050	2	collapse	yes
+677	2087	2	collapse	yes
+677	2124	2	collapse	yes
+677	2134	2	collapse	yes
+677	2241	2	collapse	not shown
+677	2266	2	collapse	yes
+677	2301	2	collapse	not shown
+677	2337	2	collapse	not shown
+677	2340	2	collapse	yes
+677	2652	2	collapse	yes
+677	2734	2	collapse	yes
+677	2862	2	collapse	yes
+677	2872	2	collapse	yes
+677	2909	2	collapse	yes
+677	2946	2	collapse	yes
+677	2949	2	collapse	yes
+677	3139	2	collapse	yes
+677	3149	2	collapse	yes
+677	3152	2	collapse	yes
+677	3262	2	collapse	yes
+677	3281	2	collapse	not shown
+677	3308	2	collapse	yes
+677	3309	2	collapse	yes
+677	3315	2	collapse	yes
+677	3318	2	collapse	yes
+677	3346	2	collapse	yes
+677	3355	2	collapse	not shown
+677	3521	2	collapse	yes
+677	3714	2	collapse	yes
+677	3725	2	collapse	yes
+677	3877	2	collapse	yes
+677	3890	2	collapse	yes
+677	3918	2	collapse	yes
+677	3925	2	collapse	not shown
+677	4080	2	collapse	yes
+677	4083	2	collapse	yes
+677	4093	2	collapse	not shown
+677	4120	2	collapse	yes
+677	4121	2	collapse	yes
+677	4128	2	collapse	yes
+677	4155	2	collapse	not shown
+677	4158	2	collapse	not shown
+677	4284	2	collapse	yes
+677	4314	2	collapse	yes
+677	4388	2	collapse	yes
+677	4406	2	collapse	not shown
+677	4433	2	collapse	yes
+677	4436	2	collapse	not shown
+677	4445	2	collapse	yes
+677	4469	2	collapse	yes
+677	4473	2	collapse	yes
+677	4599	2	collapse	not shown
+677	4606	2	collapse	yes
+677	4629	2	collapse	yes
+679	1242	2	collapse	not shown
+679	1848	2	collapse	yes
+679	1858	2	collapse	yes
+679	2038	2	collapse	yes
+679	2257	2	collapse	yes
+679	2460	2	collapse	yes
+679	2504	2	collapse	not shown
+679	3262	2	collapse	yes
+679	3308	2	collapse	yes
+679	3318	2	collapse	yes
+679	3548	2	collapse	yes
+679	3927	2	collapse	yes
+679	4120	2	collapse	yes
+679	4436	2	collapse	yes
+679	4472	2	collapse	yes
+679	4629	2	collapse	yes
+680	1286	2	collapse	yes
+680	1851	2	collapse	yes
+680	2912	2	collapse	not shown
+680	4314	2	collapse	yes
+680	4321	2	collapse	yes
+680	4636	2	collapse	yes
+704	1252	2	collapse	yes
+704	1444	2	collapse	yes
+704	1635	2	collapse	yes
+704	1655	2	collapse	yes
+704	1848	2	collapse	yes
+704	1851	2	collapse	yes
+704	1858	2	collapse	yes
+704	1894	2	collapse	yes
+704	2909	2	collapse	yes
+704	3076	2	collapse	not shown
+704	3519	2	collapse	yes
+704	3555	2	collapse	yes
+704	3867	2	collapse	yes
+704	4083	2	collapse	yes
+704	4293	2	collapse	yes
+704	4436	2	collapse	yes
+706	836	2	collapse	yes
+706	843	2	collapse	yes
+706	1049	2	collapse	yes
+706	1249	2	collapse	yes
+706	1252	2	collapse	yes
+706	1635	2	collapse	yes
+706	1848	2	collapse	not shown
+706	2257	2	collapse	not shown
+706	2444	2	collapse	yes
+706	2534	2	collapse	not shown
+706	2734	2	collapse	yes
+706	3259	2	collapse	yes
+706	3308	2	collapse	yes
+706	3315	2	collapse	yes
+706	3318	2	collapse	yes
+706	3345	2	collapse	not shown
+706	3521	2	collapse	yes
+706	3714	2	collapse	yes
+706	4120	2	collapse	yes
+706	4293	2	collapse	not shown
+706	4314	2	collapse	yes
+706	4433	2	collapse	yes
+706	4436	2	collapse	not shown
+707	1076	2	collapse	not shown
+707	1435	2	collapse	yes
+707	2460	2	collapse	not shown
+707	2531	2	collapse	not shown
+707	3069	2	collapse	not shown
+707	3262	2	collapse	yes
+707	3318	2	collapse	yes
+707	3519	2	collapse	yes
+707	4314	2	collapse	yes
+707	4406	2	collapse	not shown
+707	4436	2	collapse	not shown
+713	1086	2	collapse	yes
+713	2044	2	collapse	yes
+713	2937	2	collapse	not shown
+713	3318	2	collapse	yes
+713	3518	2	collapse	yes
+713	3927	2	collapse	yes
+713	3961	2	collapse	not shown
+713	4436	2	collapse	yes
+716	4436	2	collapse	not shown
+818	2709	2	collapse	not shown
+818	2736	2	collapse	not shown
+818	3106	2	collapse	not shown
+818	3961	2	collapse	not shown
+818	3962	2	collapse	not shown
+818	4165	2	collapse	not shown
+818	4658	2	collapse	not shown
+819	1076	2	collapse	yes
+819	1286	2	collapse	yes
+819	3352	2	collapse	not shown
+819	4658	2	collapse	not shown
+822	4157	2	collapse	not shown
+822	4321	2	collapse	not shown
+822	4605	2	collapse	not shown
+822	4636	2	collapse	not shown
+822	4658	2	collapse	not shown
+825	1482	2	collapse	not shown
+825	2125	2	collapse	not shown
+825	4443	2	collapse	not shown
+826	1478	2	collapse	not shown
+826	2493	2	collapse	not shown
+826	2497	2	collapse	yes
+826	2530	2	collapse	not shown
+826	2543	2	collapse	not shown
+826	2912	2	collapse	not shown
+826	2937	2	collapse	not shown
+826	3106	2	collapse	not shown
+826	3115	2	collapse	not shown
+832	1076	2	collapse	yes
+832	3352	2	collapse	not shown
+832	4605	2	collapse	not shown
+833	1489	2	collapse	not shown
+833	1516	2	collapse	yes
+833	1685	2	collapse	not shown
+833	1922	2	collapse	not shown
+833	2087	2	collapse	not shown
+833	2091	2	collapse	yes
+833	2098	2	collapse	not shown
+833	2127	2	collapse	not shown
+833	4155	2	collapse	not shown
+833	4291	2	collapse	not shown
+836	1076	2	collapse	yes
+836	1112	2	collapse	yes
+836	1278	2	collapse	yes
+836	1286	2	collapse	yes
+836	1315	2	collapse	yes
+836	1721	2	collapse	yes
+836	2293	2	collapse	not shown
+836	2294	2	collapse	yes
+836	2300	2	collapse	not shown
+836	2497	2	collapse	yes
+836	2503	2	collapse	not shown
+836	2543	2	collapse	not shown
+836	2696	2	collapse	not shown
+836	3149	2	collapse	not shown
+836	3152	2	collapse	not shown
+836	4157	2	collapse	not shown
+842	2910	2	collapse	yes
+843	1076	2	collapse	yes
+843	1086	2	collapse	yes
+843	1112	2	collapse	yes
+843	1286	2	collapse	yes
+843	1315	2	collapse	yes
+843	1887	2	collapse	not shown
+843	2087	2	collapse	not shown
+843	2290	2	collapse	not shown
+843	2300	2	collapse	not shown
+843	2503	2	collapse	not shown
+843	2696	2	collapse	not shown
+843	2949	2	collapse	not shown
+843	3345	2	collapse	not shown
+843	4157	2	collapse	not shown
+845	1076	2	collapse	yes
+845	2294	2	collapse	yes
+845	2937	2	collapse	yes
+845	3961	2	collapse	not shown
+870	1048	2	collapse	yes
+870	1249	2	collapse	yes
+870	1313	2	collapse	yes
+870	1482	2	collapse	yes
+870	2125	2	collapse	yes
+870	2294	2	collapse	yes
+870	2531	2	collapse	yes
+870	2937	2	collapse	yes
+870	2946	2	collapse	not shown
+870	3149	2	collapse	not shown
+870	3316	2	collapse	yes
+870	3925	2	collapse	yes
+870	4155	2	collapse	yes
+870	4436	2	collapse	not shown
+870	4591	2	collapse	not shown
+872	1039	2	collapse	yes
+872	1242	2	collapse	yes
+872	1286	2	collapse	yes
+872	2460	2	collapse	yes
+872	2504	2	collapse	not shown
+872	3318	2	collapse	yes
+872	3345	2	collapse	yes
+872	3548	2	collapse	yes
+872	4629	2	collapse	yes
+873	2866	2	collapse	yes
+873	2910	2	collapse	yes
+873	4636	2	collapse	yes
+879	1083	2	collapse	not shown
+879	3345	2	collapse	not shown
+879	4436	2	collapse	not shown
+879	4591	2	collapse	yes
+882	1086	2	collapse	yes
+882	1242	2	collapse	yes
+882	1279	2	collapse	yes
+882	1435	2	collapse	yes
+882	1482	2	collapse	yes
+882	1638	2	collapse	yes
+882	1682	2	collapse	yes
+882	1722	2	collapse	yes
+882	1885	2	collapse	yes
+882	2041	2	collapse	yes
+882	2125	2	collapse	yes
+882	2497	2	collapse	yes
+882	2504	2	collapse	not shown
+882	3318	2	collapse	yes
+882	3475	2	collapse	yes
+882	3521	2	collapse	yes
+882	3881	2	collapse	yes
+882	4120	2	collapse	yes
+882	4314	2	collapse	yes
+882	4436	2	collapse	not shown
+882	4629	2	collapse	yes
+882	4636	2	collapse	not shown
+883	1634	2	collapse	yes
+883	2243	2	collapse	yes
+883	2456	2	collapse	yes
+883	2469	2	collapse	yes
+883	2937	2	collapse	not shown
+883	2946	2	collapse	yes
+883	3255	2	collapse	yes
+883	3318	2	collapse	yes
+883	3521	2	collapse	yes
+883	4436	2	collapse	yes
+906	1076	2	collapse	yes
+906	1242	2	collapse	yes
+906	1435	2	collapse	yes
+906	1638	2	collapse	yes
+906	2460	2	collapse	not shown
+906	3318	2	collapse	yes
+906	3521	2	collapse	yes
+906	4293	2	collapse	yes
+906	4436	2	collapse	not shown
+907	1046	2	collapse	yes
+907	1048	2	collapse	not shown
+907	1315	2	collapse	not shown
+907	1428	2	collapse	yes
+907	1451	2	collapse	yes
+907	1488	2	collapse	yes
+907	1634	2	collapse	yes
+907	1645	2	collapse	yes
+907	1657	2	collapse	yes
+907	1682	2	collapse	yes
+907	1694	2	collapse	yes
+907	1860	2	collapse	yes
+907	1885	2	collapse	yes
+907	1887	2	collapse	yes
+907	1931	2	collapse	not shown
+907	2041	2	collapse	yes
+907	2043	2	collapse	yes
+907	2125	2	collapse	not shown
+907	2531	2	collapse	yes
+907	2949	2	collapse	not shown
+907	3152	2	collapse	not shown
+907	3318	2	collapse	yes
+907	3461	2	collapse	yes
+907	3465	2	collapse	yes
+907	3519	2	collapse	yes
+907	3521	2	collapse	yes
+907	3890	2	collapse	not shown
+907	3925	2	collapse	not shown
+907	4093	2	collapse	not shown
+907	4120	2	collapse	yes
+907	4128	2	collapse	yes
+907	4155	2	collapse	not shown
+907	4284	2	collapse	yes
+907	4291	2	collapse	yes
+907	4314	2	collapse	yes
+907	4321	2	collapse	not shown
+907	4399	2	collapse	not shown
+907	4436	2	collapse	not shown
+907	4443	2	collapse	not shown
+907	4598	2	collapse	yes
+907	4606	2	collapse	yes
+907	4629	2	collapse	yes
+907	4636	2	collapse	not shown
+917	1251	2	collapse	yes
+917	1638	2	collapse	yes
+917	2243	2	collapse	yes
+917	2266	2	collapse	yes
+917	2456	2	collapse	yes
+917	2469	2	collapse	yes
+917	2946	2	collapse	yes
+917	3076	2	collapse	not shown
+917	3149	2	collapse	yes
+917	3519	2	collapse	yes
+917	3555	2	collapse	yes
+917	4293	2	collapse	yes
+917	4436	2	collapse	yes
+917	4591	2	collapse	yes
+1021	1721	2	collapse	yes
+1021	2540	2	collapse	not shown
+1021	2743	2	collapse	not shown
+1021	3115	2	collapse	not shown
+1021	3142	2	collapse	not shown
+1021	4083	2	collapse	not shown
+1021	4157	2	collapse	not shown
+1021	4606	2	collapse	not shown
+1022	1885	2	collapse	not shown
+1022	2710	2	collapse	yes
+1022	2744	2	collapse	yes
+1022	3106	2	collapse	not shown
+1022	3143	2	collapse	yes
+1022	4290	2	collapse	not shown
+1022	4658	2	collapse	not shown
+1023	1279	2	collapse	yes
+1023	2531	2	collapse	yes
+1023	2700	2	collapse	yes
+1023	2743	2	collapse	not shown
+1023	3546	2	collapse	yes
+1023	3555	2	collapse	not shown
+1023	4080	2	collapse	yes
+1023	4155	2	collapse	yes
+1023	4406	2	collapse	yes
+1023	4587	2	collapse	not shown
+1025	3272	2	collapse	not shown
+1025	4605	2	collapse	not shown
+1026	1694	2	collapse	not shown
+1026	2127	2	collapse	not shown
+1026	2504	2	collapse	not shown
+1026	2709	2	collapse	not shown
+1026	2736	2	collapse	not shown
+1026	3142	2	collapse	not shown
+1026	3279	2	collapse	not shown
+1026	4157	2	collapse	not shown
+1026	4406	2	collapse	not shown
+1026	4606	2	collapse	not shown
+1028	1516	2	collapse	yes
+1028	2125	2	collapse	not shown
+1028	2294	2	collapse	yes
+1028	3352	2	collapse	yes
+1028	3555	2	collapse	not shown
+1029	1488	2	collapse	not shown
+1029	2493	2	collapse	not shown
+1029	2506	2	collapse	not shown
+1029	3115	2	collapse	not shown
+1029	3546	2	collapse	not shown
+1029	4406	2	collapse	not shown
+1029	4445	2	collapse	not shown
+1029	4605	2	collapse	not shown
+1029	4606	2	collapse	not shown
+1035	3345	2	collapse	not shown
+1035	3352	2	collapse	yes
+1035	4290	2	collapse	not shown
+1035	4605	2	collapse	not shown
+1036	1076	2	collapse	yes
+1036	1286	2	collapse	yes
+1036	1315	2	collapse	yes
+1036	1694	2	collapse	not shown
+1036	2125	2	collapse	not shown
+1036	4445	2	collapse	not shown
+1038	3140	2	collapse	yes
+1039	1085	2	collapse	yes
+1039	1278	2	collapse	yes
+1039	2127	2	collapse	not shown
+1039	2303	2	collapse	not shown
+1039	2340	2	collapse	not shown
+1039	2937	2	collapse	not shown
+1039	3140	2	collapse	yes
+1039	3952	2	collapse	not shown
+1045	3555	2	collapse	not shown
+1046	1112	2	collapse	yes
+1046	1286	2	collapse	yes
+1046	1322	2	collapse	yes
+1046	1478	2	collapse	not shown
+1046	1488	2	collapse	not shown
+1046	2087	2	collapse	not shown
+1046	2540	2	collapse	not shown
+1046	3546	2	collapse	yes
+1046	3880	2	collapse	not shown
+1046	4155	2	collapse	yes
+1046	4445	2	collapse	not shown
+1048	1479	2	collapse	not shown
+1048	1682	2	collapse	not shown
+1048	2088	2	collapse	not shown
+1048	2125	2	collapse	not shown
+1048	2294	2	collapse	not shown
+1048	2700	2	collapse	yes
+1048	2710	2	collapse	yes
+1048	2744	2	collapse	yes
+1048	3143	2	collapse	yes
+1048	3475	2	collapse	not shown
+1048	3555	2	collapse	not shown
+1048	3558	2	collapse	not shown
+1048	4157	2	collapse	not shown
+1048	4164	2	collapse	not shown
+1049	1489	2	collapse	not shown
+1049	2125	2	collapse	not shown
+1049	2127	2	collapse	not shown
+1049	2736	2	collapse	not shown
+1049	2743	2	collapse	not shown
+1049	3546	2	collapse	not shown
+1049	3555	2	collapse	not shown
+1075	1076	2	collapse	yes
+1075	1922	2	collapse	not shown
+1075	2294	2	collapse	yes
+1075	2937	2	collapse	not shown
+1075	3262	2	collapse	yes
+1075	3318	2	collapse	yes
+1075	3521	2	collapse	yes
+1075	4314	2	collapse	yes
+1075	4436	2	collapse	not shown
+1076	1109	2	collapse	yes
+1076	1238	2	collapse	yes
+1076	1239	2	collapse	yes
+1076	1242	2	collapse	yes
+1076	1248	2	collapse	yes
+1076	1249	2	collapse	yes
+1076	1285	2	collapse	not shown
+1076	1322	2	collapse	yes
+1076	1444	2	collapse	yes
+1076	1445	2	collapse	yes
+1076	1489	2	collapse	not shown
+1076	1684	2	collapse	not shown
+1076	1685	2	collapse	not shown
+1076	1728	2	collapse	yes
+1076	1848	2	collapse	not shown
+1076	1887	2	collapse	yes
+1076	1921	2	collapse	yes
+1076	1922	2	collapse	yes
+1076	2087	2	collapse	yes
+1076	2091	2	collapse	yes
+1076	2098	2	collapse	not shown
+1076	2127	2	collapse	yes
+1076	2134	2	collapse	yes
+1076	2241	2	collapse	not shown
+1076	2257	2	collapse	not shown
+1076	2530	2	collapse	yes
+1076	2697	2	collapse	yes
+1076	2700	2	collapse	yes
+1076	2900	2	collapse	yes
+1076	2940	2	collapse	not shown
+1076	3105	2	collapse	yes
+1076	3140	2	collapse	yes
+1076	3318	2	collapse	yes
+1076	3461	2	collapse	yes
+1076	3462	2	collapse	yes
+1076	3465	2	collapse	yes
+1076	3481	2	collapse	yes
+1076	3519	2	collapse	yes
+1076	3556	2	collapse	not shown
+1076	3662	2	collapse	yes
+1076	3665	2	collapse	yes
+1076	3677	2	collapse	yes
+1076	3684	2	collapse	yes
+1076	3925	2	collapse	yes
+1076	3962	2	collapse	yes
+1076	4080	2	collapse	yes
+1076	4081	2	collapse	yes
+1076	4093	2	collapse	yes
+1076	4155	2	collapse	yes
+1076	4158	2	collapse	yes
+1076	4270	2	collapse	yes
+1076	4406	2	collapse	not shown
+1076	4436	2	collapse	not shown
+1076	4587	2	collapse	yes
+1076	4590	2	collapse	yes
+1076	4591	2	collapse	yes
+1076	4606	2	collapse	yes
+1076	4629	2	collapse	yes
+1082	1445	2	collapse	yes
+1082	1638	2	collapse	yes
+1082	2257	2	collapse	not shown
+1082	2294	2	collapse	not shown
+1082	2301	2	collapse	not shown
+1082	2460	2	collapse	yes
+1082	3262	2	collapse	yes
+1082	3318	2	collapse	yes
+1082	4276	2	collapse	not shown
+1082	4314	2	collapse	yes
+1082	4436	2	collapse	not shown
+1082	4591	2	collapse	not shown
+1082	4629	2	collapse	yes
+1083	1248	2	collapse	yes
+1083	1251	2	collapse	yes
+1083	1252	2	collapse	not shown
+1083	1278	2	collapse	not shown
+1083	1285	2	collapse	not shown
+1083	1288	2	collapse	not shown
+1083	1634	2	collapse	yes
+1083	1684	2	collapse	not shown
+1083	1721	2	collapse	not shown
+1083	2054	2	collapse	not shown
+1083	2061	2	collapse	not shown
+1083	2241	2	collapse	not shown
+1083	2503	2	collapse	not shown
+1083	2660	2	collapse	not shown
+1083	2670	2	collapse	not shown
+1083	2853	2	collapse	not shown
+1083	2873	2	collapse	not shown
+1083	3056	2	collapse	not shown
+1083	3068	2	collapse	not shown
+1083	3113	2	collapse	not shown
+1083	3139	2	collapse	yes
+1083	3149	2	collapse	not shown
+1083	3152	2	collapse	not shown
+1083	3318	2	collapse	yes
+1083	3465	2	collapse	yes
+1083	3474	2	collapse	not shown
+1083	3519	2	collapse	yes
+1083	4071	2	collapse	not shown
+1083	4284	2	collapse	yes
+1083	4388	2	collapse	not shown
+1083	4389	2	collapse	yes
+1083	4406	2	collapse	not shown
+1083	4469	2	collapse	not shown
+1083	4629	2	collapse	yes
+1085	1242	2	collapse	yes
+1085	1249	2	collapse	yes
+1085	1286	2	collapse	yes
+1085	1635	2	collapse	yes
+1085	1848	2	collapse	not shown
+1085	2460	2	collapse	yes
+1085	3259	2	collapse	yes
+1085	3308	2	collapse	yes
+1085	3345	2	collapse	not shown
+1085	3462	2	collapse	yes
+1085	3521	2	collapse	yes
+1085	4120	2	collapse	yes
+1085	4314	2	collapse	yes
+1085	4436	2	collapse	not shown
+1086	1249	2	collapse	yes
+1086	1288	2	collapse	yes
+1086	1445	2	collapse	yes
+1086	1634	2	collapse	yes
+1086	2937	2	collapse	not shown
+1086	3316	2	collapse	yes
+1086	3318	2	collapse	yes
+1086	3461	2	collapse	yes
+1086	3465	2	collapse	yes
+1086	3519	2	collapse	yes
+1086	4406	2	collapse	yes
+1086	4658	2	collapse	yes
+1109	1242	2	collapse	not shown
+1109	2460	2	collapse	yes
+1109	2866	2	collapse	yes
+1109	3262	2	collapse	yes
+1109	3318	2	collapse	yes
+1109	3465	2	collapse	yes
+1109	3555	2	collapse	yes
+1109	4314	2	collapse	yes
+1109	4436	2	collapse	not shown
+1110	1229	2	collapse	yes
+1110	1315	2	collapse	yes
+1110	1634	2	collapse	yes
+1110	1684	2	collapse	yes
+1110	2254	2	collapse	yes
+1110	2264	2	collapse	yes
+1110	2293	2	collapse	yes
+1110	2736	2	collapse	yes
+1110	2743	2	collapse	yes
+1110	3076	2	collapse	not shown
+1110	3112	2	collapse	yes
+1110	4120	2	collapse	yes
+1110	4121	2	collapse	yes
+1110	4599	2	collapse	yes
+1112	1249	2	collapse	yes
+1112	1252	2	collapse	yes
+1112	1313	2	collapse	not shown
+1112	1435	2	collapse	yes
+1112	1635	2	collapse	yes
+1112	1645	2	collapse	yes
+1112	1655	2	collapse	not shown
+1112	1841	2	collapse	yes
+1112	1848	2	collapse	not shown
+1112	1851	2	collapse	yes
+1112	1858	2	collapse	yes
+1112	2054	2	collapse	yes
+1112	2244	2	collapse	not shown
+1112	2247	2	collapse	yes
+1112	2254	2	collapse	yes
+1112	2444	2	collapse	yes
+1112	2447	2	collapse	yes
+1112	2467	2	collapse	yes
+1112	2647	2	collapse	yes
+1112	2660	2	collapse	yes
+1112	2853	2	collapse	not shown
+1112	2873	2	collapse	yes
+1112	2940	2	collapse	not shown
+1112	3056	2	collapse	yes
+1112	3069	2	collapse	not shown
+1112	3259	2	collapse	yes
+1112	3262	2	collapse	yes
+1112	3272	2	collapse	yes
+1112	3308	2	collapse	yes
+1112	3318	2	collapse	yes
+1112	3462	2	collapse	yes
+1112	3465	2	collapse	yes
+1112	3714	2	collapse	yes
+1112	3865	2	collapse	not shown
+1112	3927	2	collapse	yes
+1112	4071	2	collapse	yes
+1112	4157	2	collapse	not shown
+1112	4314	2	collapse	yes
+1112	4436	2	collapse	not shown
+1112	4472	2	collapse	yes
+1112	4591	2	collapse	not shown
+1112	4598	2	collapse	yes
+1113	1242	2	collapse	yes
+1113	1313	2	collapse	not shown
+1113	1634	2	collapse	yes
+1113	1638	2	collapse	yes
+1113	1694	2	collapse	yes
+1113	2257	2	collapse	not shown
+1113	2294	2	collapse	not shown
+1113	2866	2	collapse	not shown
+1113	2937	2	collapse	not shown
+1113	3069	2	collapse	not shown
+1113	3262	2	collapse	yes
+1113	3309	2	collapse	yes
+1113	3316	2	collapse	yes
+1113	3318	2	collapse	yes
+1113	3465	2	collapse	yes
+1113	3519	2	collapse	yes
+1113	4284	2	collapse	yes
+1113	4406	2	collapse	not shown
+1113	4436	2	collapse	not shown
+1119	3315	2	collapse	yes
+1119	3521	2	collapse	yes
+1119	3714	2	collapse	yes
+1119	4314	2	collapse	yes
+1119	4433	2	collapse	yes
+1119	4436	2	collapse	not shown
+1119	4629	2	collapse	yes
+1224	1721	2	collapse	yes
+1224	2709	2	collapse	not shown
+1225	3352	2	collapse	yes
+1228	2710	2	collapse	yes
+1228	2744	2	collapse	yes
+1228	3951	2	collapse	not shown
+1229	1931	2	collapse	not shown
+1229	2087	2	collapse	not shown
+1229	2709	2	collapse	not shown
+1229	2736	2	collapse	not shown
+1229	3954	2	collapse	yes
+1229	4155	2	collapse	yes
+1229	4291	2	collapse	yes
+1229	4445	2	collapse	not shown
+1232	2910	2	collapse	not shown
+1232	3113	2	collapse	not shown
+1232	4406	2	collapse	not shown
+1238	1313	2	collapse	yes
+1238	3558	2	collapse	not shown
+1238	3951	2	collapse	not shown
+1238	4290	2	collapse	not shown
+1239	1482	2	collapse	yes
+1239	1694	2	collapse	not shown
+1239	2125	2	collapse	yes
+1239	2127	2	collapse	not shown
+1239	2294	2	collapse	yes
+1239	2497	2	collapse	yes
+1239	2736	2	collapse	not shown
+1239	2912	2	collapse	not shown
+1239	2937	2	collapse	yes
+1239	3113	2	collapse	yes
+1239	3546	2	collapse	not shown
+1239	3890	2	collapse	not shown
+1239	4406	2	collapse	not shown
+1239	4445	2	collapse	not shown
+1241	1482	2	collapse	not shown
+1241	2125	2	collapse	not shown
+1241	2937	2	collapse	not shown
+1242	1684	2	collapse	not shown
+1242	1694	2	collapse	not shown
+1242	1721	2	collapse	yes
+1242	1887	2	collapse	not shown
+1242	2124	2	collapse	not shown
+1242	2127	2	collapse	not shown
+1242	2340	2	collapse	not shown
+1242	2937	2	collapse	not shown
+1242	3346	2	collapse	not shown
+1242	3546	2	collapse	not shown
+1242	3880	2	collapse	not shown
+1242	3890	2	collapse	not shown
+1242	3961	2	collapse	yes
+1242	4406	2	collapse	yes
+1242	4445	2	collapse	not shown
+1242	4658	2	collapse	yes
+1248	2937	2	collapse	yes
+1248	3961	2	collapse	not shown
+1249	1482	2	collapse	not shown
+1249	1488	2	collapse	not shown
+1249	1682	2	collapse	not shown
+1249	1694	2	collapse	not shown
+1249	1885	2	collapse	not shown
+1249	1887	2	collapse	not shown
+1249	1897	2	collapse	yes
+1249	2087	2	collapse	not shown
+1249	2533	2	collapse	not shown
+1249	2912	2	collapse	not shown
+1249	3346	2	collapse	not shown
+1249	3952	2	collapse	not shown
+1249	4321	2	collapse	not shown
+1249	4406	2	collapse	not shown
+1251	1479	2	collapse	not shown
+1251	1482	2	collapse	not shown
+1251	1885	2	collapse	not shown
+1251	2301	2	collapse	not shown
+1251	2710	2	collapse	yes
+1251	2910	2	collapse	yes
+1251	2937	2	collapse	not shown
+1251	3345	2	collapse	not shown
+1251	3352	2	collapse	not shown
+1251	3961	2	collapse	not shown
+1252	1694	2	collapse	not shown
+1252	1897	2	collapse	not shown
+1252	2091	2	collapse	yes
+1252	2098	2	collapse	not shown
+1252	2330	2	collapse	not shown
+1252	2533	2	collapse	not shown
+1252	2910	2	collapse	not shown
+1252	3345	2	collapse	not shown
+1252	3352	2	collapse	not shown
+1252	3961	2	collapse	not shown
+1276	2328	2	collapse	yes
+1276	4284	2	collapse	yes
+1278	1435	2	collapse	not shown
+1278	1445	2	collapse	yes
+1278	2460	2	collapse	yes
+1278	3345	2	collapse	not shown
+1278	4436	2	collapse	not shown
+1278	4472	2	collapse	yes
+1279	1445	2	collapse	yes
+1279	1684	2	collapse	yes
+1279	2041	2	collapse	yes
+1279	2127	2	collapse	yes
+1279	2291	2	collapse	yes
+1279	2937	2	collapse	not shown
+1279	3318	2	collapse	yes
+1279	3346	2	collapse	yes
+1279	3961	2	collapse	yes
+1285	1435	2	collapse	yes
+1285	2257	2	collapse	not shown
+1285	2301	2	collapse	not shown
+1285	2460	2	collapse	not shown
+1285	3262	2	collapse	yes
+1285	3318	2	collapse	yes
+1285	4436	2	collapse	not shown
+1286	1445	2	collapse	yes
+1286	1635	2	collapse	yes
+1286	1637	2	collapse	not shown
+1286	1638	2	collapse	not shown
+1286	1655	2	collapse	not shown
+1286	1684	2	collapse	not shown
+1286	1694	2	collapse	yes
+1286	1721	2	collapse	yes
+1286	1848	2	collapse	not shown
+1286	1887	2	collapse	yes
+1286	1931	2	collapse	yes
+1286	2241	2	collapse	not shown
+1286	2244	2	collapse	not shown
+1286	2266	2	collapse	not shown
+1286	2447	2	collapse	not shown
+1286	2853	2	collapse	not shown
+1286	2910	2	collapse	not shown
+1286	3262	2	collapse	yes
+1286	3309	2	collapse	yes
+1286	3315	2	collapse	yes
+1286	3318	2	collapse	yes
+1286	3346	2	collapse	yes
+1286	3462	2	collapse	yes
+1286	3546	2	collapse	yes
+1286	3918	2	collapse	yes
+1286	3925	2	collapse	yes
+1286	4155	2	collapse	yes
+1286	4158	2	collapse	yes
+1286	4276	2	collapse	not shown
+1286	4284	2	collapse	yes
+1286	4291	2	collapse	yes
+1286	4436	2	collapse	not shown
+1288	1289	2	collapse	yes
+1288	1429	2	collapse	yes
+1288	1435	2	collapse	not shown
+1288	1445	2	collapse	yes
+1288	1638	2	collapse	yes
+1288	1645	2	collapse	yes
+1288	1685	2	collapse	not shown
+1288	2041	2	collapse	yes
+1288	2098	2	collapse	not shown
+1288	2241	2	collapse	not shown
+1288	2497	2	collapse	yes
+1288	3140	2	collapse	yes
+1288	3256	2	collapse	yes
+1288	3262	2	collapse	yes
+1288	3315	2	collapse	yes
+1288	3318	2	collapse	yes
+1288	3465	2	collapse	yes
+1288	3518	2	collapse	yes
+1288	3521	2	collapse	yes
+1288	3555	2	collapse	not shown
+1288	3714	2	collapse	yes
+1288	3924	2	collapse	not shown
+1288	4314	2	collapse	yes
+1288	4433	2	collapse	yes
+1288	4436	2	collapse	not shown
+1289	3318	2	collapse	yes
+1289	3519	2	collapse	yes
+1312	1655	2	collapse	not shown
+1312	2264	2	collapse	not shown
+1312	2301	2	collapse	not shown
+1312	2504	2	collapse	not shown
+1312	2531	2	collapse	not shown
+1312	2910	2	collapse	not shown
+1312	3113	2	collapse	not shown
+1312	3318	2	collapse	yes
+1312	4436	2	collapse	not shown
+1313	1489	2	collapse	yes
+1313	1516	2	collapse	yes
+1313	1635	2	collapse	yes
+1313	1638	2	collapse	yes
+1313	1645	2	collapse	yes
+1313	1684	2	collapse	not shown
+1313	1685	2	collapse	not shown
+1313	1694	2	collapse	yes
+1313	1848	2	collapse	not shown
+1313	1922	2	collapse	not shown
+1313	2053	2	collapse	not shown
+1313	2127	2	collapse	yes
+1313	2293	2	collapse	yes
+1313	2447	2	collapse	not shown
+1313	2457	2	collapse	yes
+1313	2459	2	collapse	yes
+1313	2466	2	collapse	yes
+1313	2469	2	collapse	not shown
+1313	2534	2	collapse	not shown
+1313	2672	2	collapse	yes
+1313	2697	2	collapse	yes
+1313	2736	2	collapse	yes
+1313	2853	2	collapse	not shown
+1313	2863	2	collapse	not shown
+1313	3112	2	collapse	yes
+1313	3140	2	collapse	yes
+1313	3269	2	collapse	yes
+1313	3308	2	collapse	yes
+1313	3318	2	collapse	yes
+1313	3465	2	collapse	yes
+1313	3518	2	collapse	yes
+1313	3519	2	collapse	yes
+1313	3555	2	collapse	not shown
+1313	3924	2	collapse	not shown
+1313	3925	2	collapse	yes
+1313	4128	2	collapse	yes
+1313	4314	2	collapse	yes
+1313	4406	2	collapse	not shown
+1313	4436	2	collapse	not shown
+1313	4606	2	collapse	yes
+1315	1429	2	collapse	yes
+1315	1445	2	collapse	yes
+1315	1635	2	collapse	yes
+1315	1638	2	collapse	yes
+1315	1655	2	collapse	not shown
+1315	1848	2	collapse	not shown
+1315	1858	2	collapse	yes
+1315	2244	2	collapse	not shown
+1315	2447	2	collapse	not shown
+1315	2531	2	collapse	not shown
+1315	2534	2	collapse	not shown
+1315	2853	2	collapse	yes
+1315	2866	2	collapse	not shown
+1315	2873	2	collapse	yes
+1315	3259	2	collapse	yes
+1315	3308	2	collapse	yes
+1315	3315	2	collapse	yes
+1315	3318	2	collapse	yes
+1315	3462	2	collapse	yes
+1315	3521	2	collapse	yes
+1315	3714	2	collapse	yes
+1315	3954	2	collapse	not shown
+1315	4314	2	collapse	yes
+1315	4433	2	collapse	yes
+1315	4436	2	collapse	not shown
+1322	2328	2	collapse	yes
+1322	2460	2	collapse	yes
+1322	2937	2	collapse	yes
+1322	3318	2	collapse	yes
+1322	3465	2	collapse	yes
+1322	3924	2	collapse	yes
+1322	3961	2	collapse	yes
+1322	4436	2	collapse	yes
+1322	4591	2	collapse	yes
+1427	1488	2	collapse	not shown
+1427	1685	2	collapse	not shown
+1427	1922	2	collapse	not shown
+1427	2300	2	collapse	not shown
+1427	2303	2	collapse	not shown
+1427	2506	2	collapse	not shown
+1427	2531	2	collapse	yes
+1427	2709	2	collapse	not shown
+1427	2910	2	collapse	yes
+1427	2939	2	collapse	not shown
+1427	3106	2	collapse	not shown
+1427	3115	2	collapse	not shown
+1427	3951	2	collapse	not shown
+1427	3961	2	collapse	not shown
+1427	4081	2	collapse	not shown
+1427	4157	2	collapse	not shown
+1427	4293	2	collapse	not shown
+1428	1685	2	collapse	not shown
+1428	1922	2	collapse	not shown
+1428	2910	2	collapse	yes
+1428	3106	2	collapse	not shown
+1428	3961	2	collapse	not shown
+1428	4157	2	collapse	not shown
+1428	4290	2	collapse	not shown
+1429	1518	2	collapse	yes
+1429	1721	2	collapse	yes
+1429	2330	2	collapse	not shown
+1429	2910	2	collapse	yes
+1429	3279	2	collapse	yes
+1431	4658	2	collapse	not shown
+1432	1478	2	collapse	not shown
+1432	1482	2	collapse	not shown
+1432	2125	2	collapse	not shown
+1432	3113	2	collapse	yes
+1432	3115	2	collapse	not shown
+1434	1922	2	collapse	not shown
+1434	3555	2	collapse	not shown
+1434	3961	2	collapse	not shown
+1434	4293	2	collapse	not shown
+1435	1685	2	collapse	not shown
+1435	1728	2	collapse	yes
+1435	2531	2	collapse	yes
+1435	2900	2	collapse	yes
+1435	2910	2	collapse	yes
+1435	2937	2	collapse	yes
+1435	3106	2	collapse	not shown
+1435	3113	2	collapse	yes
+1441	4293	2	collapse	not shown
+1442	4157	2	collapse	not shown
+1442	4636	2	collapse	not shown
+1443	4158	2	collapse	yes
+1444	1516	2	collapse	yes
+1444	1922	2	collapse	not shown
+1444	2294	2	collapse	not shown
+1444	3279	2	collapse	yes
+1444	3555	2	collapse	not shown
+1444	3961	2	collapse	not shown
+1444	4293	2	collapse	not shown
+1445	1478	2	collapse	not shown
+1445	1885	2	collapse	not shown
+1445	1887	2	collapse	not shown
+1445	1921	2	collapse	not shown
+1445	2293	2	collapse	not shown
+1445	2294	2	collapse	yes
+1445	2328	2	collapse	yes
+1445	2330	2	collapse	not shown
+1445	2503	2	collapse	not shown
+1445	2531	2	collapse	yes
+1445	2533	2	collapse	not shown
+1445	2543	2	collapse	not shown
+1445	2699	2	collapse	not shown
+1445	2937	2	collapse	yes
+1445	2939	2	collapse	not shown
+1445	3558	2	collapse	not shown
+1445	3961	2	collapse	not shown
+1445	4157	2	collapse	not shown
+1445	4636	2	collapse	not shown
+1451	2700	2	collapse	yes
+1451	4443	2	collapse	not shown
+1454	3558	2	collapse	not shown
+1478	1632	2	collapse	not shown
+1478	1682	2	collapse	not shown
+1478	1685	2	collapse	not shown
+1478	3558	2	collapse	not shown
+1478	4290	2	collapse	not shown
+1478	4293	2	collapse	not shown
+1478	4658	2	collapse	not shown
+1479	1489	2	collapse	not shown
+1479	1516	2	collapse	yes
+1479	2469	2	collapse	not shown
+1479	2946	2	collapse	not shown
+1479	3149	2	collapse	not shown
+1479	3343	2	collapse	not shown
+1479	3458	2	collapse	not shown
+1479	3519	2	collapse	not shown
+1479	3867	2	collapse	not shown
+1479	3905	2	collapse	not shown
+1479	3925	2	collapse	not shown
+1479	4128	2	collapse	not shown
+1479	4155	2	collapse	not shown
+1479	4269	2	collapse	not shown
+1479	4291	2	collapse	not shown
+1479	4436	2	collapse	not shown
+1479	4629	2	collapse	not shown
+1479	4636	2	collapse	not shown
+1480	3870	2	collapse	not shown
+1482	1488	2	collapse	not shown
+1482	1685	2	collapse	not shown
+1482	1922	2	collapse	not shown
+1482	2041	2	collapse	not shown
+1482	2091	2	collapse	yes
+1482	2097	2	collapse	not shown
+1482	2098	2	collapse	not shown
+1482	2256	2	collapse	not shown
+1482	2293	2	collapse	yes
+1482	2456	2	collapse	not shown
+1482	2466	2	collapse	not shown
+1482	2469	2	collapse	not shown
+1482	2496	2	collapse	not shown
+1482	2543	2	collapse	not shown
+1482	2669	2	collapse	not shown
+1482	2670	2	collapse	yes
+1482	2697	2	collapse	yes
+1482	2700	2	collapse	not shown
+1482	2900	2	collapse	yes
+1482	3105	2	collapse	not shown
+1482	3112	2	collapse	not shown
+1482	3140	2	collapse	yes
+1482	3269	2	collapse	yes
+1482	3316	2	collapse	not shown
+1482	3318	2	collapse	not shown
+1482	3519	2	collapse	not shown
+1482	3925	2	collapse	not shown
+1482	4081	2	collapse	yes
+1482	4120	2	collapse	not shown
+1482	4128	2	collapse	not shown
+1482	4155	2	collapse	not shown
+1482	4165	2	collapse	not shown
+1482	4291	2	collapse	not shown
+1482	4343	2	collapse	not shown
+1482	4436	2	collapse	not shown
+1482	4588	2	collapse	not shown
+1482	4629	2	collapse	not shown
+1488	1685	2	collapse	not shown
+1488	2098	2	collapse	not shown
+1488	2125	2	collapse	not shown
+1488	2264	2	collapse	yes
+1488	2328	2	collapse	yes
+1488	2670	2	collapse	yes
+1488	2700	2	collapse	yes
+1488	2937	2	collapse	yes
+1488	3076	2	collapse	yes
+1488	3140	2	collapse	yes
+1488	3555	2	collapse	not shown
+1488	3961	2	collapse	not shown
+1488	4343	2	collapse	not shown
+1489	1647	2	collapse	not shown
+1489	1682	2	collapse	not shown
+1489	1840	2	collapse	not shown
+1489	1885	2	collapse	not shown
+1489	2041	2	collapse	not shown
+1489	2125	2	collapse	not shown
+1489	2264	2	collapse	not shown
+1489	2340	2	collapse	not shown
+1489	2531	2	collapse	not shown
+1489	2699	2	collapse	not shown
+1489	2937	2	collapse	not shown
+1489	2949	2	collapse	not shown
+1489	3261	2	collapse	not shown
+1489	3308	2	collapse	yes
+1489	3316	2	collapse	not shown
+1489	3318	2	collapse	not shown
+1489	3343	2	collapse	not shown
+1489	3353	2	collapse	not shown
+1489	3519	2	collapse	not shown
+1489	3556	2	collapse	not shown
+1489	3675	2	collapse	not shown
+1489	3918	2	collapse	not shown
+1489	3961	2	collapse	not shown
+1489	3962	2	collapse	not shown
+1489	4128	2	collapse	not shown
+1489	4158	2	collapse	not shown
+1489	4291	2	collapse	not shown
+1489	4406	2	collapse	not shown
+1489	4599	2	collapse	not shown
+1489	4629	2	collapse	not shown
+1491	2504	2	collapse	not shown
+1515	2873	2	collapse	yes
+1516	1682	2	collapse	yes
+1516	1684	2	collapse	not shown
+1516	1848	2	collapse	yes
+1516	1885	2	collapse	yes
+1516	2125	2	collapse	yes
+1516	2340	2	collapse	yes
+1516	2531	2	collapse	yes
+1516	2699	2	collapse	yes
+1516	2937	2	collapse	yes
+1516	2949	2	collapse	yes
+1516	3316	2	collapse	yes
+1516	3675	2	collapse	yes
+1516	3925	2	collapse	yes
+1516	4155	2	collapse	yes
+1516	4321	2	collapse	not shown
+1516	4436	2	collapse	not shown
+1518	1848	2	collapse	yes
+1518	2460	2	collapse	yes
+1518	2504	2	collapse	not shown
+1518	3308	2	collapse	yes
+1518	3318	2	collapse	yes
+1518	3548	2	collapse	yes
+1518	4629	2	collapse	yes
+1519	1685	2	collapse	yes
+1519	3318	2	collapse	yes
+1525	2856	2	collapse	yes
+1526	3076	2	collapse	not shown
+1526	3149	2	collapse	yes
+1526	3519	2	collapse	yes
+1526	3555	2	collapse	yes
+1526	4436	2	collapse	yes
+1631	1685	2	collapse	not shown
+1631	3143	2	collapse	yes
+1631	4157	2	collapse	not shown
+1632	1685	2	collapse	not shown
+1632	2127	2	collapse	not shown
+1632	2531	2	collapse	yes
+1632	3140	2	collapse	yes
+1632	3877	2	collapse	not shown
+1632	3952	2	collapse	not shown
+1632	4406	2	collapse	not shown
+1632	4606	2	collapse	not shown
+1632	4658	2	collapse	not shown
+1634	1685	2	collapse	not shown
+1634	3345	2	collapse	yes
+1634	4658	2	collapse	not shown
+1635	1694	2	collapse	not shown
+1635	2903	2	collapse	yes
+1635	2912	2	collapse	not shown
+1635	3113	2	collapse	yes
+1635	3115	2	collapse	not shown
+1635	3140	2	collapse	yes
+1635	4587	2	collapse	not shown
+1638	1897	2	collapse	not shown
+1638	2300	2	collapse	not shown
+1638	2301	2	collapse	yes
+1638	2530	2	collapse	not shown
+1638	2700	2	collapse	yes
+1638	2900	2	collapse	yes
+1638	2910	2	collapse	yes
+1638	3106	2	collapse	not shown
+1638	4273	2	collapse	not shown
+1644	4293	2	collapse	not shown
+1644	4636	2	collapse	not shown
+1645	1721	2	collapse	yes
+1645	1897	2	collapse	not shown
+1645	2127	2	collapse	not shown
+1645	2301	2	collapse	yes
+1645	2303	2	collapse	not shown
+1645	2330	2	collapse	not shown
+1645	2531	2	collapse	yes
+1645	2700	2	collapse	yes
+1645	2709	2	collapse	not shown
+1645	3149	2	collapse	not shown
+1645	4608	2	collapse	not shown
+1647	3555	2	collapse	not shown
+1648	4293	2	collapse	yes
+1648	4658	2	collapse	yes
+1654	2098	2	collapse	not shown
+1654	2937	2	collapse	not shown
+1654	3555	2	collapse	not shown
+1654	3961	2	collapse	not shown
+1654	4658	2	collapse	yes
+1655	1694	2	collapse	not shown
+1655	1887	2	collapse	not shown
+1655	1931	2	collapse	not shown
+1655	2303	2	collapse	yes
+1655	2340	2	collapse	not shown
+1655	2899	2	collapse	yes
+1655	2909	2	collapse	not shown
+1655	2910	2	collapse	not shown
+1655	3113	2	collapse	not shown
+1655	3149	2	collapse	not shown
+1655	3880	2	collapse	not shown
+1655	4155	2	collapse	not shown
+1655	4291	2	collapse	not shown
+1657	2700	2	collapse	yes
+1657	4293	2	collapse	not shown
+1657	4443	2	collapse	not shown
+1657	4608	2	collapse	not shown
+1657	4636	2	collapse	not shown
+1681	3345	2	collapse	yes
+1682	1685	2	collapse	not shown
+1682	1922	2	collapse	not shown
+1682	2091	2	collapse	yes
+1682	2098	2	collapse	not shown
+1682	2127	2	collapse	not shown
+1682	2266	2	collapse	not shown
+1682	2303	2	collapse	not shown
+1682	2456	2	collapse	not shown
+1682	2670	2	collapse	yes
+1682	2700	2	collapse	yes
+1682	2946	2	collapse	not shown
+1682	3140	2	collapse	yes
+1682	3316	2	collapse	not shown
+1682	3318	2	collapse	not shown
+1682	3519	2	collapse	not shown
+1682	3925	2	collapse	not shown
+1682	4128	2	collapse	not shown
+1682	4155	2	collapse	not shown
+1682	4291	2	collapse	not shown
+1682	4629	2	collapse	not shown
+1684	1685	2	collapse	not shown
+1684	1851	2	collapse	not shown
+1684	2054	2	collapse	yes
+1684	2091	2	collapse	yes
+1684	2257	2	collapse	not shown
+1684	2294	2	collapse	not shown
+1684	2301	2	collapse	not shown
+1684	2460	2	collapse	not shown
+1684	2467	2	collapse	not shown
+1684	2531	2	collapse	not shown
+1684	2866	2	collapse	not shown
+1684	2873	2	collapse	yes
+1684	2903	2	collapse	yes
+1684	2910	2	collapse	not shown
+1684	2937	2	collapse	not shown
+1684	3069	2	collapse	not shown
+1684	3140	2	collapse	yes
+1684	3318	2	collapse	not shown
+1684	3345	2	collapse	not shown
+1684	4321	2	collapse	not shown
+1684	4629	2	collapse	not shown
+1685	1694	2	collapse	not shown
+1685	1885	2	collapse	not shown
+1685	2050	2	collapse	not shown
+1685	2053	2	collapse	not shown
+1685	2060	2	collapse	not shown
+1685	2087	2	collapse	not shown
+1685	2125	2	collapse	not shown
+1685	2294	2	collapse	not shown
+1685	2457	2	collapse	not shown
+1685	2531	2	collapse	yes
+1685	2699	2	collapse	not shown
+1685	2863	2	collapse	not shown
+1685	2910	2	collapse	not shown
+1685	2937	2	collapse	not shown
+1685	3066	2	collapse	yes
+1685	3076	2	collapse	not shown
+1685	3103	2	collapse	yes
+1685	3113	2	collapse	not shown
+1685	3255	2	collapse	not shown
+1685	3259	2	collapse	not shown
+1685	3308	2	collapse	yes
+1685	3316	2	collapse	not shown
+1685	3318	2	collapse	not shown
+1685	3511	2	collapse	not shown
+1685	3519	2	collapse	not shown
+1685	3549	2	collapse	not shown
+1685	3675	2	collapse	not shown
+1685	3867	2	collapse	not shown
+1685	3880	2	collapse	not shown
+1685	3890	2	collapse	not shown
+1685	3917	2	collapse	not shown
+1685	3918	2	collapse	not shown
+1685	3925	2	collapse	not shown
+1685	3952	2	collapse	not shown
+1685	3955	2	collapse	not shown
+1685	4128	2	collapse	not shown
+1685	4130	2	collapse	not shown
+1685	4155	2	collapse	not shown
+1685	4158	2	collapse	not shown
+1685	4291	2	collapse	not shown
+1685	4314	2	collapse	not shown
+1685	4406	2	collapse	not shown
+1685	4443	2	collapse	not shown
+1685	4606	2	collapse	not shown
+1685	4629	2	collapse	not shown
+1691	3555	2	collapse	not shown
+1692	4436	2	collapse	not shown
+1694	1851	2	collapse	yes
+1694	2257	2	collapse	yes
+1694	2460	2	collapse	yes
+1694	2873	2	collapse	yes
+1694	2900	2	collapse	yes
+1694	2903	2	collapse	yes
+1694	3113	2	collapse	yes
+1694	3345	2	collapse	not shown
+1694	3951	2	collapse	not shown
+1694	3954	2	collapse	not shown
+1694	4157	2	collapse	not shown
+1694	4436	2	collapse	not shown
+1694	4636	2	collapse	not shown
+1694	4658	2	collapse	not shown
+1721	1848	2	collapse	not shown
+1721	1858	2	collapse	yes
+1721	2460	2	collapse	yes
+1721	2903	2	collapse	yes
+1721	2947	2	collapse	yes
+1721	3345	2	collapse	not shown
+1721	4436	2	collapse	not shown
+1722	2937	2	collapse	not shown
+1722	3318	2	collapse	yes
+1728	2460	2	collapse	not shown
+1728	3318	2	collapse	yes
+1728	3924	2	collapse	yes
+1728	4293	2	collapse	not shown
+1728	4436	2	collapse	yes
+1731	4629	2	collapse	not shown
+1833	4157	2	collapse	yes
+1834	4321	2	collapse	not shown
+1834	4658	2	collapse	not shown
+1837	1922	2	collapse	not shown
+1837	2497	2	collapse	yes
+1837	2504	2	collapse	yes
+1837	2534	2	collapse	yes
+1837	2541	2	collapse	yes
+1837	2700	2	collapse	yes
+1837	2744	2	collapse	yes
+1837	2910	2	collapse	yes
+1837	3143	2	collapse	yes
+1837	4157	2	collapse	yes
+1837	4293	2	collapse	not shown
+1838	3961	2	collapse	not shown
+1840	3555	2	collapse	not shown
+1840	3961	2	collapse	not shown
+1840	4293	2	collapse	yes
+1841	2134	2	collapse	yes
+1841	2531	2	collapse	yes
+1841	2700	2	collapse	yes
+1841	3149	2	collapse	not shown
+1841	3556	2	collapse	yes
+1841	4155	2	collapse	yes
+1841	4406	2	collapse	yes
+1841	4658	2	collapse	not shown
+1847	1922	2	collapse	not shown
+1847	3345	2	collapse	not shown
+1848	1922	2	collapse	not shown
+1848	2091	2	collapse	not shown
+1848	2294	2	collapse	not shown
+1848	2301	2	collapse	not shown
+1848	2328	2	collapse	yes
+1848	2330	2	collapse	not shown
+1848	2497	2	collapse	yes
+1848	2504	2	collapse	not shown
+1848	2531	2	collapse	not shown
+1848	2910	2	collapse	not shown
+1848	2912	2	collapse	not shown
+1848	3140	2	collapse	not shown
+1848	4155	2	collapse	not shown
+1848	4157	2	collapse	not shown
+1848	4291	2	collapse	not shown
+1848	4636	2	collapse	not shown
+1850	2098	2	collapse	not shown
+1850	3961	2	collapse	not shown
+1851	1887	2	collapse	yes
+1851	2124	2	collapse	yes
+1851	2290	2	collapse	yes
+1851	2301	2	collapse	yes
+1851	2330	2	collapse	yes
+1851	2493	2	collapse	yes
+1851	2504	2	collapse	not shown
+1851	2736	2	collapse	yes
+1851	2902	2	collapse	yes
+1851	2909	2	collapse	yes
+1851	2910	2	collapse	yes
+1851	3112	2	collapse	not shown
+1851	3149	2	collapse	not shown
+1851	3152	2	collapse	not shown
+1851	4157	2	collapse	not shown
+1851	4406	2	collapse	not shown
+1857	2301	2	collapse	not shown
+1857	2910	2	collapse	not shown
+1857	2937	2	collapse	yes
+1858	1894	2	collapse	not shown
+1858	1897	2	collapse	not shown
+1858	1922	2	collapse	not shown
+1858	2293	2	collapse	not shown
+1858	2294	2	collapse	yes
+1858	2301	2	collapse	yes
+1858	2303	2	collapse	not shown
+1858	2330	2	collapse	not shown
+1858	2340	2	collapse	not shown
+1858	2496	2	collapse	not shown
+1858	2503	2	collapse	not shown
+1858	2534	2	collapse	yes
+1858	2700	2	collapse	yes
+1858	2902	2	collapse	not shown
+1858	2909	2	collapse	not shown
+1858	2910	2	collapse	yes
+1858	2912	2	collapse	not shown
+1858	2937	2	collapse	yes
+1858	3112	2	collapse	not shown
+1858	3115	2	collapse	not shown
+1858	3345	2	collapse	not shown
+1858	3548	2	collapse	not shown
+1858	3558	2	collapse	not shown
+1858	4157	2	collapse	not shown
+1858	4293	2	collapse	not shown
+1858	4321	2	collapse	not shown
+1858	4406	2	collapse	not shown
+1860	2700	2	collapse	yes
+1860	4321	2	collapse	not shown
+1860	4343	2	collapse	not shown
+1860	4443	2	collapse	not shown
+1860	4658	2	collapse	not shown
+1861	4291	2	collapse	not shown
+1885	1922	2	collapse	not shown
+1885	2036	2	collapse	not shown
+1885	2091	2	collapse	yes
+1885	2098	2	collapse	not shown
+1885	2303	2	collapse	not shown
+1885	2469	2	collapse	not shown
+1885	2670	2	collapse	yes
+1885	2700	2	collapse	yes
+1885	3140	2	collapse	yes
+1885	3316	2	collapse	not shown
+1885	3318	2	collapse	not shown
+1885	3519	2	collapse	not shown
+1885	3925	2	collapse	not shown
+1885	4128	2	collapse	not shown
+1885	4155	2	collapse	not shown
+1885	4291	2	collapse	not shown
+1885	4629	2	collapse	not shown
+1887	2264	2	collapse	yes
+1887	2294	2	collapse	yes
+1887	2460	2	collapse	yes
+1887	2700	2	collapse	yes
+1887	4343	2	collapse	not shown
+1894	2257	2	collapse	yes
+1894	2294	2	collapse	yes
+1894	2301	2	collapse	yes
+1894	2460	2	collapse	yes
+1894	2467	2	collapse	yes
+1894	2866	2	collapse	yes
+1894	2903	2	collapse	yes
+1894	2910	2	collapse	yes
+1894	2937	2	collapse	yes
+1894	3069	2	collapse	yes
+1894	4268	2	collapse	not shown
+1895	4406	2	collapse	not shown
+1897	2241	2	collapse	not shown
+1897	2257	2	collapse	not shown
+1897	2301	2	collapse	not shown
+1897	2460	2	collapse	not shown
+1897	2903	2	collapse	yes
+1897	3150	2	collapse	yes
+1897	3318	2	collapse	not shown
+1897	3462	2	collapse	not shown
+1897	4629	2	collapse	not shown
+1921	1922	2	collapse	not shown
+1921	2036	2	collapse	not shown
+1921	3457	2	collapse	not shown
+1921	3521	2	collapse	not shown
+1921	4293	2	collapse	not shown
+1921	4314	2	collapse	not shown
+1921	4436	2	collapse	not shown
+1922	2036	2	collapse	not shown
+1922	2041	2	collapse	not shown
+1922	2050	2	collapse	not shown
+1922	2087	2	collapse	not shown
+1922	2125	2	collapse	not shown
+1922	2128	2	collapse	yes
+1922	2134	2	collapse	not shown
+1922	2264	2	collapse	not shown
+1922	2294	2	collapse	not shown
+1922	2531	2	collapse	not shown
+1922	2699	2	collapse	not shown
+1922	2937	2	collapse	yes
+1922	3308	2	collapse	not shown
+1922	3316	2	collapse	not shown
+1922	3318	2	collapse	not shown
+1922	3343	2	collapse	not shown
+1922	3458	2	collapse	not shown
+1922	3462	2	collapse	not shown
+1922	3465	2	collapse	not shown
+1922	3511	2	collapse	not shown
+1922	3512	2	collapse	not shown
+1922	3519	2	collapse	not shown
+1922	3521	2	collapse	not shown
+1922	3549	2	collapse	not shown
+1922	3675	2	collapse	not shown
+1922	3917	2	collapse	not shown
+1922	3925	2	collapse	not shown
+1922	3955	2	collapse	not shown
+1922	4070	2	collapse	not shown
+1922	4083	2	collapse	not shown
+1922	4128	2	collapse	not shown
+1922	4155	2	collapse	not shown
+1922	4158	2	collapse	yes
+1922	4291	2	collapse	not shown
+1922	4314	2	collapse	not shown
+1922	4436	2	collapse	not shown
+1922	4443	2	collapse	not shown
+1922	4606	2	collapse	not shown
+1922	4629	2	collapse	not shown
+1924	4293	2	collapse	yes
+1924	4658	2	collapse	yes
+1925	2670	2	collapse	yes
+1925	2852	2	collapse	yes
+1925	4155	2	collapse	yes
+1931	2257	2	collapse	yes
+1931	2264	2	collapse	yes
+1931	2294	2	collapse	yes
+1931	2301	2	collapse	not shown
+1931	2447	2	collapse	yes
+1931	2534	2	collapse	yes
+1931	2647	2	collapse	yes
+1931	2670	2	collapse	yes
+1931	2710	2	collapse	yes
+1931	4588	2	collapse	not shown
+2036	2097	2	collapse	not shown
+2036	2127	2	collapse	not shown
+2036	2506	2	collapse	not shown
+2036	2743	2	collapse	not shown
+2036	2910	2	collapse	yes
+2036	2937	2	collapse	yes
+2036	2939	2	collapse	not shown
+2036	3951	2	collapse	not shown
+2036	4293	2	collapse	not shown
+2036	4605	2	collapse	not shown
+2036	4658	2	collapse	not shown
+2037	4658	2	collapse	not shown
+2038	2910	2	collapse	yes
+2040	4293	2	collapse	not shown
+2041	2087	2	collapse	not shown
+2041	2125	2	collapse	not shown
+2041	2303	2	collapse	not shown
+2041	2506	2	collapse	not shown
+2041	2540	2	collapse	not shown
+2041	2700	2	collapse	yes
+2041	2910	2	collapse	yes
+2041	2912	2	collapse	not shown
+2041	3555	2	collapse	not shown
+2041	3961	2	collapse	not shown
+2041	4608	2	collapse	not shown
+2043	2700	2	collapse	yes
+2043	4443	2	collapse	not shown
+2050	2700	2	collapse	yes
+2050	2910	2	collapse	yes
+2050	2937	2	collapse	yes
+2050	3140	2	collapse	yes
+2050	3345	2	collapse	not shown
+2050	3555	2	collapse	not shown
+2050	4605	2	collapse	not shown
+2053	2091	2	collapse	yes
+2053	2531	2	collapse	yes
+2053	2903	2	collapse	yes
+2053	3106	2	collapse	not shown
+2053	3140	2	collapse	yes
+2053	3555	2	collapse	not shown
+2053	3961	2	collapse	not shown
+2053	4084	2	collapse	yes
+2053	4658	2	collapse	not shown
+2054	2124	2	collapse	yes
+2054	2946	2	collapse	yes
+2054	3139	2	collapse	yes
+2054	3954	2	collapse	yes
+2054	4155	2	collapse	yes
+2054	4158	2	collapse	yes
+2054	4291	2	collapse	yes
+2060	3555	2	collapse	not shown
+2060	3961	2	collapse	not shown
+2060	4658	2	collapse	not shown
+2063	3951	2	collapse	not shown
+2064	3113	2	collapse	not shown
+2064	4406	2	collapse	not shown
+2087	3269	2	collapse	not shown
+2087	3345	2	collapse	not shown
+2087	3555	2	collapse	not shown
+2087	3558	2	collapse	not shown
+2087	4658	2	collapse	not shown
+2088	2091	2	collapse	not shown
+2088	2098	2	collapse	not shown
+2088	2266	2	collapse	not shown
+2088	2469	2	collapse	not shown
+2088	2946	2	collapse	not shown
+2088	3140	2	collapse	yes
+2088	3316	2	collapse	not shown
+2088	3318	2	collapse	not shown
+2088	3458	2	collapse	not shown
+2088	3466	2	collapse	not shown
+2088	3519	2	collapse	not shown
+2088	3867	2	collapse	not shown
+2088	3925	2	collapse	not shown
+2088	4130	2	collapse	not shown
+2088	4291	2	collapse	not shown
+2088	4321	2	collapse	not shown
+2088	4406	2	collapse	not shown
+2088	4584	2	collapse	not shown
+2088	4629	2	collapse	not shown
+2089	3464	2	collapse	not shown
+2089	3465	2	collapse	not shown
+2090	3345	2	collapse	not shown
+2090	4321	2	collapse	not shown
+2091	2294	2	collapse	yes
+2091	2466	2	collapse	yes
+2091	2699	2	collapse	yes
+2091	2863	2	collapse	yes
+2091	2937	2	collapse	yes
+2091	3113	2	collapse	yes
+2091	3318	2	collapse	yes
+2091	3519	2	collapse	yes
+2091	3675	2	collapse	yes
+2091	4128	2	collapse	yes
+2091	4406	2	collapse	not shown
+2091	4636	2	collapse	not shown
+2093	3308	2	collapse	yes
+2097	2125	2	collapse	not shown
+2098	2294	2	collapse	yes
+2098	2531	2	collapse	not shown
+2098	2543	2	collapse	not shown
+2098	2699	2	collapse	not shown
+2098	2863	2	collapse	not shown
+2098	2937	2	collapse	not shown
+2098	3066	2	collapse	not shown
+2098	3076	2	collapse	yes
+2098	3103	2	collapse	not shown
+2098	3106	2	collapse	not shown
+2098	3113	2	collapse	yes
+2098	3152	2	collapse	not shown
+2098	3308	2	collapse	not shown
+2098	3316	2	collapse	not shown
+2098	3512	2	collapse	not shown
+2098	3518	2	collapse	not shown
+2098	3555	2	collapse	not shown
+2098	3675	2	collapse	not shown
+2098	3924	2	collapse	not shown
+2098	3925	2	collapse	not shown
+2098	4073	2	collapse	not shown
+2098	4127	2	collapse	not shown
+2098	4128	2	collapse	not shown
+2098	4130	2	collapse	not shown
+2098	4155	2	collapse	not shown
+2098	4158	2	collapse	yes
+2098	4284	2	collapse	not shown
+2098	4291	2	collapse	not shown
+2098	4436	2	collapse	not shown
+2098	4629	2	collapse	not shown
+2101	2937	2	collapse	not shown
+2101	2946	2	collapse	yes
+2101	3925	2	collapse	yes
+2101	3961	2	collapse	yes
+2101	4406	2	collapse	yes
+2124	2257	2	collapse	yes
+2124	4084	2	collapse	yes
+2125	2256	2	collapse	not shown
+2125	2266	2	collapse	not shown
+2125	2293	2	collapse	yes
+2125	2303	2	collapse	not shown
+2125	2669	2	collapse	not shown
+2125	2670	2	collapse	yes
+2125	2697	2	collapse	yes
+2125	2900	2	collapse	yes
+2125	2949	2	collapse	not shown
+2125	3105	2	collapse	yes
+2125	3269	2	collapse	yes
+2125	3315	2	collapse	not shown
+2125	3316	2	collapse	not shown
+2125	3318	2	collapse	not shown
+2125	3346	2	collapse	not shown
+2125	3519	2	collapse	not shown
+2125	3925	2	collapse	not shown
+2125	4081	2	collapse	yes
+2125	4128	2	collapse	not shown
+2125	4155	2	collapse	not shown
+2125	4273	2	collapse	not shown
+2125	4291	2	collapse	not shown
+2125	4406	2	collapse	not shown
+2125	4608	2	collapse	not shown
+2125	4629	2	collapse	not shown
+2127	2254	2	collapse	yes
+2127	2257	2	collapse	yes
+2127	2264	2	collapse	yes
+2127	2301	2	collapse	yes
+2127	2328	2	collapse	yes
+2127	2447	2	collapse	yes
+2127	2531	2	collapse	yes
+2127	2541	2	collapse	yes
+2127	2900	2	collapse	yes
+2127	2910	2	collapse	yes
+2127	3056	2	collapse	yes
+2127	3066	2	collapse	yes
+2127	3076	2	collapse	yes
+2127	3143	2	collapse	yes
+2127	3345	2	collapse	not shown
+2127	3555	2	collapse	not shown
+2127	3951	2	collapse	not shown
+2127	4321	2	collapse	not shown
+2128	4155	2	collapse	yes
+2134	2244	2	collapse	yes
+2134	2254	2	collapse	not shown
+2134	2264	2	collapse	not shown
+2134	2460	2	collapse	yes
+2134	2647	2	collapse	yes
+2134	2670	2	collapse	yes
+2134	2853	2	collapse	yes
+2134	2900	2	collapse	yes
+2134	2940	2	collapse	yes
+2240	2294	2	collapse	yes
+2240	2531	2	collapse	yes
+2240	2910	2	collapse	not shown
+2240	3106	2	collapse	not shown
+2240	3140	2	collapse	yes
+2240	3558	2	collapse	not shown
+2240	3951	2	collapse	not shown
+2240	4605	2	collapse	not shown
+2241	4155	2	collapse	yes
+2241	4406	2	collapse	not shown
+2243	3558	2	collapse	not shown
+2244	2504	2	collapse	not shown
+2244	2531	2	collapse	not shown
+2244	2910	2	collapse	not shown
+2244	3113	2	collapse	not shown
+2244	3149	2	collapse	not shown
+2244	4093	2	collapse	yes
+2244	4155	2	collapse	yes
+2244	4406	2	collapse	not shown
+2246	2504	2	collapse	yes
+2246	2531	2	collapse	yes
+2246	2937	2	collapse	yes
+2246	3106	2	collapse	not shown
+2246	3555	2	collapse	not shown
+2247	2531	2	collapse	yes
+2247	2700	2	collapse	yes
+2247	2949	2	collapse	yes
+2247	3555	2	collapse	yes
+2247	3556	2	collapse	yes
+2247	3890	2	collapse	yes
+2247	4155	2	collapse	yes
+2247	4276	2	collapse	yes
+2247	4406	2	collapse	yes
+2253	4164	2	collapse	yes
+2254	2504	2	collapse	not shown
+2254	2533	2	collapse	yes
+2254	2736	2	collapse	yes
+2254	2910	2	collapse	yes
+2254	4157	2	collapse	not shown
+2254	4406	2	collapse	not shown
+2254	4445	2	collapse	not shown
+2256	2937	2	collapse	yes
+2257	2496	2	collapse	yes
+2257	2497	2	collapse	yes
+2257	2700	2	collapse	not shown
+2257	2709	2	collapse	not shown
+2257	2736	2	collapse	yes
+2257	2902	2	collapse	yes
+2257	2912	2	collapse	yes
+2257	2946	2	collapse	yes
+2257	2949	2	collapse	yes
+2257	3139	2	collapse	not shown
+2257	3548	2	collapse	not shown
+2257	3752	2	collapse	yes
+2257	3880	2	collapse	yes
+2257	3952	2	collapse	yes
+2257	4083	2	collapse	yes
+2257	4155	2	collapse	yes
+2257	4158	2	collapse	yes
+2257	4165	2	collapse	yes
+2257	4406	2	collapse	not shown
+2257	4480	2	collapse	yes
+2257	4606	2	collapse	yes
+2264	2338	2	collapse	yes
+2264	2504	2	collapse	not shown
+2264	2543	2	collapse	not shown
+2264	2946	2	collapse	not shown
+2264	3149	2	collapse	not shown
+2264	3152	2	collapse	not shown
+2264	3556	2	collapse	not shown
+2264	3752	2	collapse	yes
+2264	3890	2	collapse	yes
+2264	3952	2	collapse	yes
+2264	3961	2	collapse	not shown
+2264	3962	2	collapse	yes
+2264	4090	2	collapse	yes
+2264	4093	2	collapse	yes
+2264	4155	2	collapse	yes
+2264	4165	2	collapse	yes
+2264	4406	2	collapse	not shown
+2264	4480	2	collapse	yes
+2264	4606	2	collapse	yes
+2266	2504	2	collapse	yes
+2266	2710	2	collapse	yes
+2266	2910	2	collapse	not shown
+2266	2937	2	collapse	yes
+2266	3106	2	collapse	not shown
+2266	3143	2	collapse	yes
+2266	3555	2	collapse	not shown
+2266	4157	2	collapse	not shown
+2266	4164	2	collapse	not shown
+2291	4599	2	collapse	yes
+2293	2531	2	collapse	yes
+2293	2937	2	collapse	yes
+2293	3927	2	collapse	not shown
+2293	4436	2	collapse	not shown
+2293	4472	2	collapse	not shown
+2294	2460	2	collapse	yes
+2294	2534	2	collapse	not shown
+2294	2697	2	collapse	yes
+2294	2872	2	collapse	yes
+2294	2900	2	collapse	yes
+2294	2946	2	collapse	yes
+2294	3105	2	collapse	yes
+2294	3140	2	collapse	yes
+2294	3316	2	collapse	yes
+2294	3519	2	collapse	yes
+2294	3556	2	collapse	not shown
+2294	3890	2	collapse	yes
+2294	3925	2	collapse	yes
+2294	3961	2	collapse	not shown
+2294	3962	2	collapse	yes
+2294	4081	2	collapse	yes
+2294	4155	2	collapse	yes
+2294	4158	2	collapse	yes
+2294	4314	2	collapse	yes
+2294	4406	2	collapse	not shown
+2294	4436	2	collapse	not shown
+2294	4606	2	collapse	yes
+2300	2497	2	collapse	yes
+2300	2903	2	collapse	yes
+2300	3318	2	collapse	yes
+2300	3548	2	collapse	yes
+2300	4472	2	collapse	not shown
+2300	4629	2	collapse	yes
+2301	2467	2	collapse	yes
+2301	2496	2	collapse	yes
+2301	2506	2	collapse	yes
+2301	2659	2	collapse	yes
+2301	2660	2	collapse	yes
+2301	2709	2	collapse	yes
+2301	2736	2	collapse	yes
+2301	2853	2	collapse	yes
+2301	2872	2	collapse	yes
+2301	2912	2	collapse	yes
+2301	2946	2	collapse	not shown
+2301	2947	2	collapse	yes
+2301	2949	2	collapse	yes
+2301	3113	2	collapse	not shown
+2301	3143	2	collapse	yes
+2301	3150	2	collapse	yes
+2301	3308	2	collapse	yes
+2301	3318	2	collapse	yes
+2301	3512	2	collapse	yes
+2301	3519	2	collapse	yes
+2301	3880	2	collapse	yes
+2301	3927	2	collapse	yes
+2301	4093	2	collapse	yes
+2301	4120	2	collapse	yes
+2301	4121	2	collapse	yes
+2301	4155	2	collapse	yes
+2301	4165	2	collapse	yes
+2301	4406	2	collapse	not shown
+2301	4591	2	collapse	not shown
+2301	4599	2	collapse	yes
+2301	4629	2	collapse	yes
+2303	2460	2	collapse	yes
+2303	2467	2	collapse	yes
+2303	2531	2	collapse	yes
+2303	2541	2	collapse	yes
+2303	2697	2	collapse	yes
+2303	2866	2	collapse	yes
+2303	2910	2	collapse	yes
+2303	2937	2	collapse	yes
+2303	3056	2	collapse	yes
+2303	3069	2	collapse	yes
+2303	3076	2	collapse	yes
+2303	3140	2	collapse	yes
+2303	3521	2	collapse	not shown
+2303	4436	2	collapse	not shown
+2303	4636	2	collapse	not shown
+2328	2530	2	collapse	yes
+2328	2670	2	collapse	yes
+2328	3555	2	collapse	yes
+2328	4120	2	collapse	yes
+2328	4155	2	collapse	yes
+2330	2444	2	collapse	not shown
+2330	2467	2	collapse	yes
+2330	2531	2	collapse	yes
+2330	2534	2	collapse	yes
+2330	2647	2	collapse	yes
+2330	2660	2	collapse	yes
+2330	2670	2	collapse	yes
+2330	2873	2	collapse	yes
+2330	3076	2	collapse	not shown
+2330	3462	2	collapse	not shown
+2330	3465	2	collapse	not shown
+2330	3555	2	collapse	yes
+2330	3927	2	collapse	not shown
+2330	4120	2	collapse	not shown
+2330	4293	2	collapse	yes
+2330	4436	2	collapse	yes
+2330	4472	2	collapse	not shown
+2337	4436	2	collapse	not shown
+2338	3925	2	collapse	yes
+2338	4155	2	collapse	yes
+2340	2460	2	collapse	yes
+2340	2504	2	collapse	not shown
+2340	2866	2	collapse	yes
+2340	2903	2	collapse	yes
+2340	3555	2	collapse	not shown
+2340	4157	2	collapse	not shown
+2340	4164	2	collapse	not shown
+2443	4157	2	collapse	not shown
+2443	4164	2	collapse	yes
+2443	4290	2	collapse	not shown
+2443	4605	2	collapse	not shown
+2444	2531	2	collapse	yes
+2444	2700	2	collapse	yes
+2444	3890	2	collapse	yes
+2444	3961	2	collapse	yes
+2444	4093	2	collapse	yes
+2444	4155	2	collapse	yes
+2444	4406	2	collapse	yes
+2444	4606	2	collapse	yes
+2446	4091	2	collapse	not shown
+2446	4290	2	collapse	not shown
+2447	3149	2	collapse	yes
+2447	4093	2	collapse	yes
+2447	4155	2	collapse	yes
+2447	4276	2	collapse	not shown
+2447	4291	2	collapse	yes
+2447	4406	2	collapse	not shown
+2447	4591	2	collapse	not shown
+2447	4606	2	collapse	yes
+2449	2937	2	collapse	not shown
+2449	3140	2	collapse	yes
+2449	3961	2	collapse	not shown
+2450	3752	2	collapse	yes
+2450	3952	2	collapse	yes
+2450	4165	2	collapse	yes
+2450	4291	2	collapse	yes
+2450	4406	2	collapse	not shown
+2450	4480	2	collapse	yes
+2450	4606	2	collapse	yes
+2456	4293	2	collapse	not shown
+2456	4605	2	collapse	not shown
+2457	2531	2	collapse	yes
+2457	2937	2	collapse	not shown
+2457	3140	2	collapse	yes
+2457	3149	2	collapse	yes
+2457	3952	2	collapse	yes
+2457	4093	2	collapse	yes
+2457	4155	2	collapse	yes
+2457	4406	2	collapse	not shown
+2457	4606	2	collapse	yes
+2460	2506	2	collapse	yes
+2460	2709	2	collapse	yes
+2460	2736	2	collapse	yes
+2460	3271	2	collapse	yes
+2460	3345	2	collapse	not shown
+2460	3481	2	collapse	not shown
+2460	3546	2	collapse	yes
+2460	3752	2	collapse	yes
+2460	3880	2	collapse	yes
+2460	3890	2	collapse	yes
+2460	4083	2	collapse	yes
+2460	4091	2	collapse	yes
+2460	4093	2	collapse	yes
+2460	4155	2	collapse	yes
+2460	4158	2	collapse	yes
+2460	4276	2	collapse	not shown
+2460	4320	2	collapse	yes
+2460	4406	2	collapse	not shown
+2460	4445	2	collapse	yes
+2460	4606	2	collapse	yes
+2466	3106	2	collapse	not shown
+2466	3961	2	collapse	not shown
+2466	4164	2	collapse	yes
+2467	2533	2	collapse	yes
+2467	3346	2	collapse	yes
+2467	3880	2	collapse	yes
+2467	3952	2	collapse	yes
+2467	4083	2	collapse	yes
+2467	4157	2	collapse	not shown
+2467	4158	2	collapse	yes
+2467	4406	2	collapse	not shown
+2467	4606	2	collapse	yes
+2469	2697	2	collapse	yes
+2469	2700	2	collapse	not shown
+2469	2910	2	collapse	not shown
+2469	2937	2	collapse	not shown
+2469	3106	2	collapse	not shown
+2469	3345	2	collapse	not shown
+2469	3352	2	collapse	not shown
+2469	3888	2	collapse	not shown
+2469	3951	2	collapse	not shown
+2469	3961	2	collapse	not shown
+2493	3259	2	collapse	not shown
+2493	3345	2	collapse	not shown
+2493	4314	2	collapse	not shown
+2496	2531	2	collapse	yes
+2496	4472	2	collapse	not shown
+2497	2937	2	collapse	not shown
+2497	3069	2	collapse	yes
+2497	3309	2	collapse	yes
+2497	3346	2	collapse	yes
+2497	4284	2	collapse	yes
+2503	3345	2	collapse	not shown
+2503	4084	2	collapse	not shown
+2503	4314	2	collapse	not shown
+2503	4436	2	collapse	not shown
+2504	2650	2	collapse	not shown
+2504	2853	2	collapse	not shown
+2504	2865	2	collapse	not shown
+2504	3055	2	collapse	yes
+2504	3271	2	collapse	not shown
+2504	3868	2	collapse	not shown
+2504	3890	2	collapse	yes
+2504	3925	2	collapse	yes
+2504	4155	2	collapse	yes
+2504	4291	2	collapse	yes
+2504	4388	2	collapse	yes
+2504	4389	2	collapse	yes
+2504	4436	2	collapse	not shown
+2504	4469	2	collapse	yes
+2504	4599	2	collapse	yes
+2506	2700	2	collapse	yes
+2506	2900	2	collapse	not shown
+2506	2910	2	collapse	yes
+2506	2937	2	collapse	not shown
+2506	3150	2	collapse	yes
+2506	3318	2	collapse	yes
+2506	3462	2	collapse	not shown
+2506	3927	2	collapse	yes
+2506	4472	2	collapse	not shown
+2530	2937	2	collapse	yes
+2530	3254	2	collapse	yes
+2530	3318	2	collapse	yes
+2530	3927	2	collapse	yes
+2530	3961	2	collapse	not shown
+2530	4268	2	collapse	not shown
+2530	4436	2	collapse	not shown
+2531	2646	2	collapse	yes
+2531	2647	2	collapse	yes
+2531	2659	2	collapse	yes
+2531	2672	2	collapse	yes
+2531	2709	2	collapse	yes
+2531	2736	2	collapse	yes
+2531	2852	2	collapse	yes
+2531	2853	2	collapse	yes
+2531	2855	2	collapse	yes
+2531	2863	2	collapse	not shown
+2531	2875	2	collapse	yes
+2531	2937	2	collapse	not shown
+2531	2940	2	collapse	not shown
+2531	2946	2	collapse	yes
+2531	3140	2	collapse	yes
+2531	3150	2	collapse	yes
+2531	3254	2	collapse	yes
+2531	3262	2	collapse	yes
+2531	3269	2	collapse	yes
+2531	3308	2	collapse	yes
+2531	3318	2	collapse	yes
+2531	3518	2	collapse	yes
+2531	3519	2	collapse	yes
+2531	3662	2	collapse	yes
+2531	3665	2	collapse	yes
+2531	3677	2	collapse	yes
+2531	3684	2	collapse	yes
+2531	3864	2	collapse	yes
+2531	3865	2	collapse	yes
+2531	3880	2	collapse	yes
+2531	3890	2	collapse	yes
+2531	3924	2	collapse	not shown
+2531	3925	2	collapse	yes
+2531	4155	2	collapse	yes
+2531	4268	2	collapse	yes
+2531	4270	2	collapse	yes
+2531	4276	2	collapse	yes
+2531	4291	2	collapse	yes
+2531	4314	2	collapse	yes
+2531	4406	2	collapse	not shown
+2531	4436	2	collapse	not shown
+2531	4445	2	collapse	yes
+2531	4590	2	collapse	yes
+2533	2660	2	collapse	yes
+2533	2937	2	collapse	yes
+2533	3076	2	collapse	not shown
+2533	3521	2	collapse	not shown
+2534	2937	2	collapse	not shown
+2534	3890	2	collapse	yes
+2534	3925	2	collapse	yes
+2534	4093	2	collapse	yes
+2534	4121	2	collapse	yes
+2534	4128	2	collapse	yes
+2534	4155	2	collapse	yes
+2534	4406	2	collapse	not shown
+2534	4436	2	collapse	not shown
+2534	4599	2	collapse	yes
+2540	3927	2	collapse	not shown
+2540	4290	2	collapse	not shown
+2540	4314	2	collapse	not shown
+2540	4436	2	collapse	not shown
+2540	4472	2	collapse	not shown
+2541	2670	2	collapse	yes
+2541	2709	2	collapse	yes
+2541	3864	2	collapse	yes
+2541	3890	2	collapse	yes
+2541	3925	2	collapse	yes
+2541	4128	2	collapse	yes
+2541	4155	2	collapse	yes
+2541	4293	2	collapse	yes
+2541	4436	2	collapse	yes
+2543	2866	2	collapse	yes
+2543	3927	2	collapse	not shown
+2543	3961	2	collapse	not shown
+2646	4164	2	collapse	not shown
+2646	4290	2	collapse	not shown
+2647	3952	2	collapse	yes
+2647	4155	2	collapse	yes
+2647	4406	2	collapse	yes
+2647	4658	2	collapse	not shown
+2649	3345	2	collapse	not shown
+2649	4290	2	collapse	not shown
+2649	4293	2	collapse	not shown
+2649	4321	2	collapse	not shown
+2649	4636	2	collapse	not shown
+2650	2946	2	collapse	yes
+2650	4157	2	collapse	not shown
+2650	4276	2	collapse	yes
+2650	4406	2	collapse	not shown
+2659	4164	2	collapse	not shown
+2659	4293	2	collapse	not shown
+2660	2939	2	collapse	yes
+2660	3954	2	collapse	yes
+2660	4155	2	collapse	yes
+2660	4157	2	collapse	yes
+2660	4291	2	collapse	yes
+2669	4443	2	collapse	not shown
+2670	2939	2	collapse	yes
+2670	3346	2	collapse	yes
+2670	3482	2	collapse	yes
+2670	3888	2	collapse	yes
+2670	3952	2	collapse	yes
+2670	4155	2	collapse	yes
+2670	4291	2	collapse	yes
+2670	4321	2	collapse	not shown
+2670	4406	2	collapse	not shown
+2670	4606	2	collapse	yes
+2672	3555	2	collapse	not shown
+2696	3315	2	collapse	not shown
+2696	3518	2	collapse	not shown
+2696	3555	2	collapse	not shown
+2696	4293	2	collapse	not shown
+2697	2937	2	collapse	yes
+2697	2946	2	collapse	not shown
+2697	3318	2	collapse	yes
+2697	3519	2	collapse	yes
+2697	4128	2	collapse	yes
+2697	4276	2	collapse	not shown
+2697	4406	2	collapse	not shown
+2699	3140	2	collapse	yes
+2699	3318	2	collapse	not shown
+2699	4629	2	collapse	not shown
+2700	2855	2	collapse	yes
+2700	3262	2	collapse	yes
+2700	3316	2	collapse	yes
+2700	3318	2	collapse	not shown
+2700	3346	2	collapse	yes
+2700	3465	2	collapse	yes
+2700	3519	2	collapse	not shown
+2700	3864	2	collapse	yes
+2700	3865	2	collapse	yes
+2700	3890	2	collapse	yes
+2700	3925	2	collapse	yes
+2700	3952	2	collapse	yes
+2700	4155	2	collapse	yes
+2700	4291	2	collapse	yes
+2700	4314	2	collapse	yes
+2700	4320	2	collapse	yes
+2700	4321	2	collapse	not shown
+2700	4399	2	collapse	not shown
+2700	4406	2	collapse	not shown
+2700	4443	2	collapse	not shown
+2700	4599	2	collapse	yes
+2700	4606	2	collapse	yes
+2700	4629	2	collapse	yes
+2700	4636	2	collapse	not shown
+2709	2866	2	collapse	yes
+2709	3076	2	collapse	yes
+2709	3345	2	collapse	not shown
+2709	4157	2	collapse	not shown
+2710	2937	2	collapse	not shown
+2710	3925	2	collapse	yes
+2710	3961	2	collapse	yes
+2710	4276	2	collapse	yes
+2710	4406	2	collapse	yes
+2710	4658	2	collapse	yes
+2734	4321	2	collapse	yes
+2736	2866	2	collapse	yes
+2736	3069	2	collapse	yes
+2736	3345	2	collapse	not shown
+2744	3952	2	collapse	yes
+2744	4070	2	collapse	yes
+2744	4155	2	collapse	yes
+2744	4406	2	collapse	yes
+2849	4321	2	collapse	not shown
+2849	4636	2	collapse	not shown
+2852	2937	2	collapse	yes
+2853	3890	2	collapse	yes
+2853	4155	2	collapse	yes
+2853	4276	2	collapse	yes
+2853	4291	2	collapse	yes
+2853	4406	2	collapse	not shown
+2853	4445	2	collapse	yes
+2853	4606	2	collapse	yes
+2855	4658	2	collapse	not shown
+2856	3546	2	collapse	yes
+2856	3555	2	collapse	not shown
+2856	3962	2	collapse	yes
+2856	4155	2	collapse	yes
+2856	4406	2	collapse	yes
+2862	3345	2	collapse	not shown
+2862	3352	2	collapse	yes
+2862	3558	2	collapse	not shown
+2862	4290	2	collapse	not shown
+2862	4293	2	collapse	not shown
+2862	4658	2	collapse	not shown
+2863	2937	2	collapse	yes
+2863	3140	2	collapse	yes
+2863	4155	2	collapse	yes
+2863	4406	2	collapse	not shown
+2865	3279	2	collapse	not shown
+2865	4157	2	collapse	not shown
+2866	2912	2	collapse	yes
+2866	3152	2	collapse	yes
+2866	3346	2	collapse	yes
+2866	3752	2	collapse	yes
+2866	3952	2	collapse	yes
+2866	4083	2	collapse	yes
+2866	4155	2	collapse	yes
+2866	4157	2	collapse	not shown
+2866	4158	2	collapse	yes
+2866	4165	2	collapse	yes
+2866	4406	2	collapse	not shown
+2866	4480	2	collapse	yes
+2866	4606	2	collapse	yes
+2866	4658	2	collapse	not shown
+2872	3352	2	collapse	yes
+2872	3555	2	collapse	not shown
+2873	3346	2	collapse	yes
+2873	3546	2	collapse	yes
+2873	3954	2	collapse	yes
+2873	4155	2	collapse	yes
+2873	4158	2	collapse	yes
+2873	4291	2	collapse	yes
+2873	4406	2	collapse	yes
+2873	4445	2	collapse	yes
+2875	2903	2	collapse	yes
+2875	3555	2	collapse	not shown
+2899	3345	2	collapse	not shown
+2899	3352	2	collapse	yes
+2899	3462	2	collapse	not shown
+2899	3521	2	collapse	not shown
+2899	4268	2	collapse	not shown
+2900	2910	2	collapse	yes
+2900	2937	2	collapse	yes
+2900	3113	2	collapse	yes
+2900	3318	2	collapse	yes
+2900	3519	2	collapse	yes
+2900	3546	2	collapse	yes
+2900	3555	2	collapse	yes
+2900	4128	2	collapse	yes
+2900	4314	2	collapse	yes
+2900	4406	2	collapse	not shown
+2900	4436	2	collapse	not shown
+2900	4445	2	collapse	yes
+2902	3345	2	collapse	not shown
+2902	4157	2	collapse	not shown
+2903	3259	2	collapse	yes
+2903	3458	2	collapse	yes
+2903	3925	2	collapse	yes
+2903	3961	2	collapse	yes
+2903	4406	2	collapse	yes
+2903	4658	2	collapse	yes
+2909	3076	2	collapse	yes
+2909	3254	2	collapse	yes
+2909	4395	2	collapse	not shown
+2909	4472	2	collapse	not shown
+2910	3078	2	collapse	not shown
+2910	3103	2	collapse	not shown
+2910	3106	2	collapse	not shown
+2910	3254	2	collapse	yes
+2910	3259	2	collapse	yes
+2910	3262	2	collapse	not shown
+2910	3308	2	collapse	not shown
+2910	3309	2	collapse	yes
+2910	3316	2	collapse	yes
+2910	3318	2	collapse	not shown
+2910	3346	2	collapse	yes
+2910	3457	2	collapse	yes
+2910	3465	2	collapse	yes
+2910	3512	2	collapse	yes
+2910	3519	2	collapse	not shown
+2910	3703	2	collapse	yes
+2910	3712	2	collapse	yes
+2910	3752	2	collapse	yes
+2910	3952	2	collapse	yes
+2910	4074	2	collapse	not shown
+2910	4093	2	collapse	yes
+2910	4120	2	collapse	yes
+2910	4121	2	collapse	yes
+2910	4154	2	collapse	not shown
+2910	4155	2	collapse	yes
+2910	4158	2	collapse	yes
+2910	4165	2	collapse	yes
+2910	4284	2	collapse	not shown
+2910	4291	2	collapse	yes
+2910	4314	2	collapse	yes
+2910	4396	2	collapse	yes
+2910	4406	2	collapse	not shown
+2910	4436	2	collapse	not shown
+2910	4472	2	collapse	yes
+2910	4480	2	collapse	yes
+2910	4599	2	collapse	yes
+2910	4606	2	collapse	yes
+2912	2937	2	collapse	not shown
+2912	2940	2	collapse	yes
+2912	2947	2	collapse	not shown
+2912	3140	2	collapse	yes
+2912	3259	2	collapse	not shown
+2912	3262	2	collapse	not shown
+2912	3315	2	collapse	not shown
+2912	3459	2	collapse	not shown
+2912	4120	2	collapse	not shown
+2912	4472	2	collapse	not shown
+2936	3482	2	collapse	not shown
+2936	4314	2	collapse	not shown
+2937	3058	2	collapse	yes
+2937	3075	2	collapse	yes
+2937	3105	2	collapse	yes
+2937	3112	2	collapse	yes
+2937	3115	2	collapse	not shown
+2937	3139	2	collapse	yes
+2937	3143	2	collapse	not shown
+2937	3149	2	collapse	yes
+2937	3150	2	collapse	yes
+2937	3152	2	collapse	not shown
+2937	3259	2	collapse	yes
+2937	3261	2	collapse	yes
+2937	3269	2	collapse	yes
+2937	3306	2	collapse	yes
+2937	3308	2	collapse	yes
+2937	3315	2	collapse	yes
+2937	3316	2	collapse	yes
+2937	3458	2	collapse	yes
+2937	3459	2	collapse	yes
+2937	3465	2	collapse	yes
+2937	3475	2	collapse	not shown
+2937	3509	2	collapse	yes
+2937	3512	2	collapse	yes
+2937	3518	2	collapse	not shown
+2937	3519	2	collapse	not shown
+2937	3521	2	collapse	yes
+2937	3555	2	collapse	not shown
+2937	3556	2	collapse	not shown
+2937	3714	2	collapse	yes
+2937	3752	2	collapse	yes
+2937	3881	2	collapse	not shown
+2937	3924	2	collapse	not shown
+2937	3925	2	collapse	yes
+2937	3952	2	collapse	yes
+2937	3962	2	collapse	yes
+2937	4068	2	collapse	yes
+2937	4081	2	collapse	yes
+2937	4084	2	collapse	not shown
+2937	4090	2	collapse	yes
+2937	4093	2	collapse	yes
+2937	4120	2	collapse	yes
+2937	4121	2	collapse	yes
+2937	4155	2	collapse	yes
+2937	4158	2	collapse	yes
+2937	4165	2	collapse	yes
+2937	4314	2	collapse	not shown
+2937	4321	2	collapse	not shown
+2937	4406	2	collapse	not shown
+2937	4433	2	collapse	yes
+2937	4436	2	collapse	not shown
+2937	4443	2	collapse	yes
+2937	4445	2	collapse	yes
+2937	4472	2	collapse	yes
+2937	4480	2	collapse	yes
+2937	4599	2	collapse	yes
+2937	4606	2	collapse	yes
+2937	4629	2	collapse	not shown
+2939	3521	2	collapse	yes
+2939	4120	2	collapse	not shown
+2940	3925	2	collapse	yes
+2940	4093	2	collapse	yes
+2940	4155	2	collapse	yes
+2940	4406	2	collapse	not shown
+2940	4436	2	collapse	not shown
+2940	4606	2	collapse	yes
+2946	3106	2	collapse	not shown
+2946	3345	2	collapse	not shown
+2946	3521	2	collapse	not shown
+2946	3555	2	collapse	not shown
+2946	3558	2	collapse	not shown
+2946	4157	2	collapse	not shown
+2946	4433	2	collapse	not shown
+2947	4321	2	collapse	yes
+2947	4606	2	collapse	yes
+2947	4636	2	collapse	not shown
+2949	3106	2	collapse	not shown
+2949	3555	2	collapse	not shown
+2949	4157	2	collapse	not shown
+2949	4164	2	collapse	not shown
+3052	4605	2	collapse	yes
+3052	4636	2	collapse	not shown
+3055	4084	2	collapse	not shown
+3055	4157	2	collapse	not shown
+3055	4636	2	collapse	not shown
+3056	3279	2	collapse	yes
+3056	3952	2	collapse	yes
+3056	3954	2	collapse	yes
+3056	4155	2	collapse	yes
+3056	4157	2	collapse	yes
+3056	4291	2	collapse	yes
+3058	3961	2	collapse	not shown
+3059	4406	2	collapse	not shown
+3066	4155	2	collapse	yes
+3066	4291	2	collapse	yes
+3066	4406	2	collapse	not shown
+3066	4606	2	collapse	yes
+3068	3954	2	collapse	yes
+3069	3346	2	collapse	yes
+3069	3546	2	collapse	yes
+3069	3954	2	collapse	not shown
+3069	4091	2	collapse	yes
+3069	4155	2	collapse	yes
+3069	4158	2	collapse	yes
+3069	4165	2	collapse	yes
+3069	4291	2	collapse	yes
+3069	4406	2	collapse	not shown
+3069	4445	2	collapse	yes
+3069	4606	2	collapse	yes
+3069	4658	2	collapse	not shown
+3076	3279	2	collapse	not shown
+3076	3482	2	collapse	not shown
+3076	3752	2	collapse	yes
+3076	3880	2	collapse	yes
+3076	3952	2	collapse	yes
+3076	4083	2	collapse	yes
+3076	4158	2	collapse	yes
+3076	4165	2	collapse	yes
+3076	4291	2	collapse	yes
+3076	4406	2	collapse	not shown
+3076	4445	2	collapse	yes
+3076	4480	2	collapse	yes
+3076	4606	2	collapse	yes
+3078	3113	2	collapse	not shown
+3103	3113	2	collapse	yes
+3103	3318	2	collapse	yes
+3103	3512	2	collapse	yes
+3103	3519	2	collapse	yes
+3103	4128	2	collapse	yes
+3103	4406	2	collapse	not shown
+3103	4436	2	collapse	not shown
+3105	3318	2	collapse	yes
+3105	4268	2	collapse	yes
+3106	3254	2	collapse	not shown
+3106	3255	2	collapse	not shown
+3106	3256	2	collapse	not shown
+3106	3262	2	collapse	not shown
+3106	3318	2	collapse	not shown
+3106	3457	2	collapse	not shown
+3106	3465	2	collapse	not shown
+3106	3519	2	collapse	not shown
+3106	4268	2	collapse	not shown
+3106	4276	2	collapse	not shown
+3106	4314	2	collapse	not shown
+3106	4396	2	collapse	not shown
+3106	4406	2	collapse	not shown
+3106	4598	2	collapse	not shown
+3112	3254	2	collapse	yes
+3112	3279	2	collapse	not shown
+3112	3482	2	collapse	not shown
+3112	4314	2	collapse	not shown
+3112	4395	2	collapse	not shown
+3113	3140	2	collapse	yes
+3113	3308	2	collapse	not shown
+3113	3315	2	collapse	yes
+3113	3316	2	collapse	yes
+3113	3318	2	collapse	not shown
+3113	3511	2	collapse	yes
+3113	3521	2	collapse	not shown
+3113	3714	2	collapse	yes
+3113	3925	2	collapse	yes
+3113	4074	2	collapse	not shown
+3113	4120	2	collapse	yes
+3113	4154	2	collapse	not shown
+3113	4155	2	collapse	yes
+3113	4158	2	collapse	yes
+3113	4268	2	collapse	yes
+3113	4291	2	collapse	yes
+3113	4314	2	collapse	yes
+3113	4406	2	collapse	not shown
+3113	4433	2	collapse	yes
+3113	4436	2	collapse	not shown
+3115	3462	2	collapse	not shown
+3115	3521	2	collapse	not shown
+3115	3703	2	collapse	not shown
+3115	3961	2	collapse	yes
+3115	4598	2	collapse	yes
+3116	3925	2	collapse	yes
+3116	4155	2	collapse	yes
+3116	4291	2	collapse	yes
+3116	4406	2	collapse	yes
+3116	4436	2	collapse	yes
+3139	3961	2	collapse	not shown
+3140	3259	2	collapse	yes
+3140	3308	2	collapse	yes
+3140	3318	2	collapse	yes
+3140	3346	2	collapse	yes
+3140	3458	2	collapse	yes
+3140	3462	2	collapse	yes
+3140	3512	2	collapse	yes
+3140	3518	2	collapse	yes
+3140	3519	2	collapse	yes
+3140	3521	2	collapse	yes
+3140	3675	2	collapse	yes
+3140	3880	2	collapse	yes
+3140	3925	2	collapse	yes
+3140	3952	2	collapse	yes
+3140	4128	2	collapse	yes
+3140	4268	2	collapse	yes
+3140	4284	2	collapse	yes
+3140	4314	2	collapse	yes
+3140	4406	2	collapse	not shown
+3140	4606	2	collapse	yes
+3140	4636	2	collapse	not shown
+3142	4157	2	collapse	not shown
+3142	4598	2	collapse	yes
+3142	4636	2	collapse	not shown
+3143	3925	2	collapse	yes
+3143	3952	2	collapse	yes
+3143	3961	2	collapse	yes
+3143	4155	2	collapse	yes
+3143	4276	2	collapse	yes
+3143	4406	2	collapse	yes
+3143	4584	2	collapse	yes
+3143	4606	2	collapse	yes
+3149	3279	2	collapse	not shown
+3149	3308	2	collapse	not shown
+3149	3345	2	collapse	not shown
+3149	3352	2	collapse	not shown
+3149	3865	2	collapse	not shown
+3149	3961	2	collapse	not shown
+3149	4314	2	collapse	not shown
+3149	4433	2	collapse	not shown
+3149	4598	2	collapse	not shown
+3150	3864	2	collapse	yes
+3150	3925	2	collapse	yes
+3150	4276	2	collapse	yes
+3150	4606	2	collapse	yes
+3152	3961	2	collapse	not shown
+3	63	1692	order3	yes
+3	271	1895	order3	yes
+8	63	1692	order3	yes
+11	271	264	order3	not shown
+11	271	1083	order3	not shown
+11	271	1895	order3	yes
+11	271	3954	order3	not shown
+11	271	4658	order3	not shown
+23	271	1895	order3	yes
+31	63	75	order3	not shown
+31	63	1692	order3	yes
+31	63	2504	order3	not shown
+31	63	3548	order3	not shown
+31	63	4293	order3	not shown
+40	63	75	order3	not shown
+40	63	1692	order3	yes
+40	63	2504	order3	not shown
+40	63	3548	order3	not shown
+40	63	4293	order3	not shown
+40	125	43	order3	not shown
+40	125	75	order3	not shown
+40	125	222	order3	not shown
+40	125	264	order3	not shown
+40	125	3703	order3	not shown
+40	222	43	order3	not shown
+40	222	75	order3	not shown
+40	222	125	order3	not shown
+40	222	264	order3	not shown
+40	222	3703	order3	not shown
+40	271	264	order3	not shown
+40	271	1083	order3	not shown
+40	271	1895	order3	yes
+40	271	3954	order3	not shown
+40	271	4658	order3	not shown
+47	271	1895	order3	yes
+47	365	4091	order3	not shown
+50	63	75	order3	not shown
+50	63	1692	order3	yes
+50	63	2504	order3	not shown
+50	63	3548	order3	not shown
+50	63	4293	order3	not shown
+50	125	43	order3	not shown
+50	125	75	order3	not shown
+50	125	222	order3	not shown
+50	125	264	order3	not shown
+50	125	3703	order3	not shown
+50	222	43	order3	not shown
+50	222	75	order3	not shown
+50	222	125	order3	not shown
+50	222	264	order3	not shown
+50	222	3703	order3	not shown
+53	63	1090	order3	not shown
+56	63	26	order3	not shown
+56	63	75	order3	not shown
+56	63	1692	order3	yes
+56	63	2504	order3	not shown
+56	63	3548	order3	not shown
+56	63	4293	order3	not shown
+56	125	43	order3	not shown
+56	125	75	order3	not shown
+56	125	222	order3	not shown
+56	125	264	order3	not shown
+56	222	43	order3	not shown
+56	222	75	order3	not shown
+56	222	125	order3	not shown
+56	222	264	order3	not shown
+63	99	1692	order3	yes
+63	151	1692	order3	yes
+63	167	2	order3	yes
+63	203	1692	order3	yes
+63	255	1692	order3	yes
+63	271	65	order3	yes
+63	271	117	order3	yes
+63	271	124	order3	yes
+63	271	206	order3	yes
+63	271	209	order3	yes
+63	271	261	order3	yes
+63	271	332	order3	yes
+63	271	679	order3	yes
+63	271	872	order3	yes
+63	271	879	order3	yes
+63	271	906	order3	yes
+63	271	1085	order3	yes
+63	271	1322	order3	yes
+63	271	1454	order3	yes
+63	271	1489	order3	yes
+63	271	1491	order3	yes
+63	271	1518	order3	yes
+63	271	1648	order3	yes
+63	271	1655	order3	yes
+63	271	1692	order3	yes
+63	271	1721	order3	yes
+63	271	1728	order3	yes
+63	271	1841	order3	yes
+63	271	1851	order3	yes
+63	271	1895	order3	yes
+63	271	1897	order3	yes
+63	271	1924	order3	yes
+63	271	2054	order3	yes
+63	271	2061	order3	yes
+63	271	2063	order3	yes
+63	271	2098	order3	yes
+63	271	2247	order3	yes
+63	271	2467	order3	yes
+63	271	2647	order3	yes
+63	271	2650	order3	yes
+63	271	2660	order3	yes
+63	271	2873	order3	yes
+63	271	3271	order3	yes
+63	271	3474	order3	yes
+63	271	3481	order3	yes
+63	271	3751	order3	yes
+63	271	3865	order3	yes
+63	271	3868	order3	yes
+63	271	4071	order3	yes
+63	307	1692	order3	yes
+63	326	1692	order3	yes
+63	359	1692	order3	yes
+63	375	1692	order3	yes
+65	167	102	order3	yes
+65	167	117	order3	yes
+65	167	125	order3	yes
+65	167	160	order3	yes
+65	167	258	order3	yes
+65	167	335	order3	yes
+65	167	362	order3	yes
+65	167	437	order3	yes
+65	167	632	order3	yes
+65	167	640	order3	yes
+65	167	704	order3	yes
+65	167	1046	order3	yes
+65	167	1076	order3	yes
+65	167	1085	order3	yes
+65	167	1110	order3	yes
+65	167	1119	order3	yes
+65	167	1231	order3	yes
+65	167	1278	order3	yes
+65	167	1323	order3	yes
+65	167	1455	order3	yes
+65	167	1491	order3	yes
+65	167	1721	order3	yes
+65	167	1897	order3	yes
+65	167	2044	order3	yes
+65	167	2053	order3	yes
+65	167	2294	order3	yes
+65	167	2328	order3	yes
+65	167	2330	order3	yes
+65	167	2533	order3	yes
+65	167	2653	order3	yes
+65	167	2672	order3	yes
+65	167	2744	order3	yes
+65	167	2863	order3	yes
+65	167	2939	order3	yes
+65	167	3113	order3	yes
+65	167	3279	order3	yes
+65	167	3352	order3	yes
+65	167	3482	order3	yes
+65	167	3668	order3	yes
+65	167	3761	order3	yes
+65	167	3871	order3	yes
+65	167	3888	order3	yes
+65	167	3924	order3	yes
+65	167	3954	order3	yes
+65	167	4157	order3	yes
+65	167	4321	order3	yes
+65	167	4383	order3	yes
+65	167	4408	order3	yes
+65	167	4443	order3	yes
+65	167	4636	order3	yes
+65	261	63	order3	yes
+65	261	117	order3	yes
+65	261	124	order3	yes
+65	261	206	order3	yes
+65	261	209	order3	yes
+65	261	271	order3	yes
+65	261	332	order3	yes
+65	261	467	order3	yes
+65	261	870	order3	yes
+65	261	879	order3	yes
+65	261	906	order3	yes
+65	261	1085	order3	yes
+65	261	1322	order3	yes
+65	261	1454	order3	yes
+65	261	1491	order3	yes
+65	261	1516	order3	yes
+65	261	1648	order3	yes
+65	261	1655	order3	yes
+65	261	1692	order3	yes
+65	261	1721	order3	yes
+65	261	1728	order3	yes
+65	261	1841	order3	yes
+65	261	1851	order3	yes
+65	261	1895	order3	yes
+65	261	1897	order3	yes
+65	261	1924	order3	yes
+65	261	2061	order3	yes
+65	261	2063	order3	yes
+65	261	2091	order3	yes
+65	261	2247	order3	yes
+65	261	2467	order3	yes
+65	261	2647	order3	yes
+65	261	2650	order3	yes
+65	261	2697	order3	yes
+65	261	3140	order3	yes
+65	261	3269	order3	yes
+65	261	3474	order3	yes
+65	261	3481	order3	yes
+65	261	3751	order3	yes
+65	261	3865	order3	yes
+65	261	3868	order3	yes
+65	261	4081	order3	yes
+66	73	4362	order3	not shown
+66	73	4364	order3	not shown
+66	73	4369	order3	not shown
+66	73	4512	order3	not shown
+66	73	4515	order3	not shown
+66	73	4525	order3	not shown
+66	73	4541	order3	not shown
+66	73	4673	order3	not shown
+66	73	4679	order3	not shown
+66	73	4684	order3	not shown
+66	118	4362	order3	not shown
+66	118	4364	order3	not shown
+66	118	4369	order3	not shown
+66	118	4512	order3	not shown
+66	118	4515	order3	not shown
+66	118	4525	order3	not shown
+66	118	4541	order3	not shown
+66	118	4673	order3	not shown
+66	118	4679	order3	not shown
+66	118	4684	order3	not shown
+66	125	4362	order3	not shown
+66	125	4364	order3	not shown
+66	125	4369	order3	not shown
+66	125	4512	order3	not shown
+66	125	4515	order3	not shown
+66	125	4525	order3	not shown
+66	125	4541	order3	not shown
+66	125	4673	order3	not shown
+66	125	4679	order3	not shown
+66	125	4684	order3	not shown
+66	222	4362	order3	not shown
+66	222	4364	order3	not shown
+66	222	4369	order3	not shown
+66	222	4512	order3	not shown
+66	222	4515	order3	not shown
+66	222	4525	order3	not shown
+66	222	4541	order3	not shown
+66	222	4673	order3	not shown
+66	222	4679	order3	not shown
+66	222	4684	order3	not shown
+66	229	4362	order3	not shown
+66	229	4364	order3	not shown
+66	229	4369	order3	not shown
+66	229	4512	order3	not shown
+66	229	4515	order3	not shown
+66	229	4525	order3	not shown
+66	229	4541	order3	not shown
+66	229	4673	order3	not shown
+66	229	4679	order3	not shown
+66	229	4684	order3	not shown
+66	274	4362	order3	not shown
+66	274	4364	order3	not shown
+66	274	4369	order3	not shown
+66	274	4512	order3	not shown
+66	274	4515	order3	not shown
+66	274	4525	order3	not shown
+66	274	4541	order3	not shown
+66	274	4673	order3	not shown
+66	274	4679	order3	not shown
+66	274	4684	order3	not shown
+73	127	4362	order3	not shown
+73	127	4364	order3	not shown
+73	127	4369	order3	not shown
+73	127	4512	order3	not shown
+73	127	4515	order3	not shown
+73	127	4525	order3	not shown
+73	127	4541	order3	not shown
+73	127	4673	order3	not shown
+73	127	4679	order3	not shown
+73	127	4684	order3	not shown
+73	159	125	order3	yes
+73	159	271	order3	yes
+73	159	476	order3	yes
+73	159	640	order3	yes
+73	159	676	order3	yes
+73	159	910	order3	yes
+73	159	1046	order3	yes
+73	159	1110	order3	yes
+73	159	1368	order3	not shown
+73	159	1729	order3	yes
+73	159	1895	order3	yes
+73	159	2091	order3	yes
+73	159	2098	order3	yes
+73	159	2241	order3	yes
+73	159	2328	order3	yes
+73	159	2450	order3	yes
+73	159	2533	order3	yes
+73	159	2866	order3	yes
+73	159	2900	order3	yes
+73	159	2939	order3	yes
+73	159	3069	order3	yes
+73	159	3105	order3	yes
+73	159	3140	order3	yes
+73	159	3345	order3	yes
+73	159	3482	order3	yes
+73	159	3548	order3	yes
+73	159	3888	order3	yes
+73	159	3961	order3	yes
+73	159	4081	order3	yes
+73	159	4154	order3	yes
+73	159	4399	order3	yes
+73	264	43	order3	not shown
+73	264	75	order3	not shown
+73	264	222	order3	not shown
+75	118	43	order3	not shown
+75	118	125	order3	not shown
+75	118	264	order3	not shown
+75	160	99	order3	not shown
+75	160	255	order3	not shown
+75	222	43	order3	not shown
+75	222	125	order3	not shown
+75	222	264	order3	not shown
+75	274	43	order3	not shown
+75	274	125	order3	not shown
+75	274	264	order3	not shown
+99	271	1895	order3	yes
+107	125	43	order3	not shown
+107	125	75	order3	not shown
+107	125	222	order3	not shown
+107	125	264	order3	not shown
+107	125	3703	order3	not shown
+107	222	43	order3	not shown
+107	222	75	order3	not shown
+107	222	125	order3	not shown
+107	222	264	order3	not shown
+107	222	3703	order3	not shown
+108	125	43	order3	not shown
+108	125	75	order3	not shown
+108	125	222	order3	not shown
+108	125	264	order3	not shown
+108	222	43	order3	not shown
+108	222	75	order3	not shown
+108	222	125	order3	not shown
+108	222	264	order3	not shown
+115	117	467	order3	not shown
+115	117	562	order3	not shown
+115	117	2064	order3	not shown
+115	117	2088	order3	not shown
+115	117	2743	order3	not shown
+115	117	2937	order3	not shown
+115	117	2939	order3	not shown
+115	117	4343	order3	not shown
+115	117	4673	order3	not shown
+117	124	375	order3	not shown
+117	124	1085	order3	not shown
+117	124	1109	order3	not shown
+117	124	1278	order3	not shown
+117	124	1322	order3	not shown
+117	124	1721	order3	not shown
+117	124	1728	order3	not shown
+117	167	513	order3	not shown
+117	209	513	order3	not shown
+117	209	3079	order3	not shown
+117	209	4405	order3	not shown
+118	160	4362	order3	not shown
+118	160	4364	order3	not shown
+118	160	4369	order3	not shown
+118	160	4512	order3	not shown
+118	160	4515	order3	not shown
+118	160	4525	order3	not shown
+118	160	4541	order3	not shown
+118	160	4673	order3	not shown
+118	160	4679	order3	not shown
+118	160	4684	order3	not shown
+124	153	13	order3	yes
+124	159	1075	order3	not shown
+124	159	1684	order3	not shown
+124	159	1924	order3	yes
+124	159	2090	order3	not shown
+124	159	3343	order3	not shown
+124	167	206	order3	yes
+124	167	476	order3	yes
+124	167	1083	order3	yes
+124	167	1117	order3	not shown
+124	167	1286	order3	yes
+124	167	1316	order3	yes
+124	167	1648	order3	yes
+124	167	1841	order3	yes
+124	167	1924	order3	yes
+124	167	2247	order3	yes
+124	167	2301	order3	yes
+124	167	2504	order3	yes
+124	167	2538	order3	not shown
+124	167	2647	order3	yes
+124	167	2855	order3	yes
+124	167	3355	order3	yes
+124	167	3865	order3	yes
+124	167	4154	order3	yes
+124	167	4321	order3	yes
+124	167	4443	order3	yes
+124	167	4636	order3	yes
+124	206	4435	order3	not shown
+124	385	13	order3	not shown
+125	127	4362	order3	not shown
+125	127	4364	order3	not shown
+125	127	4369	order3	not shown
+125	127	4512	order3	not shown
+125	127	4515	order3	not shown
+125	127	4525	order3	not shown
+125	127	4541	order3	not shown
+125	127	4673	order3	not shown
+125	127	4679	order3	not shown
+125	127	4684	order3	not shown
+125	211	43	order3	not shown
+125	211	75	order3	not shown
+125	211	222	order3	not shown
+125	211	264	order3	not shown
+125	211	3703	order3	not shown
+125	231	43	order3	not shown
+125	231	75	order3	not shown
+125	231	222	order3	not shown
+125	231	264	order3	not shown
+125	264	43	order3	not shown
+125	264	75	order3	not shown
+125	264	222	order3	not shown
+125	280	43	order3	not shown
+125	280	75	order3	not shown
+125	280	222	order3	not shown
+125	280	264	order3	not shown
+125	280	3703	order3	not shown
+125	283	43	order3	not shown
+125	283	75	order3	not shown
+125	283	222	order3	not shown
+125	283	264	order3	not shown
+127	229	4362	order3	not shown
+127	229	4364	order3	not shown
+127	229	4369	order3	not shown
+127	229	4512	order3	not shown
+127	229	4515	order3	not shown
+127	229	4525	order3	not shown
+127	229	4541	order3	not shown
+127	229	4673	order3	not shown
+127	229	4679	order3	not shown
+127	229	4684	order3	not shown
+127	264	47	order3	not shown
+127	264	203	order3	not shown
+151	271	1895	order3	yes
+156	206	24	order3	yes
+159	206	1442	order3	not shown
+159	206	1648	order3	yes
+159	206	1848	order3	not shown
+159	206	2457	order3	not shown
+159	206	4130	order3	not shown
+159	274	63	order3	yes
+159	274	222	order3	yes
+159	274	427	order3	yes
+159	274	467	order3	yes
+159	274	503	order3	yes
+159	274	633	order3	yes
+159	274	667	order3	yes
+159	274	706	order3	yes
+159	274	1039	order3	yes
+159	274	1119	order3	yes
+159	274	1279	order3	yes
+159	274	1312	order3	yes
+159	274	1489	order3	yes
+159	274	1516	order3	yes
+159	274	1692	order3	yes
+159	274	1898	order3	yes
+159	274	2497	order3	yes
+159	274	2506	order3	yes
+159	274	2737	order3	yes
+159	274	2853	order3	yes
+159	274	2912	order3	yes
+159	274	3076	order3	yes
+159	274	3269	order3	yes
+159	274	3355	order3	yes
+159	274	3475	order3	yes
+159	274	3555	order3	yes
+159	274	3881	order3	yes
+159	274	3954	order3	yes
+159	274	4157	order3	yes
+159	274	4399	order3	yes
+160	221	513	order3	not shown
+160	221	1285	order3	not shown
+160	222	4362	order3	not shown
+160	222	4364	order3	not shown
+160	222	4369	order3	not shown
+160	222	4512	order3	not shown
+160	222	4515	order3	not shown
+160	222	4525	order3	not shown
+160	222	4541	order3	not shown
+160	222	4673	order3	not shown
+160	222	4679	order3	not shown
+160	222	4684	order3	not shown
+160	274	4362	order3	not shown
+160	274	4364	order3	not shown
+160	274	4369	order3	not shown
+160	274	4512	order3	not shown
+160	274	4515	order3	not shown
+160	274	4525	order3	not shown
+160	274	4541	order3	not shown
+160	274	4673	order3	not shown
+160	274	4679	order3	not shown
+160	274	4684	order3	not shown
+167	206	124	order3	yes
+167	206	639	order3	yes
+167	206	906	order3	yes
+167	206	1083	order3	yes
+167	206	1117	order3	not shown
+167	206	1286	order3	yes
+167	206	1316	order3	yes
+167	206	1322	order3	yes
+167	206	1648	order3	yes
+167	206	1728	order3	yes
+167	206	1924	order3	yes
+167	206	2301	order3	yes
+167	206	2504	order3	yes
+167	206	2538	order3	not shown
+167	206	3076	order3	yes
+167	206	3355	order3	yes
+167	206	3481	order3	yes
+167	206	4154	order3	yes
+167	206	4321	order3	yes
+167	206	4443	order3	yes
+167	206	4636	order3	yes
+167	209	3079	order3	not shown
+167	221	160	order3	not shown
+167	221	501	order3	not shown
+167	221	562	order3	not shown
+167	221	1285	order3	not shown
+167	221	4293	order3	not shown
+167	221	4658	order3	not shown
+167	221	4673	order3	not shown
+167	261	72	order3	yes
+167	261	127	order3	yes
+167	261	209	order3	yes
+167	261	222	order3	yes
+167	261	228	order3	yes
+167	261	315	order3	yes
+167	261	384	order3	yes
+167	261	474	order3	yes
+167	261	633	order3	yes
+167	261	669	order3	yes
+167	261	845	order3	yes
+167	261	883	order3	yes
+167	261	916	order3	yes
+167	261	1039	order3	yes
+167	261	1242	order3	yes
+167	261	1279	order3	yes
+167	261	1313	order3	yes
+167	261	1325	order3	yes
+167	261	1444	order3	yes
+167	261	1525	order3	yes
+167	261	1655	order3	yes
+167	261	1851	order3	yes
+167	261	2061	order3	yes
+167	261	2254	order3	yes
+167	261	2263	order3	yes
+167	261	2304	order3	yes
+167	261	2450	order3	yes
+167	261	2467	order3	yes
+167	261	2497	order3	yes
+167	261	2506	order3	yes
+167	261	2531	order3	yes
+167	261	2865	order3	yes
+167	261	2903	order3	yes
+167	261	2912	order3	yes
+167	261	3115	order3	yes
+167	261	3345	order3	yes
+167	261	3475	order3	yes
+167	261	3484	order3	yes
+167	261	3548	order3	yes
+167	261	3556	order3	yes
+167	261	3687	order3	yes
+167	261	3748	order3	yes
+167	261	3881	order3	yes
+167	261	4084	order3	yes
+167	261	4164	order3	yes
+167	261	4321	order3	yes
+167	261	4409	order3	yes
+167	261	4443	order3	yes
+167	261	4479	order3	yes
+167	261	4636	order3	yes
+167	271	2	order3	yes
+203	271	1895	order3	yes
+206	209	326	order3	not shown
+206	209	1841	order3	not shown
+206	209	1851	order3	not shown
+206	209	2247	order3	not shown
+206	209	2254	order3	not shown
+206	209	2444	order3	not shown
+206	209	2467	order3	not shown
+206	325	24	order3	not shown
+209	219	633	order3	not shown
+209	219	670	order3	not shown
+209	219	716	order3	not shown
+209	219	826	order3	not shown
+209	219	1479	order3	not shown
+209	219	3091	order3	not shown
+209	219	3140	order3	not shown
+209	219	4362	order3	not shown
+209	219	4608	order3	not shown
+211	222	43	order3	not shown
+211	222	75	order3	not shown
+211	222	125	order3	not shown
+211	222	264	order3	not shown
+211	222	3703	order3	not shown
+222	231	43	order3	not shown
+222	231	75	order3	not shown
+222	231	125	order3	not shown
+222	231	264	order3	not shown
+222	280	43	order3	not shown
+222	280	75	order3	not shown
+222	280	125	order3	not shown
+222	280	264	order3	not shown
+222	280	3703	order3	not shown
+222	283	43	order3	not shown
+222	283	75	order3	not shown
+222	283	125	order3	not shown
+222	283	264	order3	not shown
+229	264	43	order3	not shown
+229	264	75	order3	not shown
+229	264	222	order3	not shown
+255	313	3272	order3	not shown
+271	273	543	order3	not shown
+271	280	264	order3	not shown
+271	280	1083	order3	not shown
+271	280	1895	order3	yes
+271	280	3954	order3	not shown
+271	280	4658	order3	not shown
+271	283	16	order3	not shown
+271	283	264	order3	not shown
+271	283	1083	order3	not shown
+271	283	1895	order3	yes
+271	283	3954	order3	not shown
+271	283	4658	order3	not shown
+271	307	1895	order3	yes
+271	326	1895	order3	yes
+271	359	1895	order3	yes
+271	375	1895	order3	yes
+2531	4130	2865	sample	yes
+676	3961	3548	sample	not shown
+1279	3281	1110	sample	not shown
+167	2247	4154	sample	yes
+2125	3066	2330	sample	yes
+66	4598	4362	sample	not shown
+1026	2540	916	sample	not shown
+1239	2743	3484	sample	not shown
+1632	2330	3954	sample	not shown
+640	2300	362	sample	not shown
+2125	3271	1076	sample	yes
+1516	2091	3751	sample	not shown
+1315	3345	1489	sample	not shown
+1285	3352	1026	sample	yes
+206	1897	3868	sample	yes
+713	1519	14	sample	yes
+1232	4157	2697	sample	not shown
+167	3952	4615	sample	not shown
+229	4321	2699	sample	yes
+2036	3887	1441	sample	not shown
+261	2699	2263	sample	yes
+825	1489	1692	sample	not shown
+1242	1921	916	sample	not shown
+159	1685	1657	sample	not shown
+1039	1119	1489	sample	not shown
+1922	2301	716	sample	not shown
+667	2670	1285	sample	not shown
+917	1657	2939	sample	yes
+2303	2670	160	sample	yes
+1655	1721	1895	sample	yes
+65	1885	1323	sample	yes
+118	4636	677	sample	yes
+1483	2134	4472	sample	not shown
+1029	4658	283	sample	not shown
+2054	2699	1279	sample	yes
+264	2098	2091	sample	not shown
+2875	4636	2653	sample	not shown
+1922	2506	2853	sample	not shown
+2301	2699	2247	sample	not shown
+167	2300	1110	sample	yes
+1075	1239	16	sample	not shown
+1085	2247	1322	sample	not shown
+2447	4396	1647	sample	not shown
+917	2543	2304	sample	not shown
+1459	3868	419	sample	not shown
+473	1119	3343	sample	not shown
+1322	4284	13	sample	yes
+2246	2650	1429	sample	not shown
+439	4635	375	sample	not shown
+1848	4396	622	sample	not shown
+2650	2900	632	sample	not shown
+2063	4635	1109	sample	not shown
+2444	3675	4435	sample	not shown
+3881	3954	3319	sample	not shown
+3724	3794	3770	sample	not shown
+3112	3342	2263	sample	not shown
+1445	1660	3259	sample	not shown
+3961	4131	3555	sample	not shown
+1026	4109	1267	sample	not shown
+2534	4598	1113	sample	yes
+1894	2043	3862	sample	not shown
+2496	3309	2293	sample	yes
+3868	4293	3659	sample	not shown
+3115	4343	2644	sample	not shown
+3546	4158	4442	sample	not shown
+1838	2043	2238	sample	not shown
+466	1028	436	sample	not shown
+2660	3865	1229	sample	not shown
+1654	2853	26	sample	not shown
+221	4284	156	sample	not shown
+1023	1840	817	sample	not shown
+1858	3309	156	sample	not shown
+1223	2054	3	sample	not shown
+1451	3309	326	sample	not shown
+1048	4470	4473	sample	not shown
+3917	3927	4284	sample	not shown
+1832	2457	23	sample	yes
+2847	4470	2441	sample	not shown
+3279	3519	4094	sample	not shown
+2872	3309	3456	sample	not shown

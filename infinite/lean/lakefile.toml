@@ -1,0 +1,11 @@
+name = "infinite_models"
+defaultTargets = ["InfiniteModels"]
+
+[[lean_lib]]
+name = "InfiniteModels"
+roots = ["Greedy", "E73_E124", "E73_E124_Finite", "E1519_E3918", "Check", "CheckSound", "CheckFinal", "Laws", "Headlines", "Axioms"]
+
+# every bulk certificate (slow): lake build Certs
+[[lean_lib]]
+name = "Certs"
+globs = ["Certs.+"]

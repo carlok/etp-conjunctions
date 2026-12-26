@@ -19,6 +19,9 @@ Update 2026-12-16: both of them, and 47 more of the 53 collapses that Mace4 left
 all **finite** magmas by adding injective ⇔ surjective axioms. Whether they also hold for infinite magmas is still
 open (WRITEUP.md, `release/extra/finite_probe/`).
 
+Update 2026-12-26 (`infinite/`): E73 ∧ E124 and E206 ∧ E274 do **not** collapse in general. They have a model on ℕ, checked in
+Lean. So do 17 of the 53 pairs. Of the 7,228 open facts, 3,184 are refuted, most by infinite models.
+
 ## Contents
 
 | path | what |
@@ -28,6 +31,7 @@ open (WRITEUP.md, `release/extra/finite_probe/`).
 | `release/` | the data: law vectors, census tables, prover results, countermodels, open lists, with `SHA256SUMS` and its own `README.md` |
 | `src/` | GPU sweep (`sweep_gpu.cu`), CPU reference evaluator, census, prover driver, checks |
 | `pod/` | scripts used on rented Runpod machines (the API key is read from `RUNPOD_API_KEY` and never stored) |
+| `infinite/` | infinite, linear and cyclotomic models for the open facts, a Lean checker for them, and the results |
 | `tests/` | unit tests of the evaluator and of the status logic |
 | `paper-2612.19017/` | the two-axiom theories of arXiv:2612.19017 in the census: the 37 of A.7 (561 guesses, 472 proved, 89 refuted) and all 373 selected (6,897 guesses, 6,225 proved, 672 refuted, 0 open); the two-operation pilot (A.14) through duet and solved |
 

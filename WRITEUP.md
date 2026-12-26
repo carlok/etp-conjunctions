@@ -138,6 +138,10 @@ axioms proves the implication for every finite magma, but not for infinite ones 
   them, while their finite models are left quasigroups. That fits finite-only collapses, but none was shown here.
 - Four pairs remain open with no result of any kind: (1486, 3549), (1519, 3918), (2126, 3917), (2128, 3512).
 
+**Update 2026-12-26.** 17 of the 53 pairs have infinite models, so 13 of the 49 are now known to be finite-only collapses.
+They include E73 ∧ E124 and E206 ∧ E274. The other four are the pairs above with no result. The remaining 36 are still
+open for infinite magmas. See `infinite/README.md`; the numbers in this file and in `release/` were not changed.
+
 Data: `release/extra/finite_probe/` (`summary.tsv` has one line per pair; `m53.jsonl` holds every run, with the
 proofs).
 

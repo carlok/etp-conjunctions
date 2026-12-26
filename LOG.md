@@ -426,3 +426,33 @@ Times are UTC. Machine: Apple M3 Pro (11 cores, 36 GB) unless stated.
   A first start with 10 jobs was stopped after a desktop crash, before any record was written.
 - Reading: 49 collapses proved for all finite magmas; the infinite case stays open (no proof, no saturation).
 - Published copies of `m53.jsonl` and `controls.jsonl` have temporary paths replaced by `TMPDIR/`.
+
+## 2026-12-26 — infinite models (Claude session in a cloud workspace, 2 cores, unattended)
+
+- New folder `infinite/`. E 3.5.13 (same commit), Vampire 5.1.0 (same sha256), Lean 4.36.0, ETP laws at c680a76.
+- Linear models over non-commuting coefficients (`nc_groebner`). Controls: 3,022 of 3,026 affine refutations found in the
+  right characteristic; 0 models for the 79,701 proved facts. Open facts: 73 refuted (F_2^4: 8, F_5^3: 4, F_5^2: 1, the
+  rest affine mod p for p = 67–193). `linear_primes.py` + `linear_candidates.py`: no linear model over any field for the
+  other 7,155, the 53 pairs included.
+- Greedy completion (`greedy_complete`). Controls at 60 ms: 6,000 proved facts → 4,161 PROVED, 0 MODEL; 10,747 refuted
+  facts → 4,607 MODEL, 0 PROVED. Final version: 5,472 PROVED, 0 MODEL and 5,165 MODEL, 0 PROVED. Open facts: 1,944 models at 100 ms, 2,435 distinct after two larger passes.
+- Third-law search: 453 more. Laws with the highest yield: E43, E3, E1691, E4135, E40. Yield measured on 90 random open
+  facts for each of 1,407 classes: 65 classes with at least one hit.
+- Families of forced entries (`WID=2`): E1519 ∧ E3918 and its dual, first with an inductive predicate, then with a
+  simpler superset (`IMG=2`). The first version could report a false PROVED (an
+  expansion limit dropped hypotheses); found because Vampire could not confirm one derived clause; fixed.
+- Horn rules added to the search (`--extra '!abb>a=b'`): 215 more, best rules x◇y=y ⇒ x=y, x◇y=z ∧ y◇z=x ⇒ y=z,
+  x◇y=x ⇒ x=y. All 413 rules with at most two body atoms were surveyed on 150 random open facts.
+- On the 19 classes left of the 53: every law class, all 413 rules, and for 13 of them about 35,000 pairs of rules or
+  law-and-rule combinations: 0 models. Twee 240 s on six of them: no proof.
+- `verify_ext.py`: all greedy certificates pass. `verify_sim.py`: all pass. Planted errors are detected.
+- Lean: `check_sound` proved; 3,297 bulk certificates pass the kernel.
+- Finite status of the greedy refutations (`finite_class.py`, Vampire + LRS, 3 s): 1,883 of 3,096 hold in every finite
+  magma. E confirms 80 of 80 drawn at
+  random. Of the facts still open, 2,088 of 4,044 do (2 s).
+- Strongest collapses without a verdict (33,340): E proves 27,135 and Vampire 3, 2,431 refuted, 3,771 open. No proved pair is
+  contradicted by a row of the refined census.
+- Random sample of 6,000 untried non-collapse guesses (seed 20261226): 4,045 true, 720 false, 1,235 undecided.
+- Cyclotomic scan (e = 2 to q = 700, e = 3 to q = 110, e = 4 to 41, e = 5 at 11, e = 6 to 13): 8 facts, all
+  re-checked on full tables.
+- Not done: the 36 remaining pairs, a human review, Lean proofs for the finite halves other than E73 ∧ E124.
